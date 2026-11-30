@@ -80,7 +80,7 @@
               For everyday use, prefer the stable version.
             </p>
             <p class="text-gray-300">
-              Antares Nightly is a separate app with its own settings: it installs side by side with the stable version and auto-updates to newer nightlies.
+              Antares Nightly is a separate app with its own settings: it installs side by side with the stable version and auto-updates to newer nightlies (on macOS, download each new nightly by hand).
               <template v-if="latestNightly?.name">
                 Latest: <b class="text-gray-50">{{ latestNightly.name }}</b>.
               </template>
@@ -119,7 +119,7 @@ type Platform = 'windows' | 'linux' | 'mac'
 
 // Fetched in the browser: the page is prerendered and the releases must be fresh
 const { data: releases, status } = await useFetch<Release[]>('https://api.github.com/repos/antares-sql/antares/releases', { server: false })
-// Nightly builds of the develop branch (Windows and Linux x64 only), published by antares-sql/antares-nightly
+// Nightly builds of the develop branch (Windows x64, Linux x64, macOS x64 and arm64), published by antares-sql/antares-nightly
 const { data: latestNightly } = await useFetch<Release>('https://api.github.com/repos/antares-sql/antares-nightly/releases/latest', { server: false })
 
 const os = ref<string | undefined>()
@@ -149,8 +149,8 @@ const files: Record<Platform, { arch: string, format: string, pattern: RegExp }[
     { arch: 'ARMv7', format: '.deb', pattern: /linux_armv7l\.deb$/ }
   ],
   mac: [
-    { arch: '64-bit', format: '.dmg', pattern: /(mac|mac_x64)\.dmg$/ },
-    { arch: 'ARMv8', format: '.dmg', pattern: /mac_arm64\.dmg$/ }
+    { arch: '64-bit', format: 'Intel (.dmg)', pattern: /(mac|mac_x64)\.dmg$/ },
+    { arch: 'ARMv8', format: 'Apple Silicon (.dmg)', pattern: /mac_arm64\.dmg$/ }
   ]
 }
 
