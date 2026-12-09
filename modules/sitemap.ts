@@ -19,7 +19,8 @@ export default defineNuxtModule({
     const EXCLUDED_PATHS = ['/200.html', '/404.html', '/theme-editor', '/store/apps/9nhtb9sq51r1']
 
     nuxt.hook('nitro:init', (nitro) => {
-      const paths: string[] = []
+      // A set: /downloads and /downloads/ are prerendered as two routes
+      const paths = new Set<string>()
 
       nitro.hooks.hook('prerender:route', (route) => {
         const isPage = route.contentType?.includes('text/html')
@@ -27,18 +28,18 @@ export default defineNuxtModule({
 
         if (isPage && !route.error && !isExcluded) {
           // GitHub Pages redirects /about to /about/: list the final URLs
-          paths.push(route.route.replace(/\/?$/, '/'))
+          paths.add(route.route.replace(/\/?$/, '/'))
         }
       })
 
       nitro.hooks.hook('prerender:done', async () => {
-        if (!paths.length) {
+        if (!paths.size) {
           return
         }
 
         // https://github.com/ekalinin/sitemap.js#generate-a-one-time-sitemap-from-a-list-of-urls
         const stream = new SitemapStream({ hostname: options.hostname })
-        const sitemap = await streamToPromise(Readable.from(paths.sort()).pipe(stream))
+        const sitemap = await streamToPromise(Readable.from([...paths].sort()).pipe(stream))
 
         const publicDir = nitro.options.output.publicDir
         mkdirSync(publicDir, { recursive: true })

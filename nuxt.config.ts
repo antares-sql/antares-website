@@ -37,12 +37,6 @@ export default defineNuxtConfig({
     // Tailwind directives live in assets/scss/main.scss
     cssPath: false
   },
-  nitro: {
-    prerender: {
-      // Not linked from the site yet (the AI agents are in beta): the app links them; subpages follow from here
-      routes: ['/docs/ai-agents/']
-    }
-  },
   sitemap: {
     hostname: 'https://antares-sql.app'
   }

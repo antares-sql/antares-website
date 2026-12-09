@@ -34,15 +34,19 @@ pages/
   index.vue              Home: hero video, About, feature cards (BaseCard), value blocks (BaseGrid), supported databases (BaseStepper)
   downloads.vue          Download tables per OS: GitHub releases API, fetched client-side
   theme-editor.vue       Web theme editor (bare page, its own look: it mirrors the app)
-  [...slug].vue          Markdown pages from content/, plus 301 redirects of old URLs
+  docs/index.vue         Docs index: one card per guide section, built from content/docs/
+  [...slug].vue          Markdown pages from content/ (guides under /docs/ get DocsSidebar), plus 301 redirects of old URLs
 components/
   Base*.vue              Site building blocks: BaseButton, BaseCard, BaseGrid, BaseStepper, page containers (see DESIGN.md)
   SectionHeader.vue      Eyebrow + title + lead intro shared by the sections
   AppFrame.vue           Framed app video/screenshot (poster, plays while visible)
   DownloadPlatform.vue   Download column of one OS
+  DocsSidebar.vue        Menu of the guides (sticky column on desktop, collapsed on phones)
   The*.vue               Header (sticky) and footer
   theme-editor/          Theme editor parts; AntaresIcon.vue draws the app icon set
 content/                 Markdown pages (about.md, _privacy.md); _doc/ is excluded from the collection
+  docs/                  Guides, one folder per section (see "Guides" below)
+composables/             useDocsNavigation: the guide sections and their pages, for the menu and the docs index
 libs/
   getOS.ts               Visitor OS, to highlight the right download column
   themeEditor/           Theme editor state, labels, samples; icons.json is GENERATED from the app (see below)
@@ -76,6 +80,16 @@ There is no typecheck script (`nuxi typecheck` needs `vue-tsc`, not installed). 
   `artifactName`, update them. Rows without a matching asset are hidden. Unauthenticated API calls are limited to 60/hour per IP.
 - **Feature texts** (home cards, About, stepper): check them against the app `CHANGELOG.md`/`README.md` before writing.
   The supported and coming databases follow the app README ("Currently supported").
+
+## Guides
+
+The guides live in `content/docs/`, one folder per section (`ai-agents/`): the folder's `index.md` is the section overview
+and gives the section its title, the other files are its pages. The header "Docs" link, the `/docs` index and the sidebar of the
+guides are built from these folders: a new section or page needs no code change.
+
+- Order the pages with a numeric prefix on the file name (`1.ollama.md`): it is not part of the URL.
+- The app links some guides (`AI_GUIDE_URL` in the antares repo): don't rename or move a guide it links.
+- Front matter as the existing guides: `title` (menu), `fullTitle` (h1), `description`, `head.title`.
 
 ## Home videos
 

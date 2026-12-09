@@ -36,6 +36,7 @@
               v-if="!link.external"
               :to="link.to"
               class="nav-link"
+              :class="{ 'nav-link-section': link.section && route.path.startsWith(link.to) }"
               @click="isMenuOpen = false"
             >
               {{ link.title }}
@@ -59,6 +60,7 @@
 import GithubButton from 'vue-github-button'
 import { BrandMastodonIcon, BrandGithubIcon, MenuIcon, XIcon } from 'vue-tabler-icons'
 
+const route = useRoute()
 const isMenuOpen = ref(false)
 
 const { data: navigation } = await useAsyncData('navigation', () =>
@@ -68,6 +70,8 @@ const { data: navigation } = await useAsyncData('navigation', () =>
 const links = computed(() => [
   { title: 'Home', to: '/' },
   ...(navigation.value ?? []).filter(nav => !nav.children).map(nav => ({ title: nav.title, to: nav.path })),
+  // Highlighted on every guide under /docs
+  { title: 'Docs', to: '/docs', section: true },
   { title: 'Community', to: 'https://github.com/antares-sql/antares/discussions', external: true },
   { title: 'News', to: 'https://github.com/orgs/antares-sql/discussions?discussions_q=category%3A%22Development+updates%22+category%3AReleases+sort%3Adate_created+', external: true },
   { title: 'Downloads', to: '/downloads' }
@@ -78,7 +82,8 @@ const links = computed(() => [
 .nav-link {
   @apply block border-b border-line py-2 pl-3 pr-4 text-gray-400 transition-colors hover:text-gray-50 lg:border-0 lg:p-0;
 
-  &.router-link-exact-active {
+  &.router-link-exact-active,
+  &.nav-link-section {
     @apply text-gray-50 lg:underline lg:decoration-accent-500 lg:decoration-2 lg:underline-offset-[10px];
   }
 }

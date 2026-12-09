@@ -91,6 +91,7 @@ a forced break there leaves single words on a line.
 | `BaseGrid` | Value blocks without boxes: icon in an accent-tinted tile, title, text |
 | `BaseStepper` | Supported databases timeline, horizontal on desktop and vertical on phones: `complete` steps are filled orange with orange segments, coming ones dashed outlines |
 | `DownloadPlatform` | Download column of an OS: groups (Stable with its version, Pre-release with beta/nightly badges), rows with a download icon button, a slot for store badges; `current` highlights the visitor's OS (first on phones) |
+| `DocsSidebar` | Menu of the guides beside every page under `/docs/`: sticky column on desktop, collapsed "Docs menu" on phones; one group label per section, the current page in accent with an accent left border |
 | `NotFound` | 404 content |
 
 Download buttons are 36 px orange icon buttons with a `title` and screen reader text that name the file.

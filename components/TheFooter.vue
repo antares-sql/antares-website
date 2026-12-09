@@ -39,6 +39,7 @@ const columns = [
     title: 'Product',
     links: [
       { title: 'Downloads', to: '/downloads' },
+      { title: 'Docs', to: '/docs' },
       { title: 'Nightly builds', to: 'https://github.com/antares-sql/antares-nightly/releases' },
       { title: 'Theme editor', to: '/theme-editor' },
       { title: 'Theme gallery', to: 'https://github.com/antares-sql/themes' }
