@@ -74,4 +74,6 @@ Antares cannot stop a custom agent from using its own tools (shell, files, web):
 ## Privacy
 
 - The messages, the structure the agent reads and the SQL of the tabs in its context go to the agent you chose, under its provider's terms. With Ollama, nothing leaves your computer.
+- The agent never reads the content of your tables, but data can still be found in the SQL of the tabs (e.g. values in a `WHERE`) and in table and column comments. Values quoted in database errors (e.g. a duplicate email) are masked before the agent sees them.
+- If you work with personal data for a company, use a provider covered by a data processing agreement with your organization, or a local model with Ollama.
 - Saved chats stay on your computer (the last 50). **Clear history** in the settings deletes them.
