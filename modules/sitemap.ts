@@ -16,7 +16,7 @@ export default defineNuxtModule({
   },
   setup (options, nuxt) {
     // Pages that must not be listed even though they are prerendered
-    const EXCLUDED_PATHS = ['/200.html', '/404.html', '/theme-editor', '/store/apps/9nhtb9sq51r1']
+    const EXCLUDED_PATHS = ['/200.html', '/404.html', '/theme-editor', '/stats', '/store/apps/9nhtb9sq51r1']
 
     nuxt.hook('nitro:init', (nitro) => {
       // A set: /downloads and /downloads/ are prerendered as two routes
