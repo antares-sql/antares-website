@@ -25,7 +25,7 @@
               {{ section.description }}
             </p>
             <ul class="divide-y divide-white/5 border-t border-white/5">
-              <li v-for="page in section.pages" :key="page.path">
+              <li v-for="page in [{ title: 'Overview', path: section.path }, ...section.pages]" :key="page.path">
                 <NuxtLink :to="page.path" class="group flex items-center justify-between gap-4 py-3 text-gray-300 transition hover:text-gray-50">
                   {{ page.title }}
                   <ArrowRightIcon class="shrink-0 text-gray-400 transition group-hover:translate-x-1 group-hover:text-accent-500" />

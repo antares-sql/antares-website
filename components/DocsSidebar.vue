@@ -1,5 +1,5 @@
 <template>
-  <nav aria-label="Docs" class="rounded-2xl bg-surface ring-1 ring-white/5 lg:sticky lg:top-24 lg:rounded-none lg:bg-transparent lg:ring-0">
+  <nav aria-label="Docs" class="rounded-2xl bg-surface ring-1 ring-white/5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:rounded-none lg:bg-transparent lg:ring-0">
     <!-- Phones: a collapsed menu above the page; desktop: always open -->
     <button
       type="button"
