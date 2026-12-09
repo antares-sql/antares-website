@@ -56,5 +56,18 @@ useSeoMeta({
   p {
     font-size: 1.2rem;
   }
+
+  // Inline code as a chip, without the backticks added by the typography plugin
+  :not(pre) > code {
+    padding: 0.1em 0.35em;
+    border-radius: 0.3em;
+    font-weight: 500;
+    background: rgb(255 255 255 / 8%);
+
+    &::before,
+    &::after {
+      content: none;
+    }
+  }
 }
 </style>
