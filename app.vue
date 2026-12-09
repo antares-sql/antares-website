@@ -17,7 +17,7 @@ import BasePageContainer from './components/BasePageContainer.vue'
 const route = useRoute()
 
 const siteUrl = 'https://antares-sql.app'
-const description = 'Antares SQL is a modern, fast and productivity driven SQL client for MySQL/MariaDB, PostgreSQL, SQLite and Firebird SQL, forever 100% free and open source.'
+const description = 'Antares SQL is a modern, fast and productivity driven SQL client for MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server, forever 100% free and open source.'
 
 // GitHub Pages serves every page at its trailing-slash URL (the others are 301 redirects)
 const canonicalUrl = computed(() => siteUrl + route.path.replace(/\/?$/, '/'))

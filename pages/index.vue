@@ -50,7 +50,7 @@
             <a class="font-bold text-accent-500 hover:underline" href="https://en.wikipedia.org/wiki/Antares" target="_blank" rel="nofollow">Antares</a>
             is an SQL client that aims to become a useful and complete tool, especially for developers.
             It runs on Windows, Linux and macOS, ARM included, and works with <b class="text-gray-50">MySQL/MariaDB</b>, <b class="text-gray-50">PostgreSQL</b>,
-            <b class="text-gray-50">SQLite</b> and <b class="text-gray-50">Firebird SQL</b>; more databases are on the way.
+            <b class="text-gray-50">SQLite</b>, <b class="text-gray-50">Firebird SQL</b> and <b class="text-gray-50">SQL Server</b>; more databases are on the way.
           </p>
           <p class="text-lg text-gray-300">
             Give it a try and <a class="font-bold text-accent-500 hover:underline" href="https://github.com/antares-sql/antares/discussions" target="_blank">send us your feedback</a>:
@@ -128,7 +128,7 @@
         <SectionHeader
           eyebrow="Databases"
           title="Supported Databases"
-          lead="Antares SQL fully supports MySQL/MariaDB, PostgreSQL, SQLite and Firebird SQL. SQL Server and DuckDB are the next ones, and more databases will come in future releases."
+          lead="Antares SQL supports MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server. DuckDB is the next one, and more databases will come in future releases."
           align="center"
           data-aos="fade-in"
           data-aos-duration="1500"
@@ -184,13 +184,14 @@ const engines = [
   { name: 'MariaDB', icon: 'mariadb' },
   { name: 'PostgreSQL', icon: 'postgresql' },
   { name: 'SQLite', icon: 'sqlite' },
-  { name: 'Firebird SQL', icon: 'firebird' }
+  { name: 'Firebird SQL', icon: 'firebird' },
+  { name: 'SQL Server', icon: 'sqlserver' }
 ]
 
 // Key figures of the About section (keep them in line with the app README)
 const facts = [
   { value: '100%', label: 'Free and open source' },
-  { value: '4', label: 'Database engines, more coming' },
+  { value: '5', label: 'Database engines, more coming' },
   { value: '3', label: 'Operating systems, ARM included' },
   { value: '0', label: 'Telemetry or ads' }
 ]
@@ -228,7 +229,7 @@ const cards: Card[] = [
     subtitle: 'Plain SQL dumps,<br> between any of your connections.',
     content: `
       <p>Export a whole schema, or only the tables you need, to a <b>.sql</b> file and import it on another connection in a few clicks,
-      with MySQL/MariaDB, PostgreSQL, SQLite and Firebird SQL.</p>
+      with MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server.</p>
       <p>Antares also imports the dumps made by <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> and <b>pgAdmin</b>, so moving from another tool is easy.</p>`,
     mediaPath: '/videos/import-export.webm',
     poster: '/images/posters/import-export.webp',
@@ -271,7 +272,7 @@ const blocks = [
 const steps: Step[] = [
   {
     title: 'MySQL & MariaDB',
-    subtitle: 'Fully supported',
+    subtitle: 'Supported',
     status: 'complete',
     nextStatus: 'complete',
     icons: ['brand:mysql', 'brand:mariadb']
@@ -294,13 +295,13 @@ const steps: Step[] = [
     title: 'Firebird SQL',
     subtitle: 'Supported',
     status: 'complete',
-    nextStatus: 'incomplete',
+    nextStatus: 'complete',
     icons: ['brand:firebird']
   },
   {
     title: 'SQL Server',
-    subtitle: 'Coming',
-    status: 'incomplete',
+    subtitle: 'Supported',
+    status: 'complete',
     nextStatus: 'incomplete',
     icons: ['brand:sqlserver']
   },
