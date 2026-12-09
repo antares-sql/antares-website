@@ -2,7 +2,7 @@
 title: AI agents
 fullTitle: AI agents in Antares SQL
 author: Fabio Di Stasio
-description: Use your own AI agent (a local model with Ollama, Claude, GitHub Copilot, Gemini CLI) to read the structure of your databases and write queries in Antares SQL. The agent never runs SQL.
+description: Use your own AI agent (a local model with Ollama, Claude or GitHub Copilot) to read the structure of your databases and write queries in Antares SQL. The agent never runs SQL.
 head:
    title: AI agents | Antares SQL
 ---
@@ -20,7 +20,6 @@ Antares has no AI service of its own: you use an agent you already have, with it
 | **Ollama** (built-in) | your computer | free | [Local models with Ollama](/docs/ai-agents/ollama/) |
 | **Claude** | Anthropic's cloud | your Claude subscription | [Claude](/docs/ai-agents/claude/) |
 | **GitHub Copilot** | GitHub's cloud | your Copilot plan | [GitHub Copilot](/docs/ai-agents/copilot/) |
-| **Gemini CLI** | Google's cloud | your Google account | [Gemini CLI](/docs/ai-agents/gemini/) |
 
 If your data must not leave your computer, use Ollama: the model runs locally and Antares talks to it directly.
 
