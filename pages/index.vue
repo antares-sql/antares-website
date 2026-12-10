@@ -80,6 +80,11 @@
         />
       </div>
 
+      <!-- AI agents -->
+      <section class="pt-24 lg:pt-36" data-aos="fade-in" data-aos-duration="1500">
+        <AiAgentsBlock />
+      </section>
+
       <!-- Themes -->
       <section class="py-24 lg:py-36" data-aos="fade-in" data-aos-duration="1500">
         <div class="grid items-center gap-12 text-gray-50 lg:grid-cols-2">
@@ -166,6 +171,7 @@
 <script setup lang="ts">
 import { BrandGithubIcon, DownloadIcon, ExternalLinkIcon, StarIcon } from 'vue-tabler-icons'
 import AntaresIcon from '~/components/theme-editor/AntaresIcon.vue'
+import AiAgentsBlock from '~/components/AiAgentsBlock.vue'
 import AppFrame from '~/components/AppFrame.vue'
 import BaseButton from '~/components/BaseButton.vue'
 import type { Card } from '~/components/BaseCard.vue'

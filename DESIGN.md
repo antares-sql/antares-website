@@ -10,6 +10,7 @@ For the app's own design system see `DESIGN.md` in the antares repo.
 - **Dark, warm, calm.** A dark page with orange accents and one animated gradient that frames the product.
 - **Open sections.** After the hero, sections are not boxed: an intro (eyebrow, title, lead, text) next to floating media,
   as in the Themes section of the home. Surfaces are for interactive groups (download columns, closing call to action).
+  The one exception is the AI agents block of the home (`AiAgentsBlock`), boxed in its own palette to set the feature apart.
 - **Few components, reused.** New sections are built from the `Base*` components; a new pattern becomes a component when it is used twice.
 - **Honest copy.** Every claim matches the app README/CHANGELOG (see AGENTS.md).
 
@@ -30,6 +31,7 @@ The roles have names in [tailwind.config.js](tailwind.config.js): use them inste
 | Accent text and links | `text-accent-500` (orange) |
 | Accent fills (download buttons, completed steps) | `bg-accent-600`, hover `bg-accent-500` |
 | Nightly builds | `purple-300`/`purple-500` tints, next to the orange of beta |
+| AI agents block (home only) | `bg-indigo-950` box with a dot grid and cyan/violet glows; `text-cyan-300` eyebrow, `text-indigo-100`/`indigo-200` text, rows `bg-white/5 ring-white/10`. Its own cool palette breaks the orange page on purpose: don't reuse it elsewhere |
 | Focus ring | `focus-visible:ring-2 focus-visible:ring-blue-400` |
 
 **Signature gradient**: `bg-gradient-to-tl from-rose-400 via-orange-500 to-purple-500` with the `gradient-animate` class
@@ -92,6 +94,7 @@ a forced break there leaves single words on a line.
 | `BaseStepper` | Supported databases timeline, horizontal on desktop and vertical on phones: `complete` steps are filled orange with orange segments, coming ones dashed outlines |
 | `DownloadPlatform` | Download column of an OS: groups (Stable with its version, Pre-release with beta/nightly badges), rows with a download icon button, a slot for store badges; `current` highlights the visitor's OS (first on phones) |
 | `DocsSidebar` | Menu of the guides beside every page under `/docs/`: sticky column on desktop, collapsed "Docs menu" on phones; one group label per section, the current page in accent with an accent left border |
+| `AiAgentsBlock` | AI agents section of the home: intro and links to the guides, list of the agents of the guides (brand icons) plus a dashed "Your agent" row; Ollama highlighted as local |
 | `NotFound` | 404 content |
 
 Download buttons are 36 px orange icon buttons with a `title` and screen reader text that name the file.
