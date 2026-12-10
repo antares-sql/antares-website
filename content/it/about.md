@@ -9,6 +9,8 @@ head:
 
 ## Dietro le quinte
 
+![Fabio Di Stasio](/images/fabio-di-stasio.webp){class="float-right my-1 ml-4 size-24 rounded-full ring-4 ring-white/10 sm:ml-6 sm:size-40"}
+
 Ciao a tutti, mi chiamo [Fabio](https://fabiodistasio.it){:target="_blank"} e sono uno sviluppatore che vive in Italia. Da diversi anni lavoro soprattutto con stack JavaScript, sia frontend che backend.  
 Per me programmare non è solo ciò che mi dà uno stipendio, ma anche una passione, qualcosa che amo.  
 È proprio da questo amore che è nato Antares.  
@@ -18,8 +20,9 @@ Un esempio che spiega cosa intendo è **Visual Studio Code**: facile da usare fi
 L'obiettivo che mi sono dato con Antares è esattamente questo: creare qualcosa di piacevole da usare, ma allo stesso tempo completo e affidabile.  
 Ho deciso di dare forma a questa idea proprio perché sul mercato ci sono tanti client SQL, ma spesso hanno un'interfaccia vecchia, poco intuitiva e poco accogliente, oppure sono moderni ma poveri di funzioni.
 
-Un altro punto su cui si basa questo progetto è l'**open source per gli utenti**, non l'open source di chi poi punta a vendere servizi, abbonamenti o funzioni premium.  
-Antares è un progetto nato dalla passione e sarà sempre gratuito al 100%, senza servizi a pagamento o poco rispettosi della privacy.  
+Un altro punto su cui si basa questo progetto è l'**open source per gli utenti**.  
+Non mi piacciono i software che nascono open source per farsi conoscere e costruire una community, e poi, una volta che hanno i loro utenti, chiedono un abbonamento per sbloccare le funzioni extra. L'open source usato come vetrina non è ciò in cui credo.  
+Antares è un progetto nato dalla passione e sarà sempre gratuito al 100%: tutte le funzioni sono disponibili per tutti, senza edizioni a pagamento, abbonamenti o servizi poco rispettosi della privacy.  
 
 ## Come contribuire
 

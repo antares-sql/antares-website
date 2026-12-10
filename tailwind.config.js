@@ -6,7 +6,9 @@ export default {
   content: [
     './app.vue',
     './pages/**/*.{vue,js,ts}',
-    './components/**/*.{vue,js,ts}'
+    './components/**/*.{vue,js,ts}',
+    // Classes on Markdown elements, e.g. the photo in about.md
+    './content/**/*.md'
   ],
   darkMode: 'class',
   theme: {
