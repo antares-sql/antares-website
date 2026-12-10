@@ -69,7 +69,7 @@ While the agent has access to a tab, a bar on top says so; **Revoke access** giv
 
 Any agent that speaks the [Agent Client Protocol](https://agentclientprotocol.com){:target="_blank"} (ACP) can be added with **Add an agent → Custom agent**: set its command, arguments and environment variables.
 
-Antares cannot stop a custom agent from using its own tools (shell, files, web): use one only if you trust its configuration.
+Antares cannot stop a custom agent from using its own tools (shell, files, web): use one only if you trust its configuration. Requirements, risks and setup are in [Custom agents](/docs/ai-agents/custom/).
 
 ## Privacy
 
