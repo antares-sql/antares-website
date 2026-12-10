@@ -26,4 +26,4 @@ Antares is a project born out of passion and will always be 100% free, with no p
 First of all, a big contribution comes from all those who give of their time to report bugs or give feedback on usage and features they would love to have in Antares.  
 A huge contribution is also made by [those who decide to contribute in development](https://github.com/antares-sql/antares#contributors-){:target="_blank"}, from implementing a new language to features.
 
-If you would like to express your appreciation for this project you can consider [making a donation](https://www.paypal.com/paypalme/fabiodistasio){:target="_blank"} or [planting a tree in the Antares forest](https://www.treedom.net/en/user/fabio-di-stasio/event/antares-for-the-planet){:target="_blank"} through Treedom, a reforestation project, a donation that is good for the whole planet.
+If you would like to express your appreciation for this project you can consider [making a donation](https://www.paypal.com/paypalme/fabiodistasio){:target="_blank"}.
