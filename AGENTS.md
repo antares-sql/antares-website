@@ -88,11 +88,12 @@ There is no typecheck script (`nuxi typecheck` needs `vue-tsc`, not installed). 
 
 ## Guides
 
-The guides live in `content/docs/`, one folder per section (`ai-agents/`): the folder's `index.md` is the section overview
+The guides live in `content/docs/`, one folder per section (`4.ai-agents/`): the folder's `index.md` is the section overview
 and gives the section its title, the other files are its pages. The header "Docs" link, the `/docs` index and the sidebar of the
 guides are built from these folders: a new section or page needs no code change.
 
-- Order the pages with a numeric prefix on the file name (`1.ollama.md`): it is not part of the URL.
+- Order the sections and the pages with a numeric prefix on the folder and file names (`1.installation/`, `1.ollama.md`): it is not part of the URL.
+- Links to another guide in the same language use its URL, and anchors the slug of the heading in that language (`/it/docs/connections/#opzioni-comuni`).
 - The app links some guides (`AI_GUIDE_URL` in the antares repo): don't rename or move a guide it links.
 - Front matter as the existing guides: `title` (menu), `fullTitle` (h1), `description`, `head.title`.
 - Every guide has a translation in `content/<locale>/docs/`, same file name; links inside it point to the same language

@@ -1,0 +1,36 @@
+---
+title: Importar y exportar
+fullTitle: Importar y exportar volcados SQL
+author: Fabio Di Stasio
+description: "Haz copias de seguridad, copia y traslada bases de datos con Antares SQL: exporta esquemas y tablas a volcados SQL e importa scripts SQL en MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL y SQL Server."
+head:
+   title: Importar y exportar volcados SQL | Antares SQL
+---
+
+Antares puede guardar un esquema, o algunas de sus tablas, en un **volcado SQL** (dump): un archivo de texto con las instrucciones que recrean la estructura e insertan los datos. También puede ejecutar un script SQL sobre un esquema, por ejemplo un volcado hecho con Antares o con `mysqldump` y `pg_dump`.
+
+Úsalos para:
+
+- hacer una copia de seguridad antes de un cambio arriesgado;
+- copiar una base de datos de producción a tu equipo, o al revés;
+- compartir una base de datos de ejemplo con tu equipo.
+
+| Motor | Exportar | Importar |
+|---|---|---|
+| MySQL y MariaDB | Sí | Sí |
+| PostgreSQL | Sí | Sí |
+| SQLite, Firebird SQL, SQL Server | Desde Antares 0.7.36 | Desde Antares 0.7.36 |
+
+Antares 0.7.36 también importa los volcados hechos con `mysqldump`, `mariadb-dump`, `pg_dump` (formato plano) y pgAdmin. Por ahora está en beta: ver [Instalación](/es/docs/installation/#estable-beta-y-nightly).
+
+## Guías
+
+- [Exportar un esquema o una tabla](/es/docs/import-export/export/): elige tablas, estructura y datos, formato del archivo.
+- [Importar un script SQL](/es/docs/import-export/import/): ejecuta un volcado sobre un esquema, qué pasa si hay errores.
+
+## Otros tipos de exportación
+
+- **Resultados de consultas**: el botón **Exportar** sobre los resultados de una pestaña de consulta los guarda como JSON, CSV, array de PHP o instrucciones SQL `INSERT`.
+- **Conexiones guardadas**: **Configuración → Datos** exporta tus conexiones, no las bases de datos, a un archivo cifrado con una contraseña.
+
+La exportación y la importación se ejecutan en segundo plano, en un proceso aparte: mientras tanto puedes seguir trabajando en Antares.
