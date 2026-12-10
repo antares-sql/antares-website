@@ -7,7 +7,7 @@
         <div>
           <div class="px-1" :class="isDoc ? 'pb-10 lg:pb-12' : 'py-12 lg:py-16'">
             <p v-if="isDoc" class="mb-3 text-sm font-bold uppercase tracking-widest text-accent-500">
-              Docs
+              {{ t('docs.title') }}
             </p>
             <h1 class="text-4xl font-bold sm:text-5xl">
               {{ page.fullTitle || page.title }}
@@ -27,9 +27,14 @@
 import NotFound from '~/components/NotFound.vue'
 
 const route = useRoute()
-// GitHub Pages serves the pages at /about/, the content paths have no trailing slash
+const { t, locale, defaultLocale } = useI18n()
+
+// GitHub Pages serves the pages at /about/, the content paths have no trailing slash.
+// Translations live under content/<locale>/, so the localized path (/it/about) is also the content path.
 const path = route.path.replace(/(.)\/$/, '$1')
-const isDoc = path.startsWith('/docs/')
+const prefix = locale.value === defaultLocale ? '' : `/${locale.value}`
+const englishPath = path.slice(prefix.length) || '/'
+const isDoc = englishPath.startsWith('/docs/')
 
 // Redirect old pages
 const redirects: Record<string, string> = {
@@ -40,9 +45,21 @@ if (redirects[path]) {
   await navigateTo(redirects[path], { redirectCode: 301 })
 }
 
-const { data: page } = await useAsyncData(`page-${path}`, () =>
-  queryCollection('pages').path(path).first()
-)
+// A page not translated yet shows the English text, kept out of the index in favor of the English URL
+const { data: result } = await useAsyncData(`page-${path}`, async () => {
+  const translated = await queryCollection('pages').path(path).first()
+  if (translated || !prefix) {
+    return { page: translated, fallback: false }
+  }
+  return { page: await queryCollection('pages').path(englishPath).first(), fallback: true }
+})
+const page = computed(() => result.value?.page)
+
+if (result.value?.fallback && page.value) {
+  useHead({
+    meta: [{ name: 'robots', content: 'noindex' }]
+  })
+}
 
 useSeoMeta({
   title: () => page.value?.head?.title || page.value?.title,

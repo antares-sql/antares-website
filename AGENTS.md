@@ -12,6 +12,7 @@ See also [DESIGN.md](DESIGN.md) for the visual language and the rules for UI cha
 | Framework | Nuxt 4 (`nuxt generate`: fully prerendered, no server at runtime), Vue 3 `<script setup lang="ts">` |
 | Styling | Tailwind CSS 3 (`tailwind.config.js`, `@tailwindcss/typography` for Markdown pages) + SCSS ([assets/scss/main.scss](assets/scss/main.scss)) |
 | Content | `@nuxt/content` 3 (Markdown in [content/](content/), collection in [content.config.ts](content.config.ts); needs `better-sqlite3`) |
+| i18n | `@nuxtjs/i18n` 10: English at the root, `de`, `es`, `fr`, `it`, `pt` (Brazilian) under `/<code>/` (see "Languages" below) |
 | UI libraries | `vue-tabler-icons` (generic icons), `aos` (scroll fade-in), `vue-github-button`, `@vueuse/core` |
 | Lint | ESLint 9 via `@nuxt/eslint` + `eslint-plugin-tailwindcss` (no stylistic rules) |
 | Deploy | GitHub Actions [main.yml](.github/workflows/main.yml), **manual** (`workflow_dispatch`): lint, generate, publish `dist/` to `gh-pages` (`public/CNAME`) |
@@ -29,7 +30,7 @@ They live next to this one (`../antares`, `../antares-nightly`) and are the sour
 ## Layout
 
 ```text
-app.vue                  Root: forces the dark theme, JSON-LD, AOS init; pages with definePageMeta({ bare: true }) skip header/footer
+app.vue                  Root: forces the dark theme, JSON-LD, AOS init, lang/canonical/hreflang (useLocaleHead); pages with definePageMeta({ bare: true }) skip header/footer
 pages/
   index.vue              Home: hero video, About, feature cards (BaseCard), value blocks (BaseGrid), supported databases (BaseStepper)
   downloads.vue          Download tables per OS: GitHub releases API, fetched client-side
@@ -42,10 +43,13 @@ components/
   AppFrame.vue           Framed app video/screenshot (poster, plays while visible)
   DownloadPlatform.vue   Download column of one OS
   DocsSidebar.vue        Menu of the guides (sticky column on desktop, collapsed on phones)
+  LanguageSwitcher.vue   Links to the current page in every language (dropdown in the header, list in the footer)
   The*.vue               Header (sticky) and footer
   theme-editor/          Theme editor parts; AntaresIcon.vue draws the app icon set
 content/                 Markdown pages (about.md, _privacy.md); _doc/ is excluded from the collection
   docs/                  Guides, one folder per section (see "Guides" below)
+  de/ es/ fr/ it/ pt/    Translations of the pages above, same file names (content/it/about.md → /it/about/)
+i18n/locales/            UI texts, one JSON per language (en.json is the reference)
 composables/             useDocsNavigation: the guide sections and their pages, for the menu and the docs index
 libs/
   getOS.ts               Visitor OS, to highlight the right download column
@@ -78,7 +82,8 @@ There is no typecheck script (`nuxi typecheck` needs `vue-tsc`, not installed). 
   and the tables fill in the browser. Stable is the first non-prerelease of `antares-sql/antares`, beta the first prerelease,
   nightly is `releases/latest` of `antares-sql/antares-nightly`. Assets are matched by file name regexes: when the app changes
   `artifactName`, update them. Rows without a matching asset are hidden. Unauthenticated API calls are limited to 60/hour per IP.
-- **Feature texts** (home cards, About, stepper): check them against the app `CHANGELOG.md`/`README.md` before writing.
+- **Feature texts** (home cards, About, stepper): check them against the app `CHANGELOG.md`/`README.md` before writing,
+  and change them in every language.
   The supported and coming databases follow the app README ("Currently supported").
 
 ## Guides
@@ -90,6 +95,24 @@ guides are built from these folders: a new section or page needs no code change.
 - Order the pages with a numeric prefix on the file name (`1.ollama.md`): it is not part of the URL.
 - The app links some guides (`AI_GUIDE_URL` in the antares repo): don't rename or move a guide it links.
 - Front matter as the existing guides: `title` (menu), `fullTitle` (h1), `description`, `head.title`.
+- Every guide has a translation in `content/<locale>/docs/`, same file name; links inside it point to the same language
+  (`/it/docs/ai-agents/ollama/`). A page not translated yet shows the English text at its localized URL, with `noindex`
+  (and out of the sitemap): translate it before the deploy.
+
+## Languages
+
+English is the source; `de`, `es`, `fr`, `it` and `pt` (Brazilian Portuguese, as the app) are full translations.
+
+- **UI texts** live in [i18n/locales/](i18n/locales/): add a key to `en.json` and to every other file. Use `t()`/`<i18n-t>` in
+  components and `useLocalePath()` for internal links. In messages, `|` (plural separator), `@`, `{` and `}` are syntax:
+  page titles with `|` are composed in code. Some messages hold trusted markup (`<br>`, `<b>`) and are rendered with `v-html`.
+- **Markdown pages**: one file per language, see "Layout" and "Guides".
+- **Labels of the app**: quote them as the app shows them in that language (its translations are in `antares/src/renderer/i18n/`).
+  Untranslated parts of the app (the AI agents labels, for now) stay in English in the guides.
+- **SEO**: `useLocaleHead()` in `app.vue` sets `<html lang>`, canonical, hreflang alternates (`x-default` is English) and `og:locale`;
+  the sitemap lists every URL with its alternates. There is no automatic redirect by browser language (it would need a cookie,
+  and the privacy policy promises none): the visitor picks the language with the switcher.
+- The theme editor and the stats page are English only (`definePageMeta({ i18n: false })`): link them without `localePath`.
 
 ## Home videos
 

@@ -2,12 +2,12 @@
   <footer id="app-footer" class="border-t border-white/5 bg-surface text-gray-300">
     <div class="mx-auto grid max-w-screen-xl gap-10 px-4 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] lg:px-8">
       <div class="space-y-3">
-        <NuxtLink to="/" class="flex items-center gap-3 text-gray-50">
+        <NuxtLink :to="localePath('/')" class="flex items-center gap-3 text-gray-50">
           <img src="~/assets/images/logo.png" class="h-8" alt="">
           <span class="text-lg font-semibold">Antares SQL</span>
         </NuxtLink>
         <p class="max-w-xs text-sm">
-          A modern, fast and productivity driven SQL client, forever 100% free and open source.
+          {{ t('footer.tagline') }}
         </p>
       </div>
       <nav v-for="column in columns" :key="column.title" :aria-label="column.title" class="space-y-3">
@@ -25,42 +25,60 @@
       </nav>
     </div>
     <div class="border-t border-white/5">
+      <nav :aria-label="t('nav.language')" class="mx-auto max-w-screen-xl px-4 pt-4 text-sm lg:px-8">
+        <LanguageSwitcher variant="list" />
+      </nav>
       <div class="mx-auto flex max-w-screen-xl flex-wrap justify-between gap-2 p-4 text-sm lg:px-8">
-        <span><span class="font-bold text-gray-50">Antares</span> by <a href="https://fabiodistasio.it" rel="author" class="font-bold text-accent-500 hover:underline" target="_blank">Fabio Di Stasio</a></span>
-        <span>Released under the <a href="https://github.com/antares-sql/antares/blob/master/LICENSE" target="_blank" class="hover:text-accent-500">MIT License</a></span>
+        <i18n-t keypath="footer.by" tag="span" scope="global">
+          <template #app>
+            <span class="font-bold text-gray-50">Antares</span>
+          </template>
+          <template #author>
+            <a href="https://fabiodistasio.it" rel="author" class="font-bold text-accent-500 hover:underline" target="_blank">Fabio Di Stasio</a>
+          </template>
+        </i18n-t>
+        <i18n-t keypath="footer.license" tag="span" scope="global">
+          <template #license>
+            <a href="https://github.com/antares-sql/antares/blob/master/LICENSE" target="_blank" class="hover:text-accent-500">{{ t('footer.licenseName') }}</a>
+          </template>
+        </i18n-t>
       </div>
     </div>
   </footer>
 </template>
 
 <script setup lang="ts">
-const columns = [
+const { t } = useI18n()
+const localePath = useLocalePath()
+
+// Internal links are localized, except the theme editor (English only)
+const columns = computed(() => [
   {
-    title: 'Product',
+    title: t('footer.product'),
     links: [
-      { title: 'Downloads', to: '/downloads' },
-      { title: 'Docs', to: '/docs' },
-      { title: 'Nightly builds', to: 'https://github.com/antares-sql/antares-nightly/releases' },
-      { title: 'Theme editor', to: '/theme-editor' },
-      { title: 'Theme gallery', to: 'https://github.com/antares-sql/themes' }
+      { title: t('footer.downloads'), to: localePath('/downloads') },
+      { title: t('footer.docs'), to: localePath('/docs') },
+      { title: t('footer.nightly'), to: 'https://github.com/antares-sql/antares-nightly/releases' },
+      { title: t('footer.themeEditor'), to: '/theme-editor' },
+      { title: t('footer.themeGallery'), to: 'https://github.com/antares-sql/themes' }
     ]
   },
   {
-    title: 'Community',
+    title: t('footer.community'),
     links: [
       { title: 'GitHub', to: 'https://github.com/antares-sql/antares' },
-      { title: 'Discussions', to: 'https://github.com/antares-sql/antares/discussions' },
-      { title: 'Report a bug', to: 'https://github.com/antares-sql/antares/issues' },
+      { title: t('footer.discussions'), to: 'https://github.com/antares-sql/antares/discussions' },
+      { title: t('footer.reportBug'), to: 'https://github.com/antares-sql/antares/issues' },
       { title: 'Mastodon', to: 'https://fosstodon.org/@AntaresSQL' }
     ]
   },
   {
-    title: 'Project',
+    title: t('footer.project'),
     links: [
-      { title: 'About', to: '/about' },
-      { title: 'Donate', to: 'https://www.paypal.com/paypalme/fabiodistasio' },
-      { title: 'Privacy', to: '/_privacy' }
+      { title: t('footer.about'), to: localePath('/about') },
+      { title: t('footer.donate'), to: 'https://www.paypal.com/paypalme/fabiodistasio' },
+      { title: t('footer.privacy'), to: localePath('/_privacy') }
     ]
   }
-]
+])
 </script>

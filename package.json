@@ -24,6 +24,7 @@
   "devDependencies": {
     "@nuxt/content": "^3.17.0",
     "@nuxt/eslint": "^1.17.0",
+    "@nuxtjs/i18n": "~10.8.0",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "@tailwindcss/typography": "^0.5.20",
     "@types/aos": "^3.0.8",

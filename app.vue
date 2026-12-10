@@ -15,18 +15,20 @@ import '@/assets/scss/main.scss'
 import BasePageContainer from './components/BasePageContainer.vue'
 
 const route = useRoute()
+const { t, locale } = useI18n()
 
 const siteUrl = 'https://antares-sql.app'
-const description = 'Antares SQL is a modern, fast and productivity driven SQL client for MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server, forever 100% free and open source.'
+const description = computed(() => t('meta.description'))
 
-// GitHub Pages serves every page at its trailing-slash URL (the others are 301 redirects)
-const canonicalUrl = computed(() => siteUrl + route.path.replace(/\/?$/, '/'))
+// <html lang>, canonical, hreflang alternates (x-default is English), og:url and og:locale of the current language
+const localeHead = useLocaleHead()
 
-const structuredData = JSON.stringify({
+const structuredData = computed(() => JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
   name: 'Antares SQL',
-  description,
+  description: description.value,
+  inLanguage: locale.value,
   url: `${siteUrl}/`,
   image: `${siteUrl}/images/og.png`,
   downloadUrl: `${siteUrl}/downloads/`,
@@ -53,12 +55,15 @@ const structuredData = JSON.stringify({
       'https://www.linkedin.com/in/distasiofabio/'
     ]
   }
-})
+}))
+
+// The English home comes without its trailing slash: link the URL GitHub Pages serves
+const withRootSlash = (url: unknown) => url === siteUrl ? `${siteUrl}/` : url
 
 useHead({
-  link: [
-    { rel: 'canonical', href: canonicalUrl }
-  ],
+  htmlAttrs: () => localeHead.value.htmlAttrs,
+  link: () => localeHead.value.link.map(link => ({ ...link, href: withRootSlash(link.href) })),
+  meta: () => localeHead.value.meta.map(meta => ({ ...meta, content: withRootSlash(meta.content) })),
   script: [
     {
       type: 'application/ld+json',
@@ -76,13 +81,12 @@ useHead({
 useSeoMeta({
   description,
   ogDescription: description,
-  ogUrl: canonicalUrl,
   ogSiteName: 'Antares SQL',
   ogType: 'website',
   ogImage: 'https://antares-sql.app/images/og.png',
   ogImageWidth: 1200,
   ogImageHeight: 630,
-  ogImageAlt: 'Antares SQL: open source SQL client made to be simple',
+  ogImageAlt: () => t('meta.ogImageAlt'),
   twitterCard: 'summary_large_image'
 })
 

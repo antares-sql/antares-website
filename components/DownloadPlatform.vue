@@ -10,7 +10,7 @@
       <h2 :id="`platform-${name}`" class="text-3xl font-bold">
         {{ name }}
       </h2>
-      <span v-if="current" class="rounded-full bg-accent-500/15 px-3 py-0.5 text-sm font-medium text-accent-400">Your system</span>
+      <span v-if="current" class="rounded-full bg-accent-500/15 px-3 py-0.5 text-sm font-medium text-accent-400">{{ t('downloads.yourSystem') }}</span>
     </header>
 
     <div v-for="group in groups" :key="group.label" class="space-y-2">
@@ -19,7 +19,7 @@
         <span v-if="group.version" class="font-mono text-xs normal-case tracking-normal text-gray-400">{{ group.version }}</span>
       </h3>
       <p v-if="group.loading" class="py-2 text-sm text-gray-400">
-        Loading…
+        {{ t('downloads.loading') }}
       </p>
       <ul v-else class="divide-y divide-white/5">
         <li v-for="row in group.rows" :key="row.url" class="flex items-center gap-3 py-2">
@@ -28,13 +28,13 @@
           <span v-if="row.channel" class="rounded-md px-2 py-0.5 text-xs font-medium" :class="channelClass[row.channel]" :title="row.version">{{ row.channel }}</span>
           <a
             :href="row.url"
-            :title="row.external ? row.title : `Download ${row.fileName}`"
+            :title="row.external ? row.title : t('downloads.download', { file: row.fileName })"
             :target="row.external ? '_blank' : undefined"
             class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-accent-600 text-white transition hover:bg-accent-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
           >
             <ExternalLinkIcon v-if="row.external" size="20" />
             <DownloadIcon v-else size="20" />
-            <span class="sr-only">{{ row.external ? row.title : `Download ${row.fileName}` }}</span>
+            <span class="sr-only">{{ row.external ? row.title : t('downloads.download', { file: row.fileName }) }}</span>
           </a>
         </li>
       </ul>
@@ -81,6 +81,8 @@ defineProps({
   current: { type: Boolean, default: false },
   groups: { type: Array as PropType<DownloadGroup[]>, required: true }
 })
+
+const { t } = useI18n()
 
 const channelClass = {
   beta: 'bg-accent-500/15 text-accent-400',

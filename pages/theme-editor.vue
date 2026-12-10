@@ -341,7 +341,8 @@ import { colorLabels, editorLabels, groupLabels, shapeLabels, slotLabel, syntaxL
 import type { Appearance, Catalog, GalleryEntry, Theme } from '~/libs/themeEditor/state'
 import { emptyTheme, sanitizeTheme, useThemeEditor } from '~/libs/themeEditor/state'
 
-definePageMeta({ bare: true })
+// English only: a tool mirroring the app, not indexed
+definePageMeta({ bare: true, i18n: false })
 
 const {
   catalog, loadError, theme, editedCount, previewSlot, load, loadGallery, galleryAsset, openGalleryTheme, exportTheme

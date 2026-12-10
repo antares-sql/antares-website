@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "description": "Antares SQL is a modern, fast and productivity driven SQL client for MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server, forever 100% free and open source.",
+    "ogImageAlt": "Antares SQL: open source SQL client made to be simple",
+    "tagline": "Free and Open Source SQL Client"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "docs": "Docs",
+    "community": "Community",
+    "news": "News",
+    "downloads": "Downloads",
+    "openMenu": "Open main menu",
+    "closeMenu": "Close main menu",
+    "githubRepo": "GitHub repository",
+    "mastodon": "Follow on Mastodon",
+    "language": "Language"
+  },
+  "footer": {
+    "tagline": "A modern, fast and productivity driven SQL client, forever 100% free and open source.",
+    "product": "Product",
+    "community": "Community",
+    "project": "Project",
+    "downloads": "Downloads",
+    "docs": "Docs",
+    "nightly": "Nightly builds",
+    "themeEditor": "Theme editor",
+    "themeGallery": "Theme gallery",
+    "discussions": "Discussions",
+    "reportBug": "Report a bug",
+    "about": "About",
+    "donate": "Donate",
+    "privacy": "Privacy",
+    "by": "{app} by {author}",
+    "license": "Released under the {license}",
+    "licenseName": "MIT License"
+  },
+  "home": {
+    "hero": {
+      "title": "Open source SQL client <br class=\"hidden lg:inline\">made to be simple.",
+      "lead": "A modern, fast and productivity driven, <br class=\"hidden lg:inline\"><strong class=\"font-bold\">forever 100% free</strong> solution with a focus on UX.",
+      "download": "Download Antares",
+      "worksWith": "Works with"
+    },
+    "about": {
+      "eyebrow": "About",
+      "title": "About Antares Project",
+      "p1": "{antares} is an SQL client that aims to become a useful and complete tool, especially for developers. It runs on Windows, Linux and macOS, ARM included, and works with {engines}; more databases are on the way.",
+      "p2": "Give it a try and {feedback}: it shapes what comes next.",
+      "feedback": "send us your feedback",
+      "wikipedia": "https://en.wikipedia.org/wiki/Antares"
+    },
+    "facts": {
+      "free": "Free and open source",
+      "engines": "Database engines, more coming",
+      "os": "Operating systems, ARM included",
+      "telemetry": "Telemetry or ads"
+    },
+    "cards": {
+      "schema": {
+        "eyebrow": "Schema diagram",
+        "title": "Simple, but complete",
+        "subtitle": "Features in the right places,<br> not hundreds of tiny buttons or submenus.",
+        "content": "<p>Antares SQL is driven by the idea of a <b>full featured</b> tool, <b>fast</b> and with a <b>modern and intuitive UI</b>: every feature is a few clicks away, productivity comes first.</p><p>Right-click a schema to open its <b>diagram</b>: tables and foreign keys at a glance, to drag around and zoom, with the relations of the selected table highlighted.</p>"
+      },
+      "query": {
+        "eyebrow": "Query editor",
+        "title": "Autocomplete or format your queries",
+        "subtitle": "Built-in autocomplete and database suggestions<br> speed up the writing of your queries.",
+        "content": "<p>The query editor speaks the SQL dialect of each database and suggests tables, columns and keywords while you type.</p><p>With the formatter (<b>Ctrl + B</b>) the queries you write become even more readable.</p>"
+      },
+      "importExport": {
+        "eyebrow": "Import and export",
+        "title": "Move your data around",
+        "subtitle": "Plain SQL dumps,<br> between any of your connections.",
+        "content": "<p>Export a whole schema, or only the tables you need, to a <b>.sql</b> file and import it on another connection in a few clicks, with MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server.</p><p>Antares also imports the dumps made by <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> and <b>pgAdmin</b>, so moving from another tool is easy.</p>"
+      }
+    },
+    "themes": {
+      "eyebrow": "Themes",
+      "title": "Make it yours",
+      "lead": "Light or dark, high contrast or your favorite editor colors.",
+      "text": "Install themes from the gallery right inside the app: each one restyles the whole interface together with the code editor. Want your own? Design it in the theme editor with a live preview, then share it in the gallery.",
+      "editor": "Open the theme editor",
+      "gallery": "Browse the gallery"
+    },
+    "values": {
+      "eyebrow": "Principles",
+      "title": "Made by developers, for the community",
+      "free": {
+        "title": "Free and open source",
+        "content": "No paid content, subscriptions or ads. Antares will always be 100% free and open source."
+      },
+      "evolving": {
+        "title": "Always evolving",
+        "content": "Antares is a constantly developing project, and every update brings new features."
+      },
+      "community": {
+        "title": "Community driven",
+        "content": "We pay close attention to our users' feedback to create a useful tool for the community."
+      },
+      "private": {
+        "title": "Private",
+        "content": "No spyware, telemetry or other background activities. Spontaneous feedback is enough."
+      }
+    },
+    "databases": {
+      "eyebrow": "Databases",
+      "title": "Supported Databases",
+      "lead": "Antares SQL supports MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server. DuckDB is the next one, and more databases will come in future releases.",
+      "supported": "Supported",
+      "coming": "Coming",
+      "more": "More..."
+    },
+    "cta": {
+      "title": "Ready to give it a try?",
+      "text": "Free forever, for Windows, Linux and macOS.",
+      "download": "Download",
+      "star": "Star on GitHub"
+    }
+  },
+  "ai": {
+    "eyebrow": "AI agents",
+    "title": "Bring your own AI",
+    "lead": "Pair Antares with the agent you already use, <br class=\"hidden lg:inline\">or keep everything on your computer with Ollama.",
+    "p1": "There is no Antares AI to subscribe to and no model picked for you: connect Claude or GitHub Copilot with your own account, any agent that speaks ACP, or a local model through the built-in Ollama agent.",
+    "p2": "The agent reads the structure of your databases, never the data, and writes queries in a tab. You choose the connections it can see, and you run the SQL.",
+    "start": "Get started",
+    "ollama": "Local models with Ollama",
+    "listLabel": "Agents you can use",
+    "local": "local",
+    "yourAgent": "Your agent",
+    "notes": {
+      "ollama": "nothing leaves your computer",
+      "claude": "with your Claude plan",
+      "copilot": "with your Copilot plan",
+      "custom": "any ACP agent"
+    }
+  },
+  "downloads": {
+    "ogTitle": "Download Antares SQL",
+    "description": "Download Antares SQL for Windows, Linux and macOS: installers, portable, AppImage, deb, store packages, plus beta and nightly builds.",
+    "heading": "One application, <br class=\"hidden sm:inline\">different platforms.",
+    "lead": "Download Antares SQL for your favorite OS and in the distribution that fits your needs.",
+    "latestStable": "Latest stable:",
+    "releaseNotes": "Release notes",
+    "msStore": "Get it from Microsoft Store",
+    "flathub": "Download on Flathub",
+    "snap": "Get it from the Snap Store",
+    "aur": "Get it from AUR",
+    "macInstall": "How to install on macOS",
+    "macInstallUrl": "https://support.apple.com/guide/mac-help/mh40616/mac",
+    "preTitle": "About pre-release builds",
+    "preP1": "<b class=\"text-gray-50\">Beta</b> versions are release candidates of the next version. <b class=\"text-gray-50\">Nightly</b> builds are made every night from the <code class=\"rounded bg-white/10 px-1 font-mono text-sm\">develop</code> branch, to try the latest features before they are released: they are <strong class=\"text-gray-50\">untested</strong> and may be unstable. For everyday use, prefer the stable version.",
+    "preP2": "Antares Nightly is a separate app with its own settings: it installs side by side with the stable version and auto-updates to newer nightlies (on macOS, download each new nightly by hand).",
+    "latestNightly": "Latest: {name}.",
+    "allNightly": "All nightly builds",
+    "stable": "Stable",
+    "prerelease": "Pre-release",
+    "yourSystem": "Your system",
+    "loading": "Loading…",
+    "download": "Download {file}",
+    "all": "All",
+    "installer": "Installer (.exe)",
+    "portable": "Portable (.exe)",
+    "apt": "APT repository",
+    "aptTitle": "Install from the APT repository (instructions)"
+  },
+  "docs": {
+    "title": "Docs",
+    "ogTitle": "Antares SQL docs",
+    "lead": "Guides to set up and use the features of Antares SQL.",
+    "description": "Guides to set up and use the features of Antares SQL, the free and open source SQL client.",
+    "overview": "Overview",
+    "menu": "Docs menu",
+    "all": "All docs"
+  },
+  "notFound": {
+    "title": "Page not found!",
+    "home": "Go to Home",
+    "short": "Page not found"
+  }
+}

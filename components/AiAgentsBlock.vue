@@ -8,29 +8,26 @@
     <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
       <div class="space-y-5 text-center lg:text-left">
         <p class="flex items-center justify-center gap-3 lg:justify-start">
-          <span class="text-sm font-bold uppercase tracking-widest text-cyan-300">AI agents</span>
+          <span class="text-sm font-bold uppercase tracking-widest text-cyan-300">{{ t('ai.eyebrow') }}</span>
           <span class="rounded-full border border-cyan-300/40 px-2 py-0.5 font-mono text-xs text-cyan-200">beta</span>
         </p>
         <h2 class="text-4xl font-bold leading-tight">
-          Bring your own AI
+          {{ t('ai.title') }}
         </h2>
-        <p class="text-xl text-indigo-100">
-          Pair Antares with the agent you already use, <br class="hidden lg:inline">or keep everything on your computer with Ollama.
+        <!-- eslint-disable-next-line vue/no-v-html -- trusted markup from the locale files -->
+        <p class="text-xl text-indigo-100" v-html="t('ai.lead')" />
+        <p class="text-lg text-indigo-200">
+          {{ t('ai.p1') }}
         </p>
         <p class="text-lg text-indigo-200">
-          There is no Antares AI to subscribe to and no model picked for you: connect Claude or GitHub Copilot with your own account,
-          any agent that speaks ACP, or a local model through the built-in Ollama agent.
-        </p>
-        <p class="text-lg text-indigo-200">
-          The agent reads the structure of your databases, never the data, and writes queries in a tab.
-          You choose the connections it can see, and you run the SQL.
+          {{ t('ai.p2') }}
         </p>
         <div class="flex flex-wrap justify-center gap-3 pt-2 lg:justify-start">
-          <BaseButton to="/docs/ai-agents/" variant="light">
-            Get started
+          <BaseButton :to="localePath('/docs/ai-agents')" variant="light">
+            {{ t('ai.start') }}
           </BaseButton>
-          <BaseButton to="/docs/ai-agents/ollama/" variant="ghost">
-            <AntaresIcon name="brand:ollama" size="20" /> Local models with Ollama
+          <BaseButton :to="localePath('/docs/ai-agents/ollama')" variant="ghost">
+            <AntaresIcon name="brand:ollama" size="20" /> {{ t('ai.ollama') }}
           </BaseButton>
         </div>
       </div>
@@ -38,7 +35,7 @@
       <div class="relative mx-auto w-full max-w-md">
         <!-- The "cable" the agents are plugged into -->
         <div class="absolute inset-y-8 left-11 w-px bg-gradient-to-b from-cyan-300/60 via-indigo-300/30 to-transparent" aria-hidden="true" />
-        <ul class="relative space-y-3" aria-label="Agents you can use">
+        <ul class="relative space-y-3" :aria-label="t('ai.listLabel')">
         <li
           v-for="agent in agents"
           :key="agent.name"
@@ -59,7 +56,7 @@
           <span
             v-if="agent.local"
             class="ml-auto hidden shrink-0 rounded-full bg-cyan-300/15 px-2.5 py-1 font-mono text-xs text-cyan-200 sm:inline"
-          >local</span>
+          >{{ t('ai.local') }}</span>
         </li>
         </ul>
       </div>
@@ -72,11 +69,14 @@ import AntaresIcon from '~/components/theme-editor/AntaresIcon.vue'
 import BaseButton from '~/components/BaseButton.vue'
 
 // Agents of the guides (content/docs/ai-agents), local first; the last row stands for any ACP agent
-const agents = [
-  { name: 'Ollama', icon: 'brand:ollama', note: 'nothing leaves your computer', local: true },
-  { name: 'Claude', icon: 'brand:claude', note: 'with your Claude plan' },
-  { name: 'GitHub Copilot', icon: 'brand:copilot', note: 'with your Copilot plan' },
-  { name: 'Your agent', icon: 'plug', note: 'any ACP agent', custom: true }
-]
+const { t } = useI18n()
+const localePath = useLocalePath()
+
+const agents = computed(() => [
+  { name: 'Ollama', icon: 'brand:ollama', note: t('ai.notes.ollama'), local: true },
+  { name: 'Claude', icon: 'brand:claude', note: t('ai.notes.claude') },
+  { name: 'GitHub Copilot', icon: 'brand:copilot', note: t('ai.notes.copilot') },
+  { name: t('ai.yourAgent'), icon: 'plug', note: t('ai.notes.custom'), custom: true }
+])
 </script>
 

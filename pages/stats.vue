@@ -112,6 +112,8 @@
 import { RefreshIcon } from 'vue-tabler-icons'
 import BaseButton from '~/components/BaseButton.vue'
 
+definePageMeta({ i18n: false })
+
 const RELEASES_PER_CHANNEL = 3
 
 type Asset = { name: string, download_count: number }

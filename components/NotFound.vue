@@ -1,7 +1,7 @@
 <template>
   <div class="overflow-hidden">
     <Head>
-      <Title>Page not found | Antares SQL</Title>
+      <Title>{{ t('notFound.short') }} | Antares SQL</Title>
       <Meta name="robots" content="noindex" />
     </Head>
     <BasePageContent>
@@ -9,10 +9,10 @@
         <div class="space-y-10 pt-44 text-center">
           <Error404Icon class="mx-auto text-accent-500" size="128" stroke-width="1.5" />
           <h1 class="text-5xl font-bold text-gray-50 sm:text-7xl">
-            Page not found!
+            {{ t('notFound.title') }}
           </h1>
-          <BaseButton to="/" size="lg">
-            <Home2Icon /> Go to Home
+          <BaseButton :to="localePath('/')" size="lg">
+            <Home2Icon /> {{ t('notFound.home') }}
           </BaseButton>
         </div>
       </div>
@@ -22,4 +22,7 @@
 <script setup>
 import { Home2Icon, Error404Icon } from 'vue-tabler-icons'
 import BaseButton from './BaseButton.vue'
+
+const { t } = useI18n()
+const localePath = useLocalePath()
 </script>

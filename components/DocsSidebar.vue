@@ -1,5 +1,5 @@
 <template>
-  <nav aria-label="Docs" class="rounded-2xl bg-surface ring-1 ring-white/5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:rounded-none lg:bg-transparent lg:ring-0">
+  <nav :aria-label="t('docs.title')" class="rounded-2xl bg-surface ring-1 ring-white/5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:rounded-none lg:bg-transparent lg:ring-0">
     <!-- Phones: a collapsed menu above the page; desktop: always open -->
     <button
       type="button"
@@ -8,19 +8,19 @@
       :aria-expanded="isOpen"
       @click="isOpen = !isOpen"
     >
-      Docs menu
+      {{ t('docs.menu') }}
       <ChevronDownIcon class="transition" :class="{ 'rotate-180': isOpen }" />
     </button>
     <div id="docs-menu" class="space-y-8 px-5 pb-5 lg:block lg:p-0" :class="[isOpen ? 'block' : 'hidden']">
-      <NuxtLink to="/docs" class="block text-gray-400 transition hover:text-gray-50">
-        All docs
+      <NuxtLink :to="localePath('/docs')" class="block text-gray-400 transition hover:text-gray-50">
+        {{ t('docs.all') }}
       </NuxtLink>
       <div v-for="section in sections" :key="section.path" class="space-y-3">
         <h2 class="text-sm font-bold uppercase tracking-widest text-gray-400">
           {{ section.title }}
         </h2>
         <ul class="border-l border-line">
-          <li v-for="link in [{ title: 'Overview', path: section.path }, ...section.pages]" :key="link.path">
+          <li v-for="link in [{ title: t('docs.overview'), path: section.path }, ...section.pages]" :key="link.path">
             <NuxtLink
               :to="link.path"
               class="-ml-px block border-l py-1.5 pl-4 transition"
@@ -40,11 +40,14 @@
 import { ChevronDownIcon } from 'vue-tabler-icons'
 
 const route = useRoute()
+const { t } = useI18n()
+const localePath = useLocalePath()
 const { sections } = await useDocsNavigation()
 const isOpen = ref(false)
 
-// GitHub Pages serves the pages at /docs/x/, the content paths have no trailing slash
-const isCurrent = (path: string) => route.path.replace(/(.)\/$/, '$1') === path
+// GitHub Pages serves the pages at /docs/x/: compare without the trailing slash
+const withoutSlash = (path: string) => path.replace(/(.)\/$/, '$1')
+const isCurrent = (path: string) => withoutSlash(route.path) === withoutSlash(path)
 
 watch(() => route.path, () => {
   isOpen.value = false
