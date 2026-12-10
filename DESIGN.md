@@ -31,7 +31,7 @@ The roles have names in [tailwind.config.js](tailwind.config.js): use them inste
 | Accent text and links | `text-accent-500` (orange) |
 | Accent fills (download buttons, completed steps) | `bg-accent-600`, hover `bg-accent-500` |
 | Nightly builds | `purple-300`/`purple-500` tints, next to the orange of beta |
-| AI agents block (home only) | `bg-indigo-950` box with a dot grid and cyan/violet glows; `text-cyan-300` eyebrow, `text-indigo-100`/`indigo-200` text, rows `bg-white/5 ring-white/10`. Its own cool palette breaks the orange page on purpose: don't reuse it elsewhere |
+| AI agents block (home only) | indigo → violet → purple `950` gradient box (warmed toward the orange page), slowly shifting with `gradient-animate` at 12 s, with a dot grid and cyan/fuchsia glows; `text-cyan-300` eyebrow, `text-indigo-100`/`indigo-200` text, rows `bg-white/5 ring-white/10`. Its own cool palette breaks the orange page on purpose: don't reuse it elsewhere |
 | Focus ring | `focus-visible:ring-2 focus-visible:ring-blue-400` |
 
 **Signature gradient**: `bg-gradient-to-tl from-rose-400 via-orange-500 to-purple-500` with the `gradient-animate` class

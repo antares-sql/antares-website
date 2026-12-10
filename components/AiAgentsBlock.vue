@@ -1,9 +1,9 @@
 <template>
   <!-- AI agents (home): a boxed block in its own indigo/cyan palette, to break the open orange sections (DESIGN.md → Color) -->
-  <div class="relative isolate overflow-hidden rounded-3xl bg-indigo-950 px-6 py-12 text-gray-50 ring-1 ring-indigo-300/15 lg:p-16">
+  <div class="gradient-animate relative isolate overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-violet-950 to-purple-950 px-6 py-12 text-gray-50 ring-1 ring-indigo-300/15 [animation-duration:12s] lg:p-16">
     <div class="absolute inset-0 -z-10 bg-[radial-gradient(rgb(165_180_252/0.16)_1px,transparent_1px)] bg-[length:22px_22px] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" aria-hidden="true" />
     <div class="absolute -right-32 -top-32 -z-10 size-96 rounded-full bg-cyan-400/20 blur-3xl" aria-hidden="true" />
-    <div class="absolute -bottom-40 -left-24 -z-10 size-96 rounded-full bg-violet-500/20 blur-3xl" aria-hidden="true" />
+    <div class="absolute -bottom-40 -left-24 -z-10 size-96 rounded-full bg-fuchsia-500/20 blur-3xl" aria-hidden="true" />
 
     <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
       <div class="space-y-5 text-center lg:text-left">
@@ -49,7 +49,7 @@
               ? 'bg-white/10 ring-1 ring-cyan-300/40 backdrop-blur'
               : 'bg-white/5 ring-1 ring-white/10 backdrop-blur'"
         >
-          <span class="grid size-14 shrink-0 place-items-center rounded-xl bg-indigo-900 ring-1 ring-white/10">
+          <span class="grid size-14 shrink-0 place-items-center rounded-xl bg-violet-900 ring-1 ring-white/10">
             <AntaresIcon :name="agent.icon" size="30" />
           </span>
           <span class="min-w-0 text-left">
