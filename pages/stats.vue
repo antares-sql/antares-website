@@ -185,7 +185,10 @@ function classify (name: string) {
   return { key: `${os}|${format}|${arch}`, os, format, arch, order }
 }
 
-const packagesOf = (release: Release) => release.assets.filter(a => PACKAGE_PATTERN.test(a.name))
+/** The macOS .zip is built together with the .dmg and tied to it: not tracked as a package of its own */
+const isTracked = (name: string) => PACKAGE_PATTERN.test(name) && !/mac.*\.zip$/i.test(name)
+
+const packagesOf = (release: Release) => release.assets.filter(a => isTracked(a.name))
 
 /** Table of a channel: one column per recent release, the totals over every release of the channel (newest first) */
 function buildChannel (label: string, repo: string, allReleases: Release[]) {
