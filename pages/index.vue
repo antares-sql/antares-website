@@ -244,6 +244,11 @@ const steps = computed<Step[]>(() => [
   { title: 'Firebird SQL', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'complete', icons: ['brand:firebird'] },
   { title: 'SQL Server', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'incomplete', icons: ['brand:sqlserver'] },
   { title: 'DuckDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:duckdb'] },
+  { title: 'YugabyteDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:yugabytedb'] },
+  { title: 'TiDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:tidb'] },
+  { title: 'libSQL', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:libsql'] },
+  { title: 'ClickHouse', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:clickhouse'] },
+  { title: 'CockroachDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:cockroachdb'] },
   { title: t('home.databases.more'), subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: false, icons: ['database'] }
 ])
 </script>

@@ -91,7 +91,7 @@ a forced break there leaves single words on a line.
 | `SectionHeader` | Intro of every section: eyebrow, title, lead (trusted markup) and a slot for text and buttons; `align` left (default, centered on phones) or center |
 | `BaseCard` | Feature: `SectionHeader` with the content on one side, the `AppFrame` over a rotated gradient slab on the other (`mediaPosition` alternates right/left) |
 | `BaseGrid` | Value blocks without boxes: icon in an accent-tinted tile, title, text |
-| `BaseStepper` | Supported databases timeline, horizontal on desktop and vertical on phones: `complete` steps are filled orange with orange segments, coming ones dashed outlines |
+| `BaseStepper` | Supported databases timeline, a winding path on desktop (rows of `perRow`, every other row reversed, U-turns between rows) and vertical on phones: `complete` steps are filled orange with orange segments, coming ones dashed outlines |
 | `DownloadPlatform` | Download column of an OS: groups (Stable with its version, Pre-release with beta/nightly badges), rows with a download icon button, a slot for store badges; `current` highlights the visitor's OS (first on phones) |
 | `DocsSidebar` | Menu of the guides beside every page under `/docs/`: sticky column on desktop, collapsed "Docs menu" on phones; one group label per section, the current page in accent with an accent left border |
 | `AiAgentsBlock` | AI agents section of the home: intro and links to the guides, list of the agents of the guides (brand icons) plus a dashed "Your agent" row; Ollama highlighted as local |
