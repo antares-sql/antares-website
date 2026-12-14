@@ -35,6 +35,26 @@ Se i tuoi dati non devono lasciare il computer, usa Ollama: il modello gira in l
 
 Ogni connessione parte con l'agente spento: sei tu a scegliere dove può guardare.
 
+## Flatpak e Snap
+
+Su Linux, Claude, GitHub Copilot e gli agenti personalizzati sono programmi installati sul tuo sistema, fuori dalla sandbox delle versioni Flatpak e Snap di Antares. L'agente Ollama integrato funziona in tutte le versioni senza passaggi in più.
+
+- **Flatpak**: Antares avvia l'agente sul tuo sistema, ma il Flatpak può farlo solo dopo che l'hai permesso. Esegui una volta in un terminale, poi riavvia Antares:
+
+  ```bash
+  flatpak override --user --talk-name=org.freedesktop.Flatpak it.fabiodistasio.AntaresSQL
+  ```
+
+  Con [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal){:target="_blank"}: seleziona Antares SQL e aggiungi `org.freedesktop.Flatpak` in **Session Bus → Talks**. Senza questo permesso, **Test** e la chat si fermano con "The agent command was not found".
+
+  Il permesso consente ad Antares di avviare qualsiasi programma sul tuo sistema, non solo l'agente: aggiungilo solo se usi Claude, Copilot o un agente personalizzato. Per toglierlo:
+
+  ```bash
+  flatpak override --user --no-talk-name=org.freedesktop.Flatpak it.fabiodistasio.AntaresSQL
+  ```
+
+- **Snap**: la sua sandbox non può avviare programmi installati sul sistema, quindi è disponibile solo l'agente Ollama. Per usare Claude, Copilot o un agente personalizzato, installa la [versione Flatpak, deb o AppImage](/it/docs/installation/linux/).
+
 ## Cosa vede l'agente
 
 - **La struttura** della connessione: schemi, tabelle, viste, colonne, indici, chiavi esterne e commenti.
