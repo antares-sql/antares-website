@@ -96,7 +96,15 @@ export const colorLabels: Record<string, [string, string]> = {
   'type-enum': ['Enum', 'Enum and set values'],
   'type-unknown': ['Unknown', 'Other types, NULL'],
   'size-chart-fill': ['Size chart', 'Table size pie in the explorer bar'],
-  'size-chart-track': ['Size chart track', 'Empty part of the size pie']
+  'size-chart-track': ['Size chart track', 'Empty part of the size pie'],
+  'chart-series-1': ['Chart series 1', 'First series of the query result charts (lines, bars, slices)'],
+  'chart-series-2': ['Chart series 2', 'Second series of the query result charts (lines, bars, slices)'],
+  'chart-series-3': ['Chart series 3', 'Third series of the query result charts (lines, bars, slices)'],
+  'chart-series-4': ['Chart series 4', 'Fourth series of the query result charts (lines, bars, slices)'],
+  'chart-series-5': ['Chart series 5', 'Fifth series of the query result charts (lines, bars, slices)'],
+  'chart-series-6': ['Chart series 6', 'Sixth series of the query result charts (lines, bars, slices)'],
+  'chart-series-7': ['Chart series 7', 'Seventh series of the query result charts (lines, bars, slices)'],
+  'chart-series-8': ['Chart series 8', 'Eighth series of the query result charts (lines, bars, slices)']
 }
 
 export const shapeLabels: Record<string, [string, string]> = {
