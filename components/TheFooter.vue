@@ -77,7 +77,9 @@ const columns = computed(() => [
     links: [
       { title: t('footer.about'), to: localePath('/about') },
       { title: t('footer.donate'), to: 'https://www.paypal.com/paypalme/fabiodistasio' },
-      { title: t('footer.privacy'), to: localePath('/_privacy') }
+      { title: t('footer.privacy'), to: localePath('/_privacy') },
+      // Same English wording in every language: SignPath requires it on the home and on the downloads page
+      { title: 'Code signing policy', to: localePath('/code-signing-policy') }
     ]
   }
 ])
