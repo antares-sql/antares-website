@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "description": "Antares SQL 是一款现代、快速且注重生产力的 SQL 客户端，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server，永久 100% 免费且开源。",
+    "ogImageAlt": "Antares SQL：力求简单的开源 SQL 客户端",
+    "tagline": "免费开源的 SQL 客户端"
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "docs": "文档",
+    "community": "社区",
+    "news": "新闻",
+    "downloads": "下载",
+    "openMenu": "打开主菜单",
+    "closeMenu": "关闭主菜单",
+    "githubRepo": "GitHub 仓库",
+    "mastodon": "在 Mastodon 上关注",
+    "language": "语言"
+  },
+  "footer": {
+    "tagline": "一款现代、快速且注重生产力的 SQL 客户端，永久 100% 免费且开源。",
+    "product": "产品",
+    "community": "社区",
+    "project": "项目",
+    "downloads": "下载",
+    "docs": "文档",
+    "nightly": "Nightly 构建",
+    "themeEditor": "主题编辑器",
+    "themeGallery": "主题库",
+    "discussions": "讨论",
+    "reportBug": "报告错误",
+    "about": "关于",
+    "donate": "捐赠",
+    "privacy": "隐私",
+    "by": "{app}，作者：{author}",
+    "license": "基于 {license} 发布",
+    "licenseName": "MIT License"
+  },
+  "home": {
+    "hero": {
+      "title": "力求简单的<br class=\"hidden lg:inline\">开源 SQL 客户端。",
+      "lead": "一款现代、快速且注重生产力的解决方案，<br class=\"hidden lg:inline\"><strong class=\"font-bold\">永久 100% 免费</strong>，专注于用户体验。",
+      "download": "下载 Antares",
+      "worksWith": "支持"
+    },
+    "about": {
+      "eyebrow": "关于",
+      "title": "关于 Antares 项目",
+      "p1": "{antares} 是一款旨在成为实用、完整工具的 SQL 客户端，尤其面向开发者。它可运行于 Windows、Linux 和 macOS（包括 ARM），并支持 {engines}；未来还会支持更多数据库。",
+      "p2": "试用一下并{feedback}，你的意见将决定下一步的方向。",
+      "feedback": "向我们反馈",
+      "wikipedia": "https://en.wikipedia.org/wiki/Antares"
+    },
+    "facts": {
+      "free": "免费且开源",
+      "engines": "数据库引擎，更多即将推出",
+      "os": "操作系统，包括 ARM",
+      "telemetry": "遥测或广告"
+    },
+    "cards": {
+      "schema": {
+        "eyebrow": "数据库模式图",
+        "title": "简单而完整",
+        "subtitle": "功能布局合理，<br>不会堆砌数百个小按钮或子菜单。",
+        "content": "<p>Antares SQL 的理念是打造一款<b>功能全面</b>、<b>快速</b>且拥有<b>现代直观界面</b>的工具：每项功能只需点击几下，生产力始终优先。</p><p>右键点击模式（schema）即可打开其<b>图表</b>：表和外键一目了然，可拖动和缩放，并高亮所选表的关系。</p>"
+      },
+      "query": {
+        "eyebrow": "查询编辑器",
+        "title": "自动完成或格式化查询",
+        "subtitle": "内置自动完成功能和数据库建议<br> 可加快查询编写。",
+        "content": "<p>查询编辑器会识别每个数据库的 SQL 方言，并在你输入时建议表、列和关键字。</p><p>使用格式化器（<b>Ctrl + B</b>），你编写的查询将更加易读。</p>"
+      },
+      "importExport": {
+        "eyebrow": "导入与导出",
+        "title": "轻松移动数据",
+        "subtitle": "纯 SQL 转储，<br> 可在任意连接之间传输。",
+        "content": "<p>只需点击几下，即可将整个模式或仅所需的表导出为 <b>.sql</b> 文件，并导入到其他连接，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server。</p><p>Antares 还可以导入由 <b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b> 和 <b>pgAdmin</b> 创建的转储，因此从其他工具迁移也很轻松。</p>"
+      }
+    },
+    "themes": {
+      "eyebrow": "主题",
+      "title": "打造专属风格",
+      "lead": "浅色或深色、高对比度或你喜欢的编辑器配色。",
+      "text": "直接在应用内安装主题库中的主题：每个主题都会同时重新设计整个界面和代码编辑器。想创建自己的主题？在主题编辑器中实时预览并设计，然后分享到主题库。",
+      "editor": "打开主题编辑器",
+      "gallery": "浏览主题库"
+    },
+    "values": {
+      "eyebrow": "原则",
+      "title": "由开发者打造，服务社区",
+      "free": {
+        "title": "免费且开源",
+        "content": "没有付费内容、订阅或广告。Antares 将永远 100% 免费且开源。"
+      },
+      "evolving": {
+        "title": "持续进化",
+        "content": "Antares 是一个持续开发的项目，每次更新都会带来新功能。"
+      },
+      "community": {
+        "title": "社区驱动",
+        "content": "我们密切关注用户反馈，以便为社区打造实用工具。"
+      },
+      "private": {
+        "title": "注重隐私",
+        "content": "没有间谍软件、遥测或其他后台活动。自发反馈就足够了。"
+      }
+    },
+    "databases": {
+      "eyebrow": "数据库",
+      "title": "受支持的数据库",
+      "lead": "Antares SQL 支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server。DuckDB 将是下一个受支持的数据库，未来版本还会加入更多数据库。",
+      "supported": "已支持",
+      "coming": "即将推出",
+      "more": "更多数据库..."
+    },
+    "cta": {
+      "title": "准备好试用了吗？",
+      "text": "永远免费，适用于 Windows、Linux 和 macOS。",
+      "download": "下载",
+      "star": "在 GitHub 上加星"
+    }
+  },
+  "ai": {
+    "eyebrow": "AI 智能体",
+    "title": "使用你自己的 AI",
+    "lead": "将 Antares 与你已在使用的智能体配对，<br class=\"hidden lg:inline\">或通过 Ollama 将所有内容保留在你的电脑上。",
+    "p1": "这里没有需要订阅的 Antares AI，也不会为你指定模型：你可以使用自己的账户连接 Claude 或 GitHub Copilot、任何支持 ACP 的智能体，或通过内置 Ollama 智能体使用本地模型。",
+    "p2": "智能体会读取数据库结构，而不会读取数据，并在标签页中编写查询。你可以选择智能体可查看的连接，并由你运行 SQL。",
+    "start": "开始使用",
+    "ollama": "通过 Ollama 使用本地模型",
+    "listLabel": "可使用的智能体",
+    "local": "本地",
+    "yourAgent": "你的智能体",
+    "notes": {
+      "ollama": "不会有任何数据离开你的电脑",
+      "claude": "使用你的 Claude 方案",
+      "copilot": "使用你的 Copilot 方案",
+      "custom": "任意 ACP 智能体"
+    }
+  },
+  "downloads": {
+    "ogTitle": "下载 Antares SQL",
+    "description": "下载适用于 Windows、Linux 和 macOS 的 Antares SQL：包含安装程序、便携版、AppImage、deb 包、商店包以及 beta 和 nightly 构建。",
+    "heading": "一个应用，<br class=\"hidden sm:inline\">支持不同平台。",
+    "lead": "为你常用的操作系统下载 Antares SQL，并选择符合需求的发行格式。",
+    "latestStable": "最新稳定版：",
+    "releaseNotes": "发行说明",
+    "msStore": "从 Microsoft Store 获取",
+    "flathub": "从 Flathub 下载",
+    "snap": "从 Snap Store 获取",
+    "aur": "从 AUR 获取",
+    "macInstall": "如何在 macOS 上安装",
+    "macInstallUrl": "https://support.apple.com/guide/mac-help/mh40616/mac",
+    "preTitle": "关于预发布构建",
+    "preP1": "<b class=\"text-gray-50\">Beta</b> 版是下一版本的候选版本。<b class=\"text-gray-50\">Nightly</b> 构建会在每天夜间根据 <code class=\"rounded bg-white/10 px-1 font-mono text-sm\">develop</code> 分支生成，让你能在正式发布前试用最新功能：这些构建<strong class=\"text-gray-50\">未经测试</strong>，可能不稳定。日常使用请优先选择稳定版。",
+    "preP2": "Antares Nightly 是独立应用，拥有自己的设置：它与稳定版并列安装，并会自动更新到更新的 nightly 构建（在 macOS 上，需要手动下载每个新版本的 nightly）。",
+    "latestNightly": "最新版本：{name}。",
+    "allNightly": "所有 nightly 构建",
+    "stable": "稳定版",
+    "prerelease": "预发布版",
+    "yourSystem": "你的系统",
+    "loading": "正在加载…",
+    "download": "下载 {file}",
+    "all": "全部",
+    "installer": "安装程序 (.exe)",
+    "portable": "便携版 (.exe)",
+    "apt": "APT 软件源",
+    "aptTitle": "从 APT 软件源安装（说明）"
+  },
+  "docs": {
+    "title": "文档",
+    "ogTitle": "Antares SQL 文档",
+    "lead": "介绍如何设置和使用 Antares SQL 各项功能的指南。",
+    "description": "介绍如何设置和使用免费开源 SQL 客户端 Antares SQL 的指南。",
+    "overview": "概览",
+    "menu": "文档菜单",
+    "all": "全部文档"
+  },
+  "notFound": {
+    "title": "找不到页面！",
+    "home": "返回首页",
+    "short": "找不到页面"
+  }
+}

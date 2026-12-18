@@ -9,6 +9,9 @@
         <p class="max-w-xs text-sm">
           {{ t('footer.tagline') }}
         </p>
+        <nav :aria-label="t('nav.language')" class="flex pt-2">
+          <LanguageSwitcher variant="footer" />
+        </nav>
       </div>
       <nav v-for="column in columns" :key="column.title" :aria-label="column.title" class="space-y-3">
         <h2 class="text-sm font-bold uppercase tracking-widest text-gray-50">
@@ -25,9 +28,6 @@
       </nav>
     </div>
     <div class="border-t border-white/5">
-      <nav :aria-label="t('nav.language')" class="mx-auto max-w-screen-xl px-4 pt-4 text-sm lg:px-8">
-        <LanguageSwitcher variant="list" />
-      </nav>
       <div class="mx-auto flex max-w-screen-xl flex-wrap justify-between gap-2 p-4 text-sm lg:px-8">
         <i18n-t keypath="footer.by" tag="span" scope="global">
           <template #app>

@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "description": "Antares SQLは、MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverに対応した、モダンで高速な生産性重視のSQLクライアントです。永久に100%無料でオープンソースです。",
+    "ogImageAlt": "Antares SQL：シンプルさを追求したオープンソースSQLクライアント",
+    "tagline": "無料・オープンソースのSQLクライアント"
+  },
+  "nav": {
+    "home": "ホーム",
+    "about": "概要",
+    "docs": "ドキュメント",
+    "community": "コミュニティ",
+    "news": "ニュース",
+    "downloads": "ダウンロード",
+    "openMenu": "メインメニューを開く",
+    "closeMenu": "メインメニューを閉じる",
+    "githubRepo": "GitHubリポジトリ",
+    "mastodon": "Mastodonでフォロー",
+    "language": "言語"
+  },
+  "footer": {
+    "tagline": "モダンで高速、生産性を重視したSQLクライアント。永久に100%無料でオープンソースです。",
+    "product": "製品",
+    "community": "コミュニティ",
+    "project": "プロジェクト",
+    "downloads": "ダウンロード",
+    "docs": "ドキュメント",
+    "nightly": "Nightlyビルド",
+    "themeEditor": "テーマエディター",
+    "themeGallery": "テーマギャラリー",
+    "discussions": "ディスカッション",
+    "reportBug": "不具合を報告",
+    "about": "概要",
+    "donate": "寄付",
+    "privacy": "プライバシー",
+    "by": "{author}による{app}",
+    "license": "{license}で公開",
+    "licenseName": "MIT License"
+  },
+  "home": {
+    "hero": {
+      "title": "シンプルさを追求した<br class=\"hidden lg:inline\">オープンソースSQLクライアント。",
+      "lead": "モダンで高速、生産性重視。<br class=\"hidden lg:inline\"><strong class=\"font-bold\">永久に100%無料</strong>の、UXにこだわったソリューション。",
+      "download": "Antaresをダウンロード",
+      "worksWith": "対応データベース"
+    },
+    "about": {
+      "eyebrow": "概要",
+      "title": "Antaresプロジェクトについて",
+      "p1": "{antares}は、特に開発者にとって便利で完成度の高いツールになることを目指したSQLクライアントです。Windows、Linux、macOS（ARMを含む）で動作し、{engines}に対応しています。今後さらに多くのデータベースに対応する予定です。",
+      "p2": "ぜひお試しのうえ、{feedback}。いただいた声が今後の開発を形づくります。",
+      "feedback": "フィードバックをお寄せください",
+      "wikipedia": "https://en.wikipedia.org/wiki/Antares"
+    },
+    "facts": {
+      "free": "無料・オープンソース",
+      "engines": "データベースエンジン（対応を拡大予定）",
+      "os": "対応OS（ARMを含む）",
+      "telemetry": "テレメトリーや広告"
+    },
+    "cards": {
+      "schema": {
+        "eyebrow": "スキーマ図",
+        "title": "シンプル、かつ充実",
+        "subtitle": "機能は適切な場所に配置され、<br>無数の小さなボタンやサブメニューに悩まされません。",
+        "content": "<p>Antares SQLは、<b>高機能</b>で<b>高速</b>、そして<b>モダンで直感的なUI</b>を備えたツールを目指して設計されています。すべての機能が数回のクリックで使え、生産性を最優先しています。</p><p>スキーマを右クリックすると、その<b>ダイアグラム</b>を開けます。テーブルと外部キーを一覧でき、ドラッグやズームが可能で、選択中のテーブルに関連するリレーションもハイライトされます。</p>"
+      },
+      "query": {
+        "eyebrow": "クエリエディター",
+        "title": "クエリを補完または整形",
+        "subtitle": "内蔵のオートコンプリートとデータベース候補により、<br>クエリの作成を高速化します。",
+        "content": "<p>クエリエディターは各データベースのSQL方言に対応し、入力中にテーブル、列、キーワードを候補として表示します。</p><p>フォーマッター（<b>Ctrl + B</b>）を使えば、作成したクエリをさらに読みやすくできます。</p>"
+      },
+      "importExport": {
+        "eyebrow": "インポートとエクスポート",
+        "title": "データを簡単に移動",
+        "subtitle": "プレーンなSQLダンプを、<br>任意の接続間でやり取り。",
+        "content": "<p>スキーマ全体または必要なテーブルだけを <b>.sql</b> ファイルにエクスポートし、数回のクリックで別の接続にインポートできます。MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverに対応しています。</p><p>Antaresは、<b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b>、<b>pgAdmin</b>で作成されたダンプもインポートできるため、別ツールからの移行も簡単です。</p>"
+      }
+    },
+    "themes": {
+      "eyebrow": "テーマ",
+      "title": "自分らしくカスタマイズ",
+      "lead": "ライトまたはダーク、高コントラスト、またはお好みのエディターカラー。",
+      "text": "ギャラリーのテーマをアプリ内から直接インストールできます。各テーマは、コードエディターを含むインターフェース全体のデザインを変更します。独自のテーマが欲しい場合は、ライブプレビュー付きのテーマエディターでデザインし、ギャラリーで共有しましょう。",
+      "editor": "テーマエディターを開く",
+      "gallery": "ギャラリーを見る"
+    },
+    "values": {
+      "eyebrow": "原則",
+      "title": "開発者がコミュニティのために",
+      "free": {
+        "title": "無料・オープンソース",
+        "content": "有料コンテンツ、サブスクリプション、広告はありません。Antaresは永久に100%無料でオープンソースです。"
+      },
+      "evolving": {
+        "title": "常に進化",
+        "content": "Antaresは継続的に開発されており、アップデートごとに新機能が追加されています。"
+      },
+      "community": {
+        "title": "コミュニティ主導",
+        "content": "コミュニティに役立つツールを作るため、ユーザーのフィードバックに細心の注意を払っています。"
+      },
+      "private": {
+        "title": "プライバシー重視",
+        "content": "スパイウェア、テレメトリー、その他のバックグラウンド活動はありません。自発的なフィードバックだけで十分です。"
+      }
+    },
+    "databases": {
+      "eyebrow": "データベース",
+      "title": "対応データベース",
+      "lead": "Antares SQLは、MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverに対応しています。次はDuckDBで、将来のリリースでさらに多くのデータベースに対応予定です。",
+      "supported": "対応済み",
+      "coming": "対応予定",
+      "more": "さらに追加予定..."
+    },
+    "cta": {
+      "title": "試してみませんか？",
+      "text": "Windows、Linux、macOSで永久に無料。",
+      "download": "ダウンロード",
+      "star": "GitHubでスター"
+    }
+  },
+  "ai": {
+    "eyebrow": "AIエージェント",
+    "title": "お使いのAIを活用",
+    "lead": "すでにお使いのエージェントとAntaresを連携するか、<br class=\"hidden lg:inline\">Ollamaですべてをコンピューター内にとどめることができます。",
+    "p1": "契約が必要な「Antares AI」も、こちらで決めたモデルもありません。お持ちのアカウントでClaudeやGitHub Copilotを接続するか、ACP対応の任意のエージェント、または内蔵のOllamaエージェントによるローカルモデルを利用できます。",
+    "p2": "エージェントはデータではなくデータベースの構造を読み取り、タブにクエリを書き込みます。参照できる接続はユーザーが選択し、SQLの実行もユーザーが行います。",
+    "start": "始める",
+    "ollama": "Ollamaでローカルモデルを使用",
+    "listLabel": "使用できるエージェント",
+    "local": "ローカル",
+    "yourAgent": "あなたのエージェント",
+    "notes": {
+      "ollama": "コンピューターの外にデータは出ません",
+      "claude": "Claudeプランで利用",
+      "copilot": "Copilotプランで利用",
+      "custom": "任意のACPエージェント"
+    }
+  },
+  "downloads": {
+    "ogTitle": "Antares SQLをダウンロード",
+    "description": "Windows、Linux、macOS向けのAntares SQLをダウンロード。インストーラー、ポータブル版、AppImage、deb、ストアパッケージ、beta版とnightlyビルドに対応。",
+    "heading": "ひとつのアプリ、<br class=\"hidden sm:inline\">さまざまなプラットフォーム。",
+    "lead": "お使いのOSとニーズに合った形式でAntares SQLをダウンロードできます。",
+    "latestStable": "最新の安定版：",
+    "releaseNotes": "リリースノート",
+    "msStore": "Microsoft Storeから入手",
+    "flathub": "Flathubでダウンロード",
+    "snap": "Snap Storeから入手",
+    "aur": "AURから入手",
+    "macInstall": "macOSへのインストール方法",
+    "macInstallUrl": "https://support.apple.com/guide/mac-help/mh40616/mac",
+    "preTitle": "プレリリースビルドについて",
+    "preP1": "<b class=\"text-gray-50\">Beta</b>版は次期バージョンのリリース候補です。<b class=\"text-gray-50\">Nightly</b>ビルドは<code class=\"rounded bg-white/10 px-1 font-mono text-sm\">develop</code>ブランチから毎晩作成され、リリース前に最新機能を試せます。これらは<strong class=\"text-gray-50\">未テスト</strong>で、不安定な場合があります。日常利用には安定版を推奨します。",
+    "preP2": "Antares Nightlyは独自の設定を持つ独立したアプリです。安定版と並行してインストールでき、新しいNightlyへ自動更新されます（macOSでは新しいNightlyを毎回手動でダウンロードする必要があります）。",
+    "latestNightly": "最新：{name}。",
+    "allNightly": "すべてのNightlyビルド",
+    "stable": "安定版",
+    "prerelease": "プレリリース",
+    "yourSystem": "お使いのシステム",
+    "loading": "読み込み中…",
+    "download": "{file}をダウンロード",
+    "all": "すべて",
+    "installer": "インストーラー（.exe）",
+    "portable": "ポータブル版（.exe）",
+    "apt": "APTリポジトリ",
+    "aptTitle": "APTリポジトリからインストール（手順）"
+  },
+  "docs": {
+    "title": "ドキュメント",
+    "ogTitle": "Antares SQLドキュメント",
+    "lead": "Antares SQLの機能をセットアップして利用するためのガイドです。",
+    "description": "無料・オープンソースのSQLクライアント、Antares SQLの機能をセットアップして利用するためのガイドです。",
+    "overview": "概要",
+    "menu": "ドキュメントメニュー",
+    "all": "すべてのドキュメント"
+  },
+  "notFound": {
+    "title": "ページが見つかりません！",
+    "home": "ホームへ戻る",
+    "short": "ページが見つかりません"
+  }
+}

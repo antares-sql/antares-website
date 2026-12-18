@@ -12,7 +12,7 @@ See also [DESIGN.md](DESIGN.md) for the visual language and the rules for UI cha
 | Framework | Nuxt 4 (`nuxt generate`: fully prerendered, no server at runtime), Vue 3 `<script setup lang="ts">` |
 | Styling | Tailwind CSS 3 (`tailwind.config.js`, `@tailwindcss/typography` for Markdown pages) + SCSS ([assets/scss/main.scss](assets/scss/main.scss)) |
 | Content | `@nuxt/content` 3 (Markdown in [content/](content/), collection in [content.config.ts](content.config.ts); needs `better-sqlite3`) |
-| i18n | `@nuxtjs/i18n` 10: English at the root, `de`, `es`, `fr`, `it`, `pt` (Brazilian) under `/<code>/` (see "Languages" below) |
+| i18n | `@nuxtjs/i18n` 10: English at the root, `de`, `es`, `fr`, `it`, `pt` (Brazilian), `pl`, `zh` (Simplified), `ja` under `/<code>/` (see "Languages" below) |
 | UI libraries | `vue-tabler-icons` (generic icons), `aos` (scroll fade-in), `vue-github-button`, `@vueuse/core` |
 | Lint | ESLint 9 via `@nuxt/eslint` + `eslint-plugin-tailwindcss` (no stylistic rules) |
 | Deploy | GitHub Actions [main.yml](.github/workflows/main.yml), **manual** (`workflow_dispatch`): lint, generate, publish `dist/` to `gh-pages` (`public/CNAME`) |
@@ -43,12 +43,12 @@ components/
   AppFrame.vue           Framed app video/screenshot (poster, plays while visible)
   DownloadPlatform.vue   Download column of one OS
   DocsSidebar.vue        Menu of the guides (sticky column on desktop, collapsed on phones)
-  LanguageSwitcher.vue   Links to the current page in every language (dropdown in the header, list in the footer)
+  LanguageSwitcher.vue   Links to the current page in every language (dropdown in the header and in the footer)
   The*.vue               Header (sticky) and footer
   theme-editor/          Theme editor parts; AntaresIcon.vue draws the app icon set
 content/                 Markdown pages (about.md, _privacy.md); _doc/ is excluded from the collection
   docs/                  Guides, one folder per section (see "Guides" below)
-  de/ es/ fr/ it/ pt/    Translations of the pages above, same file names (content/it/about.md → /it/about/)
+  de/ es/ fr/ it/ pt/ pl/ zh/ ja/  Translations of the pages above, same file names (content/it/about.md → /it/about/)
 i18n/locales/            UI texts, one JSON per language (en.json is the reference)
 composables/             useDocsNavigation: the guide sections and their pages, for the menu and the docs index
 libs/
@@ -102,12 +102,14 @@ guides are built from these folders: a new section or page needs no code change.
 
 ## Languages
 
-English is the source; `de`, `es`, `fr`, `it` and `pt` (Brazilian Portuguese, as the app) are full translations.
+English is the source; `de`, `es`, `fr`, `it`, `pt` (Brazilian Portuguese, as the app), `pl`, `zh` (Simplified Chinese) and `ja` are full translations.
 
 - **UI texts** live in [i18n/locales/](i18n/locales/): add a key to `en.json` and to every other file. Use `t()`/`<i18n-t>` in
   components and `useLocalePath()` for internal links. In messages, `|` (plural separator), `@`, `{` and `}` are syntax:
   page titles with `|` are composed in code. Some messages hold trusted markup (`<br>`, `<b>`) and are rendered with `v-html`.
 - **Markdown pages**: one file per language, see "Layout" and "Guides".
+- **Bold in Chinese and Japanese**: a closing `**` right after punctuation and right before a character (`**名前。**説明`, `**Preview (3)**を`)
+  is not Markdown bold and shows the asterisks: move the punctuation out of the bold or add a space.
 - **Labels of the app**: quote them as the app shows them in that language (its translations are in `antares/src/renderer/i18n/`).
   Untranslated parts of the app (the AI agents labels, for now) stay in English in the guides.
 - **SEO**: `useLocaleHead()` in `app.vue` sets `<html lang>`, canonical, hreflang alternates (`x-default` is English) and `og:locale`;

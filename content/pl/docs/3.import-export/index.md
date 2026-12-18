@@ -1,0 +1,36 @@
+---
+title: Import i eksport
+fullTitle: Import i eksport zrzutów SQL
+author: Fabio Di Stasio
+description: "Twórz kopie zapasowe, kopiuj i przenoś bazy danych w Antares SQL: eksportuj schematy i tabele do zrzutów SQL oraz importuj skrypty SQL w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server."
+head:
+   title: Import i eksport zrzutów SQL | Antares SQL
+---
+
+Antares może zapisać schemat lub wybrane jego tabele do **zrzutu SQL**: pliku tekstowego z instrukcjami, które odtwarzają strukturę i wstawiają dane. Może też uruchomić w schemacie skrypt SQL, na przykład zrzut utworzony przez Antares, `mysqldump` lub `pg_dump`.
+
+Przydaje się to, aby:
+
+- utworzyć kopię zapasową bazy danych przed ryzykowną zmianą;
+- skopiować bazę danych z produkcji na swój komputer lub odwrotnie;
+- udostępnić zespołowi przykładową bazę danych.
+
+| Silnik | Eksport | Import |
+|---|---|---|
+| MySQL i MariaDB | Tak | Tak |
+| PostgreSQL | Tak | Tak |
+| SQLite, Firebird SQL, SQL Server | Od Antares 0.7.36 | Od Antares 0.7.36 |
+
+Antares 0.7.36 importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dump`, `pg_dump` (format tekstowy) i pgAdmin. Obecnie jest w fazie beta: patrz [Instalacja](/pl/docs/installation/#wersje-stabilna-beta-i-nightly).
+
+## Przewodniki
+
+- [Eksport schematu lub tabeli](/pl/docs/import-export/export/): wybór tabel, struktury i danych, format pliku.
+- [Import skryptu SQL](/pl/docs/import-export/import/): uruchamianie zrzutu w schemacie i obsługa błędów.
+
+## Inne rodzaje eksportu
+
+- **Wyniki zapytań**: przycisk **Eksportuj** nad wynikami w karcie zapytania zapisuje je jako JSON, CSV, tablicę PHP lub instrukcje SQL `INSERT`.
+- **Zapisane połączenia**: **Ustawienia → Dane** eksportuje twoje połączenia, a nie bazy danych, do pliku zaszyfrowanego hasłem.
+
+Eksport i import działają w tle, w osobnym procesie: w tym czasie możesz dalej pracować w Antares.

@@ -33,6 +33,7 @@
     "better-sqlite3": "^13.2.0",
     "eslint": "^9.39.0",
     "eslint-plugin-tailwindcss": "^3.18.0",
+    "flag-icons": "~7.9.0",
     "nuxt": "^4.6.4",
     "sass": "^1.108.2",
     "sitemap": "^10.0.0",
