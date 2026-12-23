@@ -13,6 +13,17 @@
               {{ page.fullTitle || page.title }}
             </h1>
           </div>
+          <div v-if="nextRelease" class="mb-6 flex gap-4 rounded-2xl bg-accent-600/10 p-5 text-gray-200 ring-1 ring-accent-500/30">
+            <InfoCircleIcon class="mt-0.5 shrink-0 text-accent-500" />
+            <p class="text-lg">
+              <b class="text-gray-50">{{ t('docs.nextRelease.title') }}</b>
+              <i18n-t keypath="docs.nextRelease.text" scope="global">
+                <template #downloads>
+                  <NuxtLink :to="localePath('/downloads')" class="text-accent-500 hover:underline">{{ t('docs.nextRelease.downloads') }}</NuxtLink>
+                </template>
+              </i18n-t>
+            </p>
+          </div>
           <ContentRenderer
             class="prose prose-invert max-w-none rounded-3xl bg-surface p-8 ring-1 ring-white/5 lg:p-12"
             :value="page"
@@ -24,10 +35,12 @@
   </main>
 </template>
 <script setup lang="ts">
+import { InfoCircleIcon } from 'vue-tabler-icons'
 import NotFound from '~/components/NotFound.vue'
 
 const route = useRoute()
 const { t, locale, defaultLocale } = useI18n()
+const localePath = useLocalePath()
 
 // GitHub Pages serves the pages at /about/, the content paths have no trailing slash.
 // Translations live under content/<locale>/, so the localized path (/it/about) is also the content path.
@@ -35,6 +48,7 @@ const path = route.path.replace(/(.)\/$/, '$1')
 const prefix = locale.value === defaultLocale ? '' : `/${locale.value}`
 const englishPath = path.slice(prefix.length) || '/'
 const isDoc = englishPath.startsWith('/docs/')
+const nextRelease = isNextRelease(englishPath)
 
 // Redirect old pages
 const redirects: Record<string, string> = {

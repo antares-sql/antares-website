@@ -13,7 +13,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io)， certif
 
 在 [GitHub Releases](https://github.com/antares-sql/antares/releases) 中发布的 Windows 安装程序和便携版。它们由 [GitHub Actions](https://github.com/antares-sql/antares/actions) 从[公开的源代码](https://github.com/antares-sql/antares)构建，每个版本在签名前都经过人工批准。
 
-1.0.0 及更早的版本未签名。
+目前已发布的版本尚未签名，签名将从即将发布的某个版本开始。
 
 ## 角色
 

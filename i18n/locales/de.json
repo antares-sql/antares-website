@@ -174,7 +174,13 @@
     "description": "Anleitungen zum Einrichten und Verwenden der Funktionen von Antares SQL, dem kostenlosen Open-Source-SQL-Client.",
     "overview": "Überblick",
     "menu": "Doku-Menü",
-    "all": "Alle Anleitungen"
+    "all": "Alle Anleitungen",
+    "nextRelease": {
+      "badge": "Nächste Version",
+      "title": "Kommt mit der nächsten Version. ",
+      "text": "Antares 1.0 hat diese Funktion noch nicht: Du kannst sie in der nächsten Beta ausprobieren, auf der {downloads}.",
+      "downloads": "Download-Seite"
+    }
   },
   "notFound": {
     "title": "Seite nicht gefunden!",

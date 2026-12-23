@@ -20,6 +20,9 @@
               <NuxtLink :to="section.path" class="transition hover:text-accent-500">
                 {{ section.title }}
               </NuxtLink>
+              <span v-if="section.nextRelease" class="ml-2 inline-block rounded-full bg-accent-600/15 px-3 py-1 align-middle text-sm font-bold text-accent-500 ring-1 ring-accent-500/30">
+                {{ t('docs.nextRelease.badge') }}
+              </span>
             </h2>
             <p v-if="section.description" class="text-lg text-gray-300">
               {{ section.description }}

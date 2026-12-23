@@ -13,7 +13,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io), certific
 
 [GitHub のリリース](https://github.com/antares-sql/antares/releases)で公開している Windows 用インストーラーとポータブル版です。[公開されているソースコード](https://github.com/antares-sql/antares)から [GitHub Actions](https://github.com/antares-sql/antares/actions) でビルドされ、各リリースは署名の前に手動で承認されます。
 
-1.0.0 以前のバージョンは署名されていません。
+これまでに公開されたバージョンはまだ署名されていません。署名は今後のリリースから始まります。
 
 ## 役割
 

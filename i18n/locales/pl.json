@@ -174,7 +174,13 @@
     "description": "Przewodniki konfiguracji i korzystania z funkcji darmowego klienta SQL o otwartym kodzie — Antares SQL.",
     "overview": "Przegląd",
     "menu": "Menu dokumentacji",
-    "all": "Cała dokumentacja"
+    "all": "Cała dokumentacja",
+    "nextRelease": {
+      "badge": "Następna wersja",
+      "title": "Pojawi się w następnej wersji. ",
+      "text": "Antares 1.0 nie ma jeszcze tej funkcji: wypróbujesz ją w następnej becie, dostępnej na {downloads}.",
+      "downloads": "stronie pobierania"
+    }
   },
   "notFound": {
     "title": "Nie znaleziono strony!",

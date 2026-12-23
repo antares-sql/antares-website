@@ -4,6 +4,8 @@ export interface DocsLink {
   title: string
   path: string
   description?: string
+  /** Feature not in the latest stable version yet (see useNextRelease) */
+  nextRelease?: boolean
 }
 
 export interface DocsSection extends DocsLink {
@@ -49,7 +51,8 @@ export const useDocsNavigation = async () => {
       return {
         title: local.title,
         path: localePath(item.path),
-        description: local.description as string | undefined
+        description: local.description as string | undefined,
+        nextRelease: isNextRelease(item.path)
       }
     }
 

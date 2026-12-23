@@ -13,7 +13,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io), certific
 
 Das Windows-Installationsprogramm und die portable Version aus den [GitHub-Releases](https://github.com/antares-sql/antares/releases). Sie werden mit [GitHub Actions](https://github.com/antares-sql/antares/actions) aus dem [öffentlichen Quellcode](https://github.com/antares-sql/antares) gebaut, und jedes Release wird vor dem Signieren von Hand freigegeben.
 
-Versionen bis einschließlich 1.0.0 sind nicht signiert.
+Die bisher veröffentlichten Versionen sind noch nicht signiert: Die Signatur beginnt mit einem kommenden Release.
 
 ## Rollen
 

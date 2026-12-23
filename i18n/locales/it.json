@@ -174,7 +174,13 @@
     "description": "Guide per configurare e usare le funzioni di Antares SQL, il client SQL gratuito e open source.",
     "overview": "Panoramica",
     "menu": "Menu delle guide",
-    "all": "Tutte le guide"
+    "all": "Tutte le guide",
+    "nextRelease": {
+      "badge": "Prossima versione",
+      "title": "In arrivo con la prossima versione. ",
+      "text": "Antares 1.0 non ha ancora questa funzione: potrai provarla nella prossima beta, dalla {downloads}.",
+      "downloads": "pagina dei download"
+    }
   },
   "notFound": {
     "title": "Pagina non trovata!",

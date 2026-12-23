@@ -174,7 +174,13 @@
     "description": "Guias para configurar e usar os recursos do Antares SQL, o cliente SQL gratuito e de código aberto.",
     "overview": "Visão geral",
     "menu": "Menu dos guias",
-    "all": "Todos os guias"
+    "all": "Todos os guias",
+    "nextRelease": {
+      "badge": "Próxima versão",
+      "title": "Chega na próxima versão. ",
+      "text": "O Antares 1.0 ainda não tem este recurso: você poderá testá-lo na próxima beta, pela {downloads}.",
+      "downloads": "página de downloads"
+    }
   },
   "notFound": {
     "title": "Página não encontrada!",

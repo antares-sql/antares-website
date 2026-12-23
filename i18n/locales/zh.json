@@ -174,7 +174,13 @@
     "description": "介绍如何设置和使用免费开源 SQL 客户端 Antares SQL 的指南。",
     "overview": "概览",
     "menu": "文档菜单",
-    "all": "全部文档"
+    "all": "全部文档",
+    "nextRelease": {
+      "badge": "下一版本",
+      "title": "将在下一版本中推出。",
+      "text": "Antares 1.0 尚未包含此功能：您可以在下一个测试版中试用，请前往{downloads}。",
+      "downloads": "下载页面"
+    }
   },
   "notFound": {
     "title": "找不到页面！",
