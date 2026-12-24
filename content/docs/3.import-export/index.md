@@ -27,10 +27,11 @@ Antares 0.7.36 also imports the dumps made by `mysqldump`, `mariadb-dump`, `pg_d
 
 - [Export a schema or a table](/docs/import-export/export/): choose tables, structure and data, file format.
 - [Import an SQL script](/docs/import-export/import/): run a dump against a schema, what happens on errors.
+- [Import CSV, JSON and Parquet files](/docs/import-export/files/): add the rows of a data file to a table, or create a table from it (next version).
 
 ## Other kinds of export
 
-- **Query results**: the **Export** button above the results of a query tab saves them as JSON, CSV, PHP array or SQL `INSERT` statements.
+- **Query results**: the **Export** button above the results of a query tab saves them as JSON, CSV, PHP array or SQL `INSERT` statements. From the next version, when the grid doesn't hold all the rows of the table or the query, a dialog asks whether to export only the rows shown or all of them.
 - **Saved connections**: **Settings → Data** exports your connections, not the databases, to a file encrypted with a password.
 
-Export and import run in the background, in a separate process: you can keep working in Antares meanwhile.
+Export and import run in the background: you can keep working in Antares meanwhile. From the next version, the **Tasks** icon in the bar on the left lists the running and finished ones, with their progress.

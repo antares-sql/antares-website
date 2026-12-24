@@ -29,10 +29,11 @@ Alguns rótulos das janelas de exportação e importação ainda não estão tra
 
 - [Exportar um esquema ou uma tabela](/pt/docs/import-export/export/): escolha tabelas, estrutura e dados, formato do arquivo.
 - [Importar um script SQL](/pt/docs/import-export/import/): execute um dump num esquema, o que acontece quando há erros.
+- [Importar arquivos CSV, JSON e Parquet](/pt/docs/import-export/files/): adicione a uma tabela as linhas de um arquivo de dados, ou crie uma tabela a partir dele (próxima versão).
 
 ## Outros tipos de exportação
 
-- **Resultados de consultas**: o botão **Exportar** acima dos resultados de uma aba de consulta os salva como JSON, CSV, array PHP ou instruções SQL `INSERT`.
+- **Resultados de consultas**: o botão **Exportar** acima dos resultados de uma aba de consulta os salva como JSON, CSV, array PHP ou instruções SQL `INSERT`. A partir da próxima versão, quando a grade não tem todas as linhas da tabela ou da consulta, uma janela pergunta se você quer exportar só as linhas mostradas ou todas.
 - **Conexões salvas**: **Opções → Data** exporta as suas conexões, não os bancos, para um arquivo criptografado com senha.
 
-A exportação e a importação rodam em segundo plano, num processo separado: enquanto isso, você pode continuar trabalhando no Antares.
+A exportação e a importação rodam em segundo plano, num processo separado: enquanto isso, você pode continuar trabalhando no Antares. A partir da próxima versão, o ícone **Tasks** na barra à esquerda lista as que estão rodando e as concluídas, com o progresso.

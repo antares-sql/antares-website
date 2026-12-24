@@ -27,10 +27,11 @@ Antares 0.7.36 también importa los volcados hechos con `mysqldump`, `mariadb-du
 
 - [Exportar un esquema o una tabla](/es/docs/import-export/export/): elige tablas, estructura y datos, formato del archivo.
 - [Importar un script SQL](/es/docs/import-export/import/): ejecuta un volcado sobre un esquema, qué pasa si hay errores.
+- [Importar archivos CSV, JSON y Parquet](/es/docs/import-export/files/): añade a una tabla las filas de un archivo de datos, o crea una tabla a partir de él (próxima versión).
 
 ## Otros tipos de exportación
 
-- **Resultados de consultas**: el botón **Exportar** sobre los resultados de una pestaña de consulta los guarda como JSON, CSV, array de PHP o instrucciones SQL `INSERT`.
+- **Resultados de consultas**: el botón **Exportar** sobre los resultados de una pestaña de consulta los guarda como JSON, CSV, array de PHP o instrucciones SQL `INSERT`. Desde la próxima versión, cuando la cuadrícula no contiene todas las filas de la tabla o de la consulta, un diálogo pregunta si exportar solo las filas mostradas o todas.
 - **Conexiones guardadas**: **Configuración → Datos** exporta tus conexiones, no las bases de datos, a un archivo cifrado con una contraseña.
 
-La exportación y la importación se ejecutan en segundo plano, en un proceso aparte: mientras tanto puedes seguir trabajando en Antares.
+La exportación y la importación se ejecutan en segundo plano, en un proceso aparte: mientras tanto puedes seguir trabajando en Antares. Desde la próxima versión, el icono **Tasks** de la barra de la izquierda muestra las que están en curso y las terminadas, con su progreso.

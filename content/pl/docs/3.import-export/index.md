@@ -27,10 +27,11 @@ Antares 0.7.36 importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dum
 
 - [Eksport schematu lub tabeli](/pl/docs/import-export/export/): wybór tabel, struktury i danych, format pliku.
 - [Import skryptu SQL](/pl/docs/import-export/import/): uruchamianie zrzutu w schemacie i obsługa błędów.
+- [Import plików CSV, JSON i Parquet](/pl/docs/import-export/files/): dodawanie do tabeli wierszy pliku danych lub tworzenie z niego tabeli (następna wersja).
 
 ## Inne rodzaje eksportu
 
-- **Wyniki zapytań**: przycisk **Eksportuj** nad wynikami w karcie zapytania zapisuje je jako JSON, CSV, tablicę PHP lub instrukcje SQL `INSERT`.
+- **Wyniki zapytań**: przycisk **Eksportuj** nad wynikami w karcie zapytania zapisuje je jako JSON, CSV, tablicę PHP lub instrukcje SQL `INSERT`. Od następnej wersji, gdy siatka nie zawiera wszystkich wierszy tabeli lub zapytania, okno pyta, czy wyeksportować tylko pokazane wiersze, czy wszystkie.
 - **Zapisane połączenia**: **Ustawienia → Dane** eksportuje twoje połączenia, a nie bazy danych, do pliku zaszyfrowanego hasłem.
 
-Eksport i import działają w tle, w osobnym procesie: w tym czasie możesz dalej pracować w Antares.
+Eksport i import działają w tle, w osobnym procesie: w tym czasie możesz dalej pracować w Antares. Od następnej wersji ikona **Tasks** na pasku po lewej pokazuje trwające i zakończone zadania wraz z postępem.

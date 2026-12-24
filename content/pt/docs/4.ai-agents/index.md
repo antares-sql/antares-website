@@ -60,6 +60,7 @@ No Linux, Claude, GitHub Copilot e os agentes personalizados são programas inst
 - **A estrutura** da conexão: esquemas, tabelas, views, colunas, índices, chaves estrangeiras e comentários.
 - **Nunca os dados**: ele não tem nenhuma ferramenta que leia linhas.
 - **Suas abas de consulta**, só quando você der acesso: as abas que ele mesmo abriu, as que você permite pelo menu da aba (**Allow AI agent access**) ou quando ele pede, e a aba ativa ou as abas que você adiciona ao contexto do chat.
+- **Os planos de consulta**, a partir da próxima versão: o plano estimado de uma consulta, sem os valores dos filtros e das condições. Veja [Perguntar ao agente de IA](/pt/docs/query-plans/compare/#perguntar-ao-agente-de-ia).
 - **Mais nada**, até onde o Antares consegue garantir: ele recusa qualquer pedido do agente para usar uma ferramenta que não seja dele. O agente Ollama integrado só tem as ferramentas do Antares, e o Claude e o Copilot são iniciados com as próprias ferramentas (shell, arquivos, web) desativadas.
 
 Nenhuma senha ou credencial de conexão é enviada ao agente.

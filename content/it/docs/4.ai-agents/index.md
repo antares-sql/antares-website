@@ -60,6 +60,7 @@ Su Linux, Claude, GitHub Copilot e gli agenti personalizzati sono programmi inst
 - **La struttura** della connessione: schemi, tabelle, viste, colonne, indici, chiavi esterne e commenti.
 - **Mai i dati**: non ha alcuno strumento che legga le righe.
 - **Le tue schede di query**, solo quando gli dai accesso: le schede che ha aperto lui, quelle che consenti dal menu della scheda (**Allow AI agent access**) o quando te lo chiede, e la scheda attiva o le schede che aggiungi al contesto della chat.
+- **I piani delle query**, dalla prossima versione: il piano stimato di una query, senza i valori dei suoi filtri e delle sue condizioni. Vedi [Chiedere all'agente AI](/it/docs/query-plans/compare/#chiedere-allagente-ai).
 - **Nient'altro**, per quanto Antares possa imporlo: rifiuta ogni richiesta dell'agente di usare uno strumento che non sia suo. L'agente Ollama integrato ha solo gli strumenti di Antares, e Claude e Copilot vengono avviati con i loro strumenti (shell, file, web) disattivati.
 
 Nessuna password o credenziale di connessione viene mai inviata all'agente.

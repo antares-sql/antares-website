@@ -58,6 +58,7 @@ On Linux, Claude, GitHub Copilot and custom agents are programs installed on you
 - **The structure** of the connection: schemas, tables, views, columns, indexes, foreign keys and comments.
 - **Never the data**: it has no tool that reads rows.
 - **Your query tabs**, only when you give it access: tabs it opened itself, tabs you allow from the tab menu (**Allow AI agent access**) or when it asks, and the active tab or tabs you add to the chat context.
+- **Query plans**, from the next version: the estimated plan of a query, without the values of its filters and conditions. See [Ask the AI agent](/docs/query-plans/compare/#ask-the-ai-agent).
 - **Nothing else**, as far as Antares can enforce it: it refuses every request of the agent to use a tool that is not one of its own. The built-in Ollama agent has only the Antares tools, and Claude and Copilot are started with their own tools (shell, files, web) turned off.
 
 No password or connection credential is ever sent to the agent.

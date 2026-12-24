@@ -29,10 +29,11 @@ Einige Bezeichnungen der Export- und Importfenster sind in der App noch nicht in
 
 - [Ein Schema oder eine Tabelle exportieren](/de/docs/import-export/export/): Tabellen, Struktur und Daten, Dateiformat wählen.
 - [Ein SQL-Skript importieren](/de/docs/import-export/import/): einen Dump auf einem Schema ausführen, was bei Fehlern passiert.
+- [CSV-, JSON- und Parquet-Dateien importieren](/de/docs/import-export/files/): die Zeilen einer Datendatei zu einer Tabelle hinzufügen oder eine Tabelle daraus erstellen (nächste Version).
 
 ## Andere Arten von Export
 
-- **Abfrageergebnisse**: Der Button **Export** über den Ergebnissen eines Abfrage-Tabs speichert sie als JSON, CSV, PHP-Array oder SQL-`INSERT`-Anweisungen.
+- **Abfrageergebnisse**: Der Button **Export** über den Ergebnissen eines Abfrage-Tabs speichert sie als JSON, CSV, PHP-Array oder SQL-`INSERT`-Anweisungen. Ab der nächsten Version fragt ein Dialog, wenn das Raster nicht alle Zeilen der Tabelle oder der Abfrage enthält, ob nur die angezeigten oder alle Zeilen exportiert werden sollen.
 - **Gespeicherte Verbindungen**: **Einstellungen → Data** exportiert deine Verbindungen, nicht die Datenbanken, in eine mit Passwort verschlüsselte Datei.
 
-Export und Import laufen im Hintergrund in einem eigenen Prozess: Du kannst währenddessen in Antares weiterarbeiten.
+Export und Import laufen im Hintergrund in einem eigenen Prozess: Du kannst währenddessen in Antares weiterarbeiten. Ab der nächsten Version listet das Symbol **Tasks** in der Leiste links die laufenden und beendeten mit ihrem Fortschritt auf.

@@ -60,6 +60,7 @@ Sous Linux, Claude, GitHub Copilot et les agents personnalisés sont des program
 - **La structure** de la connexion : schémas, tables, vues, colonnes, index, clés étrangères et commentaires.
 - **Jamais les données** : il n'a aucun outil qui lit des lignes.
 - **Vos onglets de requête**, seulement quand vous lui en donnez l'accès : les onglets qu'il a ouverts lui-même, ceux que vous autorisez depuis le menu de l'onglet (**Allow AI agent access**) ou quand il le demande, et l'onglet actif ou les onglets que vous ajoutez au contexte de la conversation.
+- **Les plans de requête**, à partir de la prochaine version : le plan estimé d'une requête, sans les valeurs de ses filtres et conditions. Voir [Interroger l'agent IA](/fr/docs/query-plans/compare/#interroger-lagent-ia).
 - **Rien d'autre**, dans la mesure où Antares peut l'imposer : il refuse toute demande de l'agent d'utiliser un outil qui n'est pas le sien. L'agent Ollama intégré n'a que les outils d'Antares, et Claude et Copilot sont démarrés avec leurs propres outils (shell, fichiers, web) désactivés.
 
 Aucun mot de passe ni identifiant de connexion n'est jamais envoyé à l'agent.

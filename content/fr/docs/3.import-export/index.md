@@ -29,10 +29,11 @@ Certains libellés des fenêtres d'export et d'import ne sont pas encore traduit
 
 - [Exporter un schéma ou une table](/fr/docs/import-export/export/) : choisir les tables, la structure et les données, le format du fichier.
 - [Importer un script SQL](/fr/docs/import-export/import/) : exécuter un dump sur un schéma, ce qui se passe en cas d'erreur.
+- [Importer des fichiers CSV, JSON et Parquet](/fr/docs/import-export/files/) : ajouter à une table les lignes d'un fichier de données, ou créer une table à partir du fichier (prochaine version).
 
 ## Autres types d'export
 
-- **Résultats de requête** : le bouton **Export** au-dessus des résultats d'un onglet de requête les enregistre en JSON, CSV, tableau PHP ou instructions SQL `INSERT`.
+- **Résultats de requête** : le bouton **Export** au-dessus des résultats d'un onglet de requête les enregistre en JSON, CSV, tableau PHP ou instructions SQL `INSERT`. À partir de la prochaine version, quand la grille ne contient pas toutes les lignes de la table ou de la requête, une fenêtre demande s'il faut exporter seulement les lignes affichées ou toutes.
 - **Connexions enregistrées** : **Paramètres → Data** exporte vos connexions, pas les bases, dans un fichier chiffré par un mot de passe.
 
-L'export et l'import s'exécutent en arrière-plan, dans un processus séparé : vous pouvez continuer à travailler dans Antares pendant ce temps.
+L'export et l'import s'exécutent en arrière-plan, dans un processus séparé : vous pouvez continuer à travailler dans Antares pendant ce temps. À partir de la prochaine version, l'icône **Tasks** de la barre de gauche liste ceux en cours et ceux terminés, avec leur progression.

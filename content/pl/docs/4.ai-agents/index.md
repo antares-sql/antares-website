@@ -60,6 +60,7 @@ W systemie Linux Claude, GitHub Copilot i agenci niestandardowi to programy zain
 - **Strukturę** połączenia: schematy, tabele, widoki, kolumny, indeksy, klucze obce i komentarze.
 - **Nigdy dane**: nie ma narzędzia, które odczytuje wiersze.
 - **Twoje karty zapytań**, tylko gdy dasz mu dostęp: karty, które sam otworzył, karty, na które zezwolisz z menu karty (**Allow AI agent access**) lub gdy o to poprosi, oraz aktywną kartę lub karty dodane do kontekstu czatu.
+- **Plany zapytań**, od następnej wersji: szacowany plan zapytania, bez wartości jego filtrów i warunków. Zobacz [Pytanie agenta AI](/pl/docs/query-plans/compare/#pytanie-agenta-ai).
 - **Nic więcej**, na tyle, na ile Antares może to wyegzekwować: odrzuca każdą prośbę agenta o użycie narzędzia spoza własnych. Wbudowany agent Ollama ma tylko narzędzia Antares, a Claude i Copilot są uruchamiane z wyłączonymi własnymi narzędziami (powłoka, pliki, sieć).
 
 Żadne hasło ani dane uwierzytelniające połączenia nigdy nie są wysyłane do agenta.
