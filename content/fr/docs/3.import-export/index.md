@@ -2,7 +2,7 @@
 title: Import et export
 fullTitle: Importer et exporter des dumps SQL
 author: Fabio Di Stasio
-description: "Sauvegardez, copiez et déplacez des bases de données avec Antares SQL : exportez schémas et tables en dumps SQL et importez des scripts SQL sur MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server."
+description: "Sauvegardez, copiez et déplacez des bases de données avec Antares SQL : exportez schémas et tables en dumps SQL et importez des scripts SQL sur MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB."
 head:
    title: Importer et exporter des dumps SQL | Antares SQL
 ---
@@ -20,6 +20,7 @@ Utilisez-les pour :
 | MySQL et MariaDB | Oui | Oui |
 | PostgreSQL | Oui | Oui |
 | SQLite, Firebird SQL, SQL Server | Depuis Antares 0.7.36 | Depuis Antares 0.7.36 |
+| DuckDB | Prochaine version | Prochaine version |
 
 Antares 0.7.36 importe aussi les dumps créés par `mysqldump`, `mariadb-dump`, `pg_dump` (format texte) et pgAdmin. Cette version est actuellement en bêta : voir [Installation](/fr/docs/installation/#stable-bêta-et-nightly).
 

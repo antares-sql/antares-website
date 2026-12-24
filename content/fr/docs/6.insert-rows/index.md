@@ -41,6 +41,6 @@ Quand vous dupliquez une ligne, la copie garde toutes les valeurs sauf les colon
 
 ## Bon à savoir
 
-- **Tous les moteurs.** La boîte de dialogue fonctionne de la même façon sur MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server.
+- **Tous les moteurs.** La boîte de dialogue fonctionne de la même façon sur MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB.
 - **Les triggers s'exécutent.** Un trigger peut modifier ce que vous avez inséré : dans la base d'exemple Sakila, `customer.create_date` reçoit toujours l'heure actuelle.
 - **Clavier.** <kbd>Tab</kbd> parcourt les origines et les valeurs, les flèches choisissent une option, taper dans une liste de générateurs la filtre, <kbd>Échap</kbd> ferme d'abord une liste ouverte, puis la boîte de dialogue.

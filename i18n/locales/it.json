@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL è un client SQL moderno, veloce e orientato alla produttività per MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server, gratuito e open source al 100% per sempre.",
+    "description": "Antares SQL è un client SQL moderno, veloce e orientato alla produttività per MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB, gratuito e open source al 100% per sempre.",
     "ogImageAlt": "Antares SQL: il client SQL open source fatto per essere semplice",
     "tagline": "Client SQL gratuito e open source"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Importa ed esporta",
         "title": "Sposta i tuoi dati",
         "subtitle": "Dump SQL semplici,<br> tra tutte le tue connessioni.",
-        "content": "<p>Esporta uno schema intero, o solo le tabelle che ti servono, in un file <b>.sql</b> e importalo su un'altra connessione in pochi clic, con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server.</p><p>Antares importa anche i dump creati da <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> e <b>pgAdmin</b>, così passare da un altro strumento è facile.</p>"
+        "content": "<p>Esporta uno schema intero, o solo le tabelle che ti servono, in un file <b>.sql</b> e importalo su un'altra connessione in pochi clic, con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.</p><p>Antares importa anche i dump creati da <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> e <b>pgAdmin</b>, così passare da un altro strumento è facile.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Database",
       "title": "Database supportati",
-      "lead": "Antares SQL supporta MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server. Il prossimo è DuckDB, e altri database arriveranno nelle prossime versioni.",
+      "lead": "Antares SQL supporta MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB, in anteprima dalla prossima versione. Altri database arriveranno nelle prossime versioni.",
       "supported": "Supportato",
+      "preview": "Anteprima",
       "coming": "In arrivo",
       "more": "Altri..."
     },

@@ -2,7 +2,7 @@
 title: Conexões
 fullTitle: Conectar a um banco de dados
 author: Fabio Di Stasio
-description: Crie no Antares SQL uma conexão com MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL ou SQL Server. Opções comuns, modo somente leitura, credenciais salvas e pastas.
+description: Crie no Antares SQL uma conexão com MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server ou DuckDB. Opções comuns, modo somente leitura, credenciais salvas e pastas.
 head:
    title: Conectar a um banco de dados | Antares SQL
 ---
@@ -27,6 +27,7 @@ A conexão aparece na barra à esquerda. Selecione-a e clique em **Conectar**.
 | SQLite | (um arquivo) | [SQLite](/pt/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/pt/docs/connections/firebird/) |
 | SQL Server e Azure SQL | 1433 | [SQL Server](/pt/docs/connections/sqlserver/) |
+| DuckDB | (um arquivo) | [DuckDB](/pt/docs/connections/duckdb/) |
 
 Um banco que não é acessível diretamente, por exemplo atrás de um firewall, pode ser alcançado por um [túnel SSH](/pt/docs/connections/ssh-tunnel/). Conexões criptografadas são configuradas na aba [SSL](/pt/docs/connections/ssl/).
 
@@ -34,7 +35,7 @@ Um banco que não é acessível diretamente, por exemplo atrás de um firewall, 
 
 **Pedir Credenciais**: o Antares não salva o usuário e a senha, e os pede a cada conexão. Útil em computadores compartilhados ou para contas de produção.
 
-**Modo somente leitura** (MySQL, MariaDB, PostgreSQL, SQLite): o próprio banco abre a sessão em somente leitura, então nenhuma consulta sua pode alterar dados ou estrutura, nem uma digitada por engano. Ideal para consultar um banco de produção.
+**Modo somente leitura** (MySQL, MariaDB, PostgreSQL, SQLite, DuckDB): o próprio banco abre a sessão em somente leitura, então nenhuma consulta sua pode alterar dados ou estrutura, nem uma digitada por engano. Ideal para consultar um banco de produção.
 
 **Single connection** (MySQL, MariaDB, SQL Server): o Antares usa uma só conexão com o servidor em vez de um pequeno pool. Ative quando o servidor permite poucas conexões por usuário.
 

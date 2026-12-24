@@ -40,5 +40,5 @@ Utilisez les graphiques pour :
 
 - **Les agrégations se font en SQL.** Le graphique dessine les lignes telles que la requête les renvoie : utilisez `GROUP BY`, `SUM()`, `COUNT()` et `ORDER BY` pour les mettre en forme.
 - **Les 1 000 premières lignes.** Un graphique utilise au plus les 1 000 premières lignes du résultat ; la barre au-dessus du graphique l'indique quand il y en a davantage.
-- **Tous les moteurs.** Les graphiques fonctionnent de la même façon sur MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server.
+- **Tous les moteurs.** Les graphiques fonctionnent de la même façon sur MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB.
 - **Les agents IA** peuvent définir un graphique sur un onglet de requête à votre place, sans jamais voir les valeurs : voir [Enregistrer et partager](/fr/docs/charts/save-share/#agents-ia).

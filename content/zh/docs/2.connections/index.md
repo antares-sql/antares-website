@@ -2,7 +2,7 @@
 title: 连接
 fullTitle: 连接到数据库
 author: Fabio Di Stasio
-description: 在 Antares SQL 中创建连接，以连接 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL 或 SQL Server；介绍通用选项、只读模式、已保存的凭据和文件夹。
+description: 在 Antares SQL 中创建连接，以连接 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 或 DuckDB；介绍通用选项、只读模式、已保存的凭据和文件夹。
 head:
    title: 连接到数据库 | Antares SQL
 ---
@@ -25,6 +25,7 @@ head:
 | SQLite | （文件） | [SQLite](/zh/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/zh/docs/connections/firebird/) |
 | SQL Server 和 Azure SQL | 1433 | [SQL Server](/zh/docs/connections/sqlserver/) |
+| DuckDB | （文件） | [DuckDB](/zh/docs/connections/duckdb/) |
 
 无法直接访问的数据库（例如位于防火墙后）可以通过 [SSH 隧道](/zh/docs/connections/ssh-tunnel/)访问；加密连接可在 [SSL](/zh/docs/connections/ssl/) 标签页中配置。
 
@@ -32,7 +33,7 @@ head:
 
 **询问凭据**：Antares 不保存用户名和密码，每次连接时都会询问。适用于共享电脑或生产环境账户。
 
-**只读模式**（MySQL、MariaDB、PostgreSQL、SQLite）：数据库会以只读方式打开会话，因此无论是否误输入，你的任何查询都不能修改数据或结构。适合浏览生产数据库。
+**只读模式**（MySQL、MariaDB、PostgreSQL、SQLite、DuckDB）：数据库会以只读方式打开会话，因此无论是否误输入，你的任何查询都不能修改数据或结构。适合浏览生产数据库。
 
 **单一连接**（MySQL、MariaDB、SQL Server）：Antares 与服务器只建立一个连接，而不是使用小型连接池。当服务器限制每个用户的连接数时可启用此选项。
 

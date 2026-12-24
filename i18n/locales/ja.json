@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQLは、MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverに対応した、モダンで高速な生産性重視のSQLクライアントです。永久に100%無料でオープンソースです。",
+    "description": "Antares SQLは、MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDBに対応した、モダンで高速な生産性重視のSQLクライアントです。永久に100%無料でオープンソースです。",
     "ogImageAlt": "Antares SQL：シンプルさを追求したオープンソースSQLクライアント",
     "tagline": "無料・オープンソースのSQLクライアント"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "インポートとエクスポート",
         "title": "データを簡単に移動",
         "subtitle": "プレーンなSQLダンプを、<br>任意の接続間でやり取り。",
-        "content": "<p>スキーマ全体または必要なテーブルだけを <b>.sql</b> ファイルにエクスポートし、数回のクリックで別の接続にインポートできます。MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverに対応しています。</p><p>Antaresは、<b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b>、<b>pgAdmin</b>で作成されたダンプもインポートできるため、別ツールからの移行も簡単です。</p>"
+        "content": "<p>スキーマ全体または必要なテーブルだけを <b>.sql</b> ファイルにエクスポートし、数回のクリックで別の接続にインポートできます。MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDBに対応しています。</p><p>Antaresは、<b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b>、<b>pgAdmin</b>で作成されたダンプもインポートできるため、別ツールからの移行も簡単です。</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "データベース",
       "title": "対応データベース",
-      "lead": "Antares SQLは、MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverに対応しています。次はDuckDBで、将来のリリースでさらに多くのデータベースに対応予定です。",
+      "lead": "Antares SQLは、MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDB（次のバージョンからプレビュー）に対応しています。将来のリリースでさらに多くのデータベースに対応予定です。",
       "supported": "対応済み",
+      "preview": "プレビュー",
       "coming": "対応予定",
       "more": "さらに追加予定..."
     },

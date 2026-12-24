@@ -41,6 +41,6 @@ Cuando duplicas una fila, la copia conserva todos los valores excepto las column
 
 ## Bueno saberlo
 
-- **Todos los motores.** El diálogo funciona igual en MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL y SQL Server.
+- **Todos los motores.** El diálogo funciona igual en MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server y DuckDB.
 - **Los triggers se ejecutan.** Un trigger puede cambiar lo que insertaste: en la base de datos de ejemplo Sakila, `customer.create_date` siempre recibe la hora actual.
 - **Teclado.** <kbd>Tab</kbd> recorre orígenes y valores, las flechas eligen una opción, escribir en una lista de generadores la filtra, <kbd>Esc</kbd> cierra primero una lista abierta y luego el diálogo.

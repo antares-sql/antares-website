@@ -41,6 +41,6 @@ Antaresでは、1つのダイアログからテーブルに行を挿入できま
 
 ## 知っておきたいこと
 
-- **すべてのエンジン**：ダイアログは、MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverで同じように動作します。
+- **すべてのエンジン**：ダイアログは、MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDBで同じように動作します。
 - **トリガーも実行されます**：挿入した内容がトリガーによって変更されることがあります。たとえばサンプルデータベースSakilaの`customer.create_date`には、常に現在時刻が設定されます。
 - **キーボード**：<kbd>Tab</kbd>で取得元と値の間を移動し、矢印キーでオプションを選択します。ジェネレーターの一覧で文字を入力すると絞り込まれます。<kbd>Esc</kbd>を押すと、まず開いている一覧が閉じ、次にダイアログが閉じます。

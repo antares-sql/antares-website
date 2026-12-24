@@ -2,7 +2,7 @@
 title: Połączenia
 fullTitle: Łączenie z bazą danych
 author: Fabio Di Stasio
-description: Utwórz w Antares SQL połączenie z MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL lub SQL Server. Wspólne opcje, tryb tylko do odczytu, zapisane dane uwierzytelniające i foldery.
+description: Utwórz w Antares SQL połączenie z MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server lub DuckDB. Wspólne opcje, tryb tylko do odczytu, zapisane dane uwierzytelniające i foldery.
 head:
    title: Łączenie z bazą danych | Antares SQL
 ---
@@ -25,6 +25,7 @@ Połączenie pojawi się na lewym pasku. Wybierz je i naciśnij **Połącz**.
 | SQLite | (plik) | [SQLite](/pl/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/pl/docs/connections/firebird/) |
 | SQL Server i Azure SQL | 1433 | [SQL Server](/pl/docs/connections/sqlserver/) |
+| DuckDB | (plik) | [DuckDB](/pl/docs/connections/duckdb/) |
 
 Z bazą danych, która nie jest dostępna bezpośrednio, na przykład znajduje się za zaporą, połączysz się przez [tunel SSH](/pl/docs/connections/ssh-tunnel/). Połączenia szyfrowane konfiguruje się na karcie [SSL](/pl/docs/connections/ssl/).
 
@@ -32,7 +33,7 @@ Z bazą danych, która nie jest dostępna bezpośrednio, na przykład znajduje s
 
 **Pytaj o dane uwierzytelniające**: Antares nie zapisuje użytkownika i hasła, tylko pyta o nie przy każdym połączeniu. Przydatne na współdzielonych komputerach i dla kont produkcyjnych.
 
-**Tryb tylko do odczytu** (MySQL, MariaDB, PostgreSQL, SQLite): sama baza danych otwiera sesję tylko do odczytu, więc żadne twoje zapytanie nie może zmienić danych ani struktury, nawet wpisane przez pomyłkę. Dobre do przeglądania produkcyjnej bazy danych.
+**Tryb tylko do odczytu** (MySQL, MariaDB, PostgreSQL, SQLite, DuckDB): sama baza danych otwiera sesję tylko do odczytu, więc żadne twoje zapytanie nie może zmienić danych ani struktury, nawet wpisane przez pomyłkę. Dobre do przeglądania produkcyjnej bazy danych.
 
 **Pojedyncze połączenie** (MySQL, MariaDB, SQL Server): Antares używa jednego połączenia z serwerem zamiast małej puli. Włącz tę opcję, gdy serwer dopuszcza niewiele połączeń na użytkownika.
 

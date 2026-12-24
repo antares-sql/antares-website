@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL é um cliente SQL moderno, rápido e focado em produtividade para MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server, 100% gratuito e de código aberto para sempre.",
+    "description": "Antares SQL é um cliente SQL moderno, rápido e focado em produtividade para MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB, 100% gratuito e de código aberto para sempre.",
     "ogImageAlt": "Antares SQL: o cliente SQL de código aberto feito para ser simples",
     "tagline": "Cliente SQL gratuito e de código aberto"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Importar e exportar",
         "title": "Leve seus dados para onde quiser",
         "subtitle": "Dumps SQL simples,<br> entre qualquer uma das suas conexões.",
-        "content": "<p>Exporte um esquema inteiro, ou só as tabelas de que precisa, para um arquivo <b>.sql</b> e importe-o em outra conexão em poucos cliques, com MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server.</p><p>O Antares também importa os dumps feitos pelo <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> e <b>pgAdmin</b>, então migrar de outra ferramenta é fácil.</p>"
+        "content": "<p>Exporte um esquema inteiro, ou só as tabelas de que precisa, para um arquivo <b>.sql</b> e importe-o em outra conexão em poucos cliques, com MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.</p><p>O Antares também importa os dumps feitos pelo <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> e <b>pgAdmin</b>, então migrar de outra ferramenta é fácil.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Bancos de dados",
       "title": "Bancos de dados suportados",
-      "lead": "O Antares SQL suporta MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server. O próximo é o DuckDB, e mais bancos de dados virão nas próximas versões.",
+      "lead": "O Antares SQL suporta MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB, em prévia a partir da próxima versão. Mais bancos de dados virão nas próximas versões.",
       "supported": "Suportado",
+      "preview": "Prévia",
       "coming": "Em breve",
       "more": "Mais..."
     },

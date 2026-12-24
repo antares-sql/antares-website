@@ -2,7 +2,7 @@
 title: Import i eksport
 fullTitle: Import i eksport zrzutów SQL
 author: Fabio Di Stasio
-description: "Twórz kopie zapasowe, kopiuj i przenoś bazy danych w Antares SQL: eksportuj schematy i tabele do zrzutów SQL oraz importuj skrypty SQL w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server."
+description: "Twórz kopie zapasowe, kopiuj i przenoś bazy danych w Antares SQL: eksportuj schematy i tabele do zrzutów SQL oraz importuj skrypty SQL w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB."
 head:
    title: Import i eksport zrzutów SQL | Antares SQL
 ---
@@ -20,6 +20,7 @@ Przydaje się to, aby:
 | MySQL i MariaDB | Tak | Tak |
 | PostgreSQL | Tak | Tak |
 | SQLite, Firebird SQL, SQL Server | Od Antares 0.7.36 | Od Antares 0.7.36 |
+| DuckDB | Następna wersja | Następna wersja |
 
 Antares 0.7.36 importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dump`, `pg_dump` (format tekstowy) i pgAdmin. Obecnie jest w fazie beta: patrz [Instalacja](/pl/docs/installation/#wersje-stabilna-beta-i-nightly).
 

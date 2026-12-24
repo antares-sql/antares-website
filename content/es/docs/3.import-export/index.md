@@ -2,7 +2,7 @@
 title: Importar y exportar
 fullTitle: Importar y exportar volcados SQL
 author: Fabio Di Stasio
-description: "Haz copias de seguridad, copia y traslada bases de datos con Antares SQL: exporta esquemas y tablas a volcados SQL e importa scripts SQL en MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL y SQL Server."
+description: "Haz copias de seguridad, copia y traslada bases de datos con Antares SQL: exporta esquemas y tablas a volcados SQL e importa scripts SQL en MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server y DuckDB."
 head:
    title: Importar y exportar volcados SQL | Antares SQL
 ---
@@ -20,6 +20,7 @@ Antares puede guardar un esquema, o algunas de sus tablas, en un **volcado SQL**
 | MySQL y MariaDB | Sí | Sí |
 | PostgreSQL | Sí | Sí |
 | SQLite, Firebird SQL, SQL Server | Desde Antares 0.7.36 | Desde Antares 0.7.36 |
+| DuckDB | Próxima versión | Próxima versión |
 
 Antares 0.7.36 también importa los volcados hechos con `mysqldump`, `mariadb-dump`, `pg_dump` (formato plano) y pgAdmin. Por ahora está en beta: ver [Instalación](/es/docs/installation/#estable-beta-y-nightly).
 

@@ -40,5 +40,5 @@ Antaresは、クエリの結果を**グラフ**として描画できます。折
 
 - **集計はSQLで**：グラフは、クエリが返した行をそのまま描画します。`GROUP BY`、`SUM()`、`COUNT()`、`ORDER BY`で行を整えてください。
 - **最初の1,000行**：グラフに使われるのは、結果の最初の1,000行までです。それより多い場合は、グラフの上のバーに表示されます。
-- **すべてのエンジン**：グラフは、MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverで同じように動作します。
+- **すべてのエンジン**：グラフは、MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDBで同じように動作します。
 - **AIエージェント**は、値を見ることなく、クエリタブのグラフを代わりに設定できます。[保存と共有](/ja/docs/charts/save-share/#aiエージェント)を参照してください。

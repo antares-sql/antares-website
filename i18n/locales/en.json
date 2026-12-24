@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL is a modern, fast and productivity driven SQL client for MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server, forever 100% free and open source.",
+    "description": "Antares SQL is a modern, fast and productivity driven SQL client for MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server and DuckDB, forever 100% free and open source.",
     "ogImageAlt": "Antares SQL: open source SQL client made to be simple",
     "tagline": "Free and Open Source SQL Client"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Import and export",
         "title": "Move your data around",
         "subtitle": "Plain SQL dumps,<br> between any of your connections.",
-        "content": "<p>Export a whole schema, or only the tables you need, to a <b>.sql</b> file and import it on another connection in a few clicks, with MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server.</p><p>Antares also imports the dumps made by <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> and <b>pgAdmin</b>, so moving from another tool is easy.</p>"
+        "content": "<p>Export a whole schema, or only the tables you need, to a <b>.sql</b> file and import it on another connection in a few clicks, with MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server and DuckDB.</p><p>Antares also imports the dumps made by <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> and <b>pgAdmin</b>, so moving from another tool is easy.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Databases",
       "title": "Supported Databases",
-      "lead": "Antares SQL supports MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server. DuckDB is the next one, and more databases will come in future releases.",
+      "lead": "Antares SQL supports MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server and DuckDB, in preview from the next version. More databases will come in future releases.",
       "supported": "Supported",
+      "preview": "Preview",
       "coming": "Coming",
       "more": "More..."
     },

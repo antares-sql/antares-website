@@ -2,7 +2,7 @@
 title: Connexions
 fullTitle: Se connecter à une base de données
 author: Fabio Di Stasio
-description: Créez dans Antares SQL une connexion à MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL ou SQL Server. Options communes, mode lecture seule, identifiants enregistrés et dossiers.
+description: Créez dans Antares SQL une connexion à MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server ou DuckDB. Options communes, mode lecture seule, identifiants enregistrés et dossiers.
 head:
    title: Se connecter à une base de données | Antares SQL
 ---
@@ -27,6 +27,7 @@ La connexion apparaît dans la barre de gauche. Sélectionnez-la et cliquez sur 
 | SQLite | (un fichier) | [SQLite](/fr/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/fr/docs/connections/firebird/) |
 | SQL Server et Azure SQL | 1433 | [SQL Server](/fr/docs/connections/sqlserver/) |
+| DuckDB | (un fichier) | [DuckDB](/fr/docs/connections/duckdb/) |
 
 Une base de données non joignable directement, par exemple derrière un pare-feu, peut être atteinte par un [tunnel SSH](/fr/docs/connections/ssh-tunnel/). Les connexions chiffrées se configurent dans l'onglet [SSL](/fr/docs/connections/ssl/).
 
@@ -34,7 +35,7 @@ Une base de données non joignable directement, par exemple derrière un pare-fe
 
 **Demander les informations d'identification** : Antares n'enregistre ni l'utilisateur ni le mot de passe, et les demande à chaque connexion. Utile sur les ordinateurs partagés ou pour les comptes de production.
 
-**Mode lecture seule** (MySQL, MariaDB, PostgreSQL, SQLite) : la base de données elle-même ouvre la session en lecture seule, donc aucune de vos requêtes ne peut modifier les données ou la structure, même tapée par erreur. Idéal pour consulter une base de production.
+**Mode lecture seule** (MySQL, MariaDB, PostgreSQL, SQLite, DuckDB) : la base de données elle-même ouvre la session en lecture seule, donc aucune de vos requêtes ne peut modifier les données ou la structure, même tapée par erreur. Idéal pour consulter une base de production.
 
 **Single connection** (MySQL, MariaDB, SQL Server) : Antares utilise une seule connexion au serveur au lieu d'un petit pool. Activez-la quand le serveur autorise peu de connexions par utilisateur.
 

@@ -47,7 +47,8 @@
             </template>
             <template #engines>
               <b class="text-gray-50">MySQL/MariaDB</b>, <b class="text-gray-50">PostgreSQL</b>, <b class="text-gray-50">SQLite</b>,
-              <b class="text-gray-50">Firebird SQL</b>, <b class="text-gray-50">SQL Server</b>
+              <b class="text-gray-50">Firebird SQL</b>, <b class="text-gray-50">SQL Server</b>,
+              <b class="text-gray-50">DuckDB</b>
             </template>
           </i18n-t>
           <i18n-t keypath="home.about.p2" tag="p" class="text-lg text-gray-300" scope="global">
@@ -194,13 +195,14 @@ const engines = [
   { name: 'PostgreSQL', icon: 'postgresql' },
   { name: 'SQLite', icon: 'sqlite' },
   { name: 'Firebird SQL', icon: 'firebird' },
-  { name: 'SQL Server', icon: 'sqlserver' }
+  { name: 'SQL Server', icon: 'sqlserver' },
+  { name: 'DuckDB', icon: 'duckdb' }
 ]
 
 // Key figures of the About section (keep them in line with the app README)
 const facts = computed(() => [
   { value: '100%', label: t('home.facts.free') },
-  { value: '5', label: t('home.facts.engines') },
+  { value: '6', label: t('home.facts.engines') },
   { value: '3', label: t('home.facts.os') },
   { value: '0', label: t('home.facts.telemetry') }
 ])
@@ -242,8 +244,8 @@ const steps = computed<Step[]>(() => [
   { title: 'PostgreSQL', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'complete', icons: ['brand:postgresql'] },
   { title: 'SQLite', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'complete', icons: ['brand:sqlite'] },
   { title: 'Firebird SQL', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'complete', icons: ['brand:firebird'] },
-  { title: 'SQL Server', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'incomplete', icons: ['brand:sqlserver'] },
-  { title: 'DuckDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:duckdb'] },
+  { title: 'SQL Server', subtitle: t('home.databases.supported'), status: 'complete', nextStatus: 'complete', icons: ['brand:sqlserver'] },
+  { title: 'DuckDB', subtitle: t('home.databases.preview'), status: 'complete', nextStatus: 'incomplete', icons: ['brand:duckdb'] },
   { title: 'YugabyteDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:yugabytedb'] },
   { title: 'TiDB', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:tidb'] },
   { title: 'libSQL', subtitle: t('home.databases.coming'), status: 'incomplete', nextStatus: 'incomplete', icons: ['brand:libsql'] },

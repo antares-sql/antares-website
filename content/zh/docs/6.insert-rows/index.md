@@ -41,6 +41,6 @@ Antares 会为你选择初始来源：数据库自行填充的列（自动递增
 
 ## 注意事项
 
-- **适用于所有引擎**：该对话框在 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server 上的工作方式相同。
+- **适用于所有引擎**：该对话框在 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB 上的工作方式相同。
 - **触发器仍会运行**：触发器可能会修改你插入的值；例如在 Sakila 示例数据库中，`customer.create_date` 始终会被设置为当前时间。
 - **键盘操作**：<kbd>Tab</kbd>可在来源和值之间移动；方向键可选择选项；在生成器列表中输入文字可过滤；<kbd>Esc</kbd>先关闭打开的列表，再次按下则关闭对话框。

@@ -2,7 +2,7 @@
 title: 接続
 fullTitle: データベースへの接続
 author: Fabio Di Stasio
-description: Antares SQLでMySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverへの接続を作成します。共通オプション、読み取り専用モード、保存された認証情報、フォルダー。
+description: Antares SQLでMySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDBへの接続を作成します。共通オプション、読み取り専用モード、保存された認証情報、フォルダー。
 head:
    title: データベースへの接続 | Antares SQL
 ---
@@ -25,6 +25,7 @@ head:
 | SQLite | （ファイル） | [SQLite](/ja/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/ja/docs/connections/firebird/) |
 | SQL Server、Azure SQL | 1433 | [SQL Server](/ja/docs/connections/sqlserver/) |
+| DuckDB | （ファイル） | [DuckDB](/ja/docs/connections/duckdb/) |
 
 ファイアウォール内など直接接続できないデータベースは、[SSHトンネル](/ja/docs/connections/ssh-tunnel/)経由で接続できます。暗号化接続は[SSL](/ja/docs/connections/ssl/)タブで設定します。
 
@@ -32,7 +33,7 @@ head:
 
 **認証情報を接続時に尋ねる**：Antaresはユーザー名とパスワードを保存せず、接続のたびに確認します。共有PCや本番アカウントで便利です。
 
-**読み取り専用モード**（MySQL、MariaDB、PostgreSQL、SQLite）：データベース自身によってセッションが読み取り専用で開かれるため、誤って入力したクエリを含め、データや構造を変更できません。本番データベースの閲覧に適しています。
+**読み取り専用モード**（MySQL、MariaDB、PostgreSQL、SQLite、DuckDB）：データベース自身によってセッションが読み取り専用で開かれるため、誤って入力したクエリを含め、データや構造を変更できません。本番データベースの閲覧に適しています。
 
 **単一接続**（MySQL、MariaDB、SQL Server）：Antaresは接続プールではなく、サーバーへの接続を1つだけ使用します。サーバーがユーザーごとの接続数を制限している場合に有効にします。
 

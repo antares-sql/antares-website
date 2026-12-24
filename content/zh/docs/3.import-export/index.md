@@ -2,7 +2,7 @@
 title: 导入和导出
 fullTitle: 导入和导出 SQL 转储
 author: Fabio Di Stasio
-description: 使用 Antares SQL 备份、复制和迁移数据库：在 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server 上将模式和表导出为 SQL 转储，或导入 SQL 脚本。
+description: 使用 Antares SQL 备份、复制和迁移数据库：在 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB 上将模式和表导出为 SQL 转储，或导入 SQL 脚本。
 head:
    title: 导入和导出 SQL 转储 | Antares SQL
 ---
@@ -20,6 +20,7 @@ Antares 可以将模式或其中的部分表保存为 **SQL 转储**：这是一
 | MySQL 和 MariaDB | 支持 | 支持 |
 | PostgreSQL | 支持 | 支持 |
 | SQLite、Firebird SQL、SQL Server | 自 Antares 0.7.36 起支持 | 自 Antares 0.7.36 起支持 |
+| DuckDB | 下一版本 | 下一版本 |
 
 Antares 0.7.36 及更高版本还可导入由 `mysqldump`、`mariadb-dump`、纯文本格式的 `pg_dump` 和 pgAdmin 创建的转储。目前这些功能处于 Beta 阶段；详见[安装指南](/zh/docs/installation/#稳定版beta-版和-nightly-版)。
 

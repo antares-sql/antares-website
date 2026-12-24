@@ -41,6 +41,6 @@ Przy duplikowaniu wiersza kopia zachowuje wszystkie wartości poza kolumnami, kt
 
 ## Warto wiedzieć
 
-- **Każdy silnik.** Okno działa tak samo w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server.
+- **Każdy silnik.** Okno działa tak samo w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB.
 - **Wyzwalacze nadal działają.** Wyzwalacz może zmienić wstawione dane: w przykładowej bazie Sakila `customer.create_date` zawsze otrzymuje bieżący czas.
 - **Klawiatura.** <kbd>Tab</kbd> przechodzi między źródłami i wartościami, strzałki wybierają opcję, pisanie na liście generatorów ją filtruje, a <kbd>Esc</kbd> zamyka najpierw otwartą listę, a potem okno.

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL ist ein moderner, schneller und auf Produktivität ausgerichteter SQL-Client für MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL und SQL Server, für immer 100 % kostenlos und Open Source.",
+    "description": "Antares SQL ist ein moderner, schneller und auf Produktivität ausgerichteter SQL-Client für MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server und DuckDB, für immer 100 % kostenlos und Open Source.",
     "ogImageAlt": "Antares SQL: der Open-Source-SQL-Client, der einfach sein will",
     "tagline": "Kostenloser Open-Source-SQL-Client"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Import und Export",
         "title": "Bewege deine Daten",
         "subtitle": "Einfache SQL-Dumps,<br> zwischen all deinen Verbindungen.",
-        "content": "<p>Exportiere ein ganzes Schema oder nur die Tabellen, die du brauchst, in eine <b>.sql</b>-Datei und importiere sie mit wenigen Klicks in eine andere Verbindung, mit MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL und SQL Server.</p><p>Antares importiert auch Dumps von <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> und <b>pgAdmin</b>, so fällt der Umstieg von einem anderen Werkzeug leicht.</p>"
+        "content": "<p>Exportiere ein ganzes Schema oder nur die Tabellen, die du brauchst, in eine <b>.sql</b>-Datei und importiere sie mit wenigen Klicks in eine andere Verbindung, mit MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server und DuckDB.</p><p>Antares importiert auch Dumps von <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> und <b>pgAdmin</b>, so fällt der Umstieg von einem anderen Werkzeug leicht.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Datenbanken",
       "title": "Unterstützte Datenbanken",
-      "lead": "Antares SQL unterstützt MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL und SQL Server. Als Nächstes kommt DuckDB, und weitere Datenbanken folgen in künftigen Versionen.",
+      "lead": "Antares SQL unterstützt MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server und DuckDB, als Vorschau ab der nächsten Version. Weitere Datenbanken folgen in künftigen Versionen.",
       "supported": "Unterstützt",
+      "preview": "Vorschau",
       "coming": "Demnächst",
       "more": "Weitere..."
     },

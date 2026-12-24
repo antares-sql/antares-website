@@ -40,5 +40,5 @@ Use os gráficos para:
 
 - **As agregações ficam no SQL.** O gráfico desenha as linhas como a consulta as retorna: use `GROUP BY`, `SUM()`, `COUNT()` e `ORDER BY` para moldá-las.
 - **As primeiras 1.000 linhas.** Um gráfico usa no máximo as primeiras 1.000 linhas do resultado; a barra acima do gráfico avisa quando há mais.
-- **Todos os bancos.** Os gráficos funcionam igual em MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server.
+- **Todos os bancos.** Os gráficos funcionam igual em MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.
 - **Os agentes de IA** podem definir um gráfico numa aba de consulta por você, sem nunca ver os valores: veja [Salvar e compartilhar](/pt/docs/charts/save-share/#agentes-de-ia).

@@ -40,5 +40,5 @@ Antares 可以将查询结果绘制成**图表**：折线、柱状图、散点�
 
 - **聚合在 SQL 中完成**：图表直接绘制查询返回的行；可使用 `GROUP BY`、`SUM()`、`COUNT()` 和 `ORDER BY` 进行整理。
 - **最多绘制前 1,000 行**：图表最多使用结果中的前 1,000 行；结果超过该数量时，图表上方会显示提示。
-- **适用于所有引擎**：图表在 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server 上的工作方式相同。
+- **适用于所有引擎**：图表在 MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB 上的工作方式相同。
 - **AI 智能体**可以为查询标签页设置图表，而且不会看到数据值；详见[保存和共享](/zh/docs/charts/save-share/#ai-智能体)。

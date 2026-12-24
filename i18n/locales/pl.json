@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL to nowoczesny, szybki i nastawiony na produktywność klient SQL dla MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server, na zawsze w 100% darmowy i o otwartym kodzie.",
+    "description": "Antares SQL to nowoczesny, szybki i nastawiony na produktywność klient SQL dla MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB, na zawsze w 100% darmowy i o otwartym kodzie.",
     "ogImageAlt": "Antares SQL: prosty klient SQL o otwartym kodzie",
     "tagline": "Darmowy klient SQL o otwartym kodzie"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Import i eksport",
         "title": "Przenoś swoje dane",
         "subtitle": "Zwykłe zrzuty SQL,<br> między dowolnymi połączeniami.",
-        "content": "<p>Wyeksportuj cały schemat lub tylko potrzebne tabele do pliku <b>.sql</b>, a następnie zaimportuj go do innego połączenia w kilku kliknięciach — MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server są obsługiwane.</p><p>Antares importuje również zrzuty utworzone przez <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> i <b>pgAdmin</b>, więc przejście z innego narzędzia jest łatwe.</p>"
+        "content": "<p>Wyeksportuj cały schemat lub tylko potrzebne tabele do pliku <b>.sql</b>, a następnie zaimportuj go do innego połączenia w kilku kliknięciach — MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB są obsługiwane.</p><p>Antares importuje również zrzuty utworzone przez <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> i <b>pgAdmin</b>, więc przejście z innego narzędzia jest łatwe.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Bazy danych",
       "title": "Obsługiwane bazy danych",
-      "lead": "Antares SQL obsługuje MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server. Następną bazą będzie DuckDB, a w przyszłych wydaniach pojawią się kolejne.",
+      "lead": "Antares SQL obsługuje MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB, w wersji zapoznawczej od następnego wydania. W przyszłych wydaniach pojawią się kolejne bazy.",
       "supported": "Obsługiwane",
+      "preview": "Wersja zapoznawcza",
       "coming": "W przygotowaniu",
       "more": "I kolejne..."
     },

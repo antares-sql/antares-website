@@ -2,7 +2,7 @@
 title: インポートとエクスポート
 fullTitle: SQLダンプのインポートとエクスポート
 author: Fabio Di Stasio
-description: Antares SQLでデータベースをバックアップ、コピー、移動します。MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Serverで、スキーマやテーブルをSQLダンプへエクスポートし、SQLスクリプトをインポートできます。
+description: Antares SQLでデータベースをバックアップ、コピー、移動します。MySQL、MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server、DuckDBで、スキーマやテーブルをSQLダンプへエクスポートし、SQLスクリプトをインポートできます。
 head:
    title: SQLダンプのインポートとエクスポート | Antares SQL
 ---
@@ -20,6 +20,7 @@ Antaresは、スキーマまたはその一部のテーブルを**SQLダンプ**
 | MySQL、MariaDB | 対応 | 対応 |
 | PostgreSQL | 対応 | 対応 |
 | SQLite、Firebird SQL、SQL Server | Antares 0.7.36以降 | Antares 0.7.36以降 |
+| DuckDB | 次のバージョン | 次のバージョン |
 
 Antares 0.7.36では、`mysqldump`、`mariadb-dump`、`pg_dump`（プレーン形式）、pgAdminで作成したダンプもインポートできます。現在はベータ版です。[インストール](/ja/docs/installation/#安定版ベータ版nightly)を参照してください。
 

@@ -40,5 +40,5 @@ Usa i grafici per:
 
 - **Le aggregazioni vanno nell'SQL.** Il grafico disegna le righe come le restituisce la query: usa `GROUP BY`, `SUM()`, `COUNT()` e `ORDER BY` per dar loro forma.
 - **I primi 1.000 risultati.** Un grafico usa al massimo le prime 1.000 righe del risultato; la barra sopra il grafico lo segnala quando ce ne sono di più.
-- **Tutti i motori.** I grafici funzionano allo stesso modo su MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server.
+- **Tutti i motori.** I grafici funzionano allo stesso modo su MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.
 - **Gli agenti AI** possono impostare un grafico su una tab di query al posto tuo, senza mai vedere i valori: vedi [Salvare e condividere](/it/docs/charts/save-share/#agenti-ai).

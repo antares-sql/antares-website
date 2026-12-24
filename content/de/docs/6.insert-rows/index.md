@@ -41,6 +41,6 @@ Wenn du eine Zeile duplizierst, behält die Kopie alle Werte außer den Spalten,
 
 ## Gut zu wissen
 
-- **Alle Engines.** Der Dialog funktioniert gleich unter MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL und SQL Server.
+- **Alle Engines.** Der Dialog funktioniert gleich unter MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server und DuckDB.
 - **Trigger laufen weiter.** Ein Trigger kann ändern, was du eingefügt hast: In der Beispieldatenbank Sakila wird `customer.create_date` immer auf die aktuelle Zeit gesetzt.
 - **Tastatur.** <kbd>Tab</kbd> wechselt zwischen Herkünften und Werten, die Pfeiltasten wählen eine Option, Tippen in einer Generatorliste filtert sie, <kbd>Esc</kbd> schließt zuerst eine offene Liste und dann den Dialog.

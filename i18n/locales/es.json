@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL es un cliente SQL moderno, rápido y orientado a la productividad para MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL y SQL Server, 100 % gratuito y de código abierto para siempre.",
+    "description": "Antares SQL es un cliente SQL moderno, rápido y orientado a la productividad para MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server y DuckDB, 100 % gratuito y de código abierto para siempre.",
     "ogImageAlt": "Antares SQL: el cliente SQL de código abierto pensado para ser sencillo",
     "tagline": "Cliente SQL gratuito y de código abierto"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Importar y exportar",
         "title": "Mueve tus datos",
         "subtitle": "Volcados SQL sencillos,<br> entre cualquiera de tus conexiones.",
-        "content": "<p>Exporta un esquema entero, o solo las tablas que necesitas, a un archivo <b>.sql</b> e impórtalo en otra conexión en pocos clics, con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL y SQL Server.</p><p>Antares también importa los volcados de <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> y <b>pgAdmin</b>, así que cambiar desde otra herramienta es fácil.</p>"
+        "content": "<p>Exporta un esquema entero, o solo las tablas que necesitas, a un archivo <b>.sql</b> e impórtalo en otra conexión en pocos clics, con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server y DuckDB.</p><p>Antares también importa los volcados de <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> y <b>pgAdmin</b>, así que cambiar desde otra herramienta es fácil.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Bases de datos",
       "title": "Bases de datos compatibles",
-      "lead": "Antares SQL es compatible con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL y SQL Server. La siguiente es DuckDB, y llegarán más bases de datos en próximas versiones.",
+      "lead": "Antares SQL es compatible con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server y DuckDB, en vista previa desde la próxima versión. Llegarán más bases de datos en próximas versiones.",
       "supported": "Compatible",
+      "preview": "Vista previa",
       "coming": "Próximamente",
       "more": "Más..."
     },

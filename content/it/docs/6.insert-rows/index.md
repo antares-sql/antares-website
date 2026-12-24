@@ -41,6 +41,6 @@ Quando duplichi una riga, la copia mantiene tutti i valori tranne le colonne che
 
 ## Buono a sapersi
 
-- **Tutti i motori.** La finestra funziona allo stesso modo su MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server.
+- **Tutti i motori.** La finestra funziona allo stesso modo su MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.
 - **I trigger vengono eseguiti.** Un trigger può cambiare ciò che hai inserito: nel database di esempio Sakila, `customer.create_date` viene sempre impostato all'ora corrente.
 - **Tastiera.** <kbd>Tab</kbd> passa tra origini e valori, le frecce scelgono un'opzione, scrivere in un elenco di generatori lo filtra, <kbd>Esc</kbd> chiude prima un elenco aperto e poi la finestra.

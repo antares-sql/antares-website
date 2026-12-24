@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL est un client SQL moderne, rapide et axé sur la productivité pour MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server, 100 % gratuit et open source pour toujours.",
+    "description": "Antares SQL est un client SQL moderne, rapide et axé sur la productivité pour MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB, 100 % gratuit et open source pour toujours.",
     "ogImageAlt": "Antares SQL : le client SQL open source conçu pour être simple",
     "tagline": "Client SQL gratuit et open source"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "Import et export",
         "title": "Déplacez vos données",
         "subtitle": "De simples dumps SQL,<br> entre toutes vos connexions.",
-        "content": "<p>Exportez un schéma entier, ou seulement les tables utiles, dans un fichier <b>.sql</b> et importez-le sur une autre connexion en quelques clics, avec MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server.</p><p>Antares importe aussi les dumps créés par <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> et <b>pgAdmin</b> : passer d'un autre outil est facile.</p>"
+        "content": "<p>Exportez un schéma entier, ou seulement les tables utiles, dans un fichier <b>.sql</b> et importez-le sur une autre connexion en quelques clics, avec MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB.</p><p>Antares importe aussi les dumps créés par <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> et <b>pgAdmin</b> : passer d'un autre outil est facile.</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "Bases de données",
       "title": "Bases de données prises en charge",
-      "lead": "Antares SQL prend en charge MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server. DuckDB est la prochaine, et d'autres bases de données arriveront dans les prochaines versions.",
+      "lead": "Antares SQL prend en charge MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB, en aperçu à partir de la prochaine version. D'autres bases de données arriveront dans les prochaines versions.",
       "supported": "Prise en charge",
+      "preview": "Aperçu",
       "coming": "À venir",
       "more": "D'autres..."
     },

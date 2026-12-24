@@ -41,6 +41,6 @@ Quando você duplica uma linha, a cópia mantém todos os valores, exceto as col
 
 ## Bom saber
 
-- **Todos os motores.** A janela funciona do mesmo jeito no MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL e SQL Server.
+- **Todos os motores.** A janela funciona do mesmo jeito no MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.
 - **Os triggers são executados.** Um trigger pode mudar o que você inseriu: no banco de exemplo Sakila, `customer.create_date` sempre recebe a hora atual.
 - **Teclado.** <kbd>Tab</kbd> percorre origens e valores, as setas escolhem uma opção, digitar em uma lista de geradores a filtra, <kbd>Esc</kbd> fecha primeiro uma lista aberta e depois a janela.

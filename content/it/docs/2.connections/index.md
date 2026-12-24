@@ -2,7 +2,7 @@
 title: Connessioni
 fullTitle: Connettersi a un database
 author: Fabio Di Stasio
-description: Crea una connessione in Antares SQL a MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL o SQL Server. Opzioni comuni, modalità sola lettura, credenziali salvate e cartelle.
+description: Crea una connessione in Antares SQL a MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server o DuckDB. Opzioni comuni, modalità sola lettura, credenziali salvate e cartelle.
 head:
    title: Connettersi a un database | Antares SQL
 ---
@@ -25,6 +25,7 @@ La connessione compare nella barra a sinistra. Selezionala e premi **Connetti**.
 | SQLite | (un file) | [SQLite](/it/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/it/docs/connections/firebird/) |
 | SQL Server e Azure SQL | 1433 | [SQL Server](/it/docs/connections/sqlserver/) |
+| DuckDB | (un file) | [DuckDB](/it/docs/connections/duckdb/) |
 
 Un database non raggiungibile direttamente, per esempio dietro un firewall, si può raggiungere con un [tunnel SSH](/it/docs/connections/ssh-tunnel/). Le connessioni cifrate si configurano nella scheda [SSL](/it/docs/connections/ssl/).
 
@@ -32,7 +33,7 @@ Un database non raggiungibile direttamente, per esempio dietro un firewall, si p
 
 **Chiedi credenziali**: Antares non salva utente e password, e li chiede a ogni connessione. Utile sui computer condivisi o per gli account di produzione.
 
-**Modalità sola lettura** (MySQL, MariaDB, PostgreSQL, SQLite): la sessione viene aperta in sola lettura dal database stesso, quindi nessuna tua query può modificare dati o struttura, nemmeno una scritta per sbaglio. Ideale per consultare un database di produzione.
+**Modalità sola lettura** (MySQL, MariaDB, PostgreSQL, SQLite, DuckDB): la sessione viene aperta in sola lettura dal database stesso, quindi nessuna tua query può modificare dati o struttura, nemmeno una scritta per sbaglio. Ideale per consultare un database di produzione.
 
 **Connessione singola** (MySQL, MariaDB, SQL Server): Antares usa una sola connessione al server invece di un piccolo pool. Attivala quando il server consente poche connessioni per utente.
 

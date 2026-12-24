@@ -40,5 +40,5 @@ Wykresy pomagają:
 
 - **Agregacje wykonuj w SQL.** Wykres rysuje wiersze tak, jak zwraca je zapytanie: ukształtuj je za pomocą `GROUP BY`, `SUM()`, `COUNT()` i `ORDER BY`.
 - **Pierwszych 1000 wierszy.** Wykres korzysta najwyżej z pierwszych 1000 wierszy wyniku; gdy jest ich więcej, informuje o tym pasek nad wykresem.
-- **Każdy silnik.** Wykresy działają tak samo w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL i SQL Server.
+- **Każdy silnik.** Wykresy działają tak samo w MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB.
 - **Agenci AI** mogą ustawić za ciebie wykres w karcie zapytania, nie widząc przy tym wartości: patrz [Zapisywanie i udostępnianie](/pl/docs/charts/save-share/#agenci-ai).

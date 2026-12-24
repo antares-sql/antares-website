@@ -2,7 +2,7 @@
 title: Verbindungen
 fullTitle: Mit einer Datenbank verbinden
 author: Fabio Di Stasio
-description: Erstelle in Antares SQL eine Verbindung zu MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL oder SQL Server. Gemeinsame Optionen, Nur-Lese-Modus, gespeicherte Zugangsdaten und Ordner.
+description: Erstelle in Antares SQL eine Verbindung zu MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server oder DuckDB. Gemeinsame Optionen, Nur-Lese-Modus, gespeicherte Zugangsdaten und Ordner.
 head:
    title: Mit einer Datenbank verbinden | Antares SQL
 ---
@@ -27,6 +27,7 @@ Die Verbindung erscheint in der Leiste links. Wähle sie aus und drücke **Verbi
 | SQLite | (eine Datei) | [SQLite](/de/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/de/docs/connections/firebird/) |
 | SQL Server und Azure SQL | 1433 | [SQL Server](/de/docs/connections/sqlserver/) |
+| DuckDB | (eine Datei) | [DuckDB](/de/docs/connections/duckdb/) |
 
 Eine nicht direkt erreichbare Datenbank, z. B. hinter einer Firewall, erreichst du über einen [SSH-Tunnel](/de/docs/connections/ssh-tunnel/). Verschlüsselte Verbindungen richtest du im Tab [SSL](/de/docs/connections/ssl/) ein.
 
@@ -34,7 +35,7 @@ Eine nicht direkt erreichbare Datenbank, z. B. hinter einer Firewall, erreichst 
 
 **Frage nach Zugangsdaten**: Antares speichert Benutzer und Passwort nicht und fragt bei jeder Verbindung danach. Nützlich auf gemeinsam genutzten Rechnern oder für Produktivkonten.
 
-**Read-only mode** (MySQL, MariaDB, PostgreSQL, SQLite): Die Datenbank selbst öffnet die Sitzung schreibgeschützt, sodass keine deiner Abfragen Daten oder Struktur ändern kann, auch nicht versehentlich. Ideal, um eine Produktivdatenbank anzusehen.
+**Read-only mode** (MySQL, MariaDB, PostgreSQL, SQLite, DuckDB): Die Datenbank selbst öffnet die Sitzung schreibgeschützt, sodass keine deiner Abfragen Daten oder Struktur ändern kann, auch nicht versehentlich. Ideal, um eine Produktivdatenbank anzusehen.
 
 **Single connection** (MySQL, MariaDB, SQL Server): Antares nutzt eine einzige Verbindung zum Server statt eines kleinen Pools. Aktiviere sie, wenn der Server pro Benutzer nur wenige Verbindungen erlaubt.
 

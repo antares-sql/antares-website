@@ -41,6 +41,6 @@ When you duplicate a row, the copy keeps every value except the columns the data
 
 ## Good to know
 
-- **Every engine.** The dialog works the same on MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server.
+- **Every engine.** The dialog works the same on MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server and DuckDB.
 - **Triggers still run.** A trigger can change what you inserted: in the Sakila sample database, `customer.create_date` is always set to the current time.
 - **Keyboard.** <kbd>Tab</kbd> moves through the origins and the values, the arrows pick an option, typing in a generator list filters it, <kbd>Esc</kbd> closes an open list first and the dialog then.

@@ -40,5 +40,5 @@ Use charts to:
 
 - **Aggregations go in the SQL.** The chart draws the rows as the query returns them: use `GROUP BY`, `SUM()`, `COUNT()` and `ORDER BY` to shape them.
 - **The first 1,000 rows.** A chart uses at most the first 1,000 rows of the result; the bar above the chart says so when there are more.
-- **Every engine.** Charts work the same on MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server.
+- **Every engine.** Charts work the same on MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server and DuckDB.
 - **AI agents** can set a chart on a query tab for you, without ever seeing the values: see [Save and share](/docs/charts/save-share/#ai-agents).

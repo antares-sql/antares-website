@@ -40,5 +40,5 @@ Nutze Diagramme, um:
 
 - **Aggregationen gehören ins SQL.** Das Diagramm zeichnet die Zeilen so, wie die Abfrage sie liefert: Nutze `GROUP BY`, `SUM()`, `COUNT()` und `ORDER BY`, um sie zu formen.
 - **Die ersten 1.000 Zeilen.** Ein Diagramm verwendet höchstens die ersten 1.000 Zeilen des Ergebnisses; die Leiste über dem Diagramm zeigt es an, wenn es mehr gibt.
-- **Jede Engine.** Diagramme funktionieren gleich auf MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL und SQL Server.
+- **Jede Engine.** Diagramme funktionieren gleich auf MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server und DuckDB.
 - **KI-Agenten** können für dich ein Diagramm auf einem Abfrage-Tab festlegen, ohne die Werte je zu sehen: siehe [Speichern und teilen](/de/docs/charts/save-share/#ki-agenten).

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Antares SQL 是一款现代、快速且注重生产力的 SQL 客户端，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server，永久 100% 免费且开源。",
+    "description": "Antares SQL 是一款现代、快速且注重生产力的 SQL 客户端，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB，永久 100% 免费且开源。",
     "ogImageAlt": "Antares SQL：力求简单的开源 SQL 客户端",
     "tagline": "免费开源的 SQL 客户端"
   },
@@ -83,7 +83,7 @@
         "eyebrow": "导入与导出",
         "title": "轻松移动数据",
         "subtitle": "纯 SQL 转储，<br> 可在任意连接之间传输。",
-        "content": "<p>只需点击几下，即可将整个模式或仅所需的表导出为 <b>.sql</b> 文件，并导入到其他连接，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server。</p><p>Antares 还可以导入由 <b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b> 和 <b>pgAdmin</b> 创建的转储，因此从其他工具迁移也很轻松。</p>"
+        "content": "<p>只需点击几下，即可将整个模式或仅所需的表导出为 <b>.sql</b> 文件，并导入到其他连接，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB。</p><p>Antares 还可以导入由 <b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b> 和 <b>pgAdmin</b> 创建的转储，因此从其他工具迁移也很轻松。</p>"
       }
     },
     "themes": {
@@ -117,8 +117,9 @@
     "databases": {
       "eyebrow": "数据库",
       "title": "受支持的数据库",
-      "lead": "Antares SQL 支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL 和 SQL Server。DuckDB 将是下一个受支持的数据库，未来版本还会加入更多数据库。",
+      "lead": "Antares SQL 支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB（DuckDB 从下一版本起提供预览）。未来版本还会加入更多数据库。",
       "supported": "已支持",
+      "preview": "预览",
       "coming": "即将推出",
       "more": "更多数据库..."
     },

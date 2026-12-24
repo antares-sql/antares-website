@@ -2,7 +2,7 @@
 title: Conexiones
 fullTitle: Conectarse a una base de datos
 author: Fabio Di Stasio
-description: Crea una conexión en Antares SQL a MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL o SQL Server. Opciones comunes, modo solo lectura, credenciales guardadas y carpetas.
+description: Crea una conexión en Antares SQL a MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server o DuckDB. Opciones comunes, modo solo lectura, credenciales guardadas y carpetas.
 head:
    title: Conectarse a una base de datos | Antares SQL
 ---
@@ -25,6 +25,7 @@ La conexión aparece en la barra de la izquierda. Selecciónala y pulsa **Conect
 | SQLite | (un archivo) | [SQLite](/es/docs/connections/sqlite/) |
 | Firebird SQL | 3050 | [Firebird SQL](/es/docs/connections/firebird/) |
 | SQL Server y Azure SQL | 1433 | [SQL Server](/es/docs/connections/sqlserver/) |
+| DuckDB | (un archivo) | [DuckDB](/es/docs/connections/duckdb/) |
 
 A una base de datos que no es accesible directamente, por ejemplo detrás de un firewall, se puede llegar con un [túnel SSH](/es/docs/connections/ssh-tunnel/). Las conexiones cifradas se configuran en la pestaña [SSL](/es/docs/connections/ssl/).
 
@@ -32,7 +33,7 @@ A una base de datos que no es accesible directamente, por ejemplo detrás de un 
 
 **Preguntar credenciales**: Antares no guarda el usuario ni la contraseña, y los pide cada vez que te conectas. Útil en equipos compartidos o para cuentas de producción.
 
-**Solo lectura** (MySQL, MariaDB, PostgreSQL, SQLite): la propia base de datos abre la sesión en modo de solo lectura, así que ninguna de tus consultas puede cambiar datos o estructura, ni siquiera una escrita por error. Ideal para consultar una base de datos de producción.
+**Solo lectura** (MySQL, MariaDB, PostgreSQL, SQLite, DuckDB): la propia base de datos abre la sesión en modo de solo lectura, así que ninguna de tus consultas puede cambiar datos o estructura, ni siquiera una escrita por error. Ideal para consultar una base de datos de producción.
 
 **Conexión única** (MySQL, MariaDB, SQL Server): Antares usa una sola conexión al servidor en lugar de un pequeño pool. Actívala cuando el servidor permite pocas conexiones por usuario.
 
