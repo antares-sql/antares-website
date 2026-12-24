@@ -9,13 +9,22 @@
     "about": "About",
     "docs": "Docs",
     "community": "Community",
-    "news": "News",
     "downloads": "Downloads",
     "openMenu": "Open main menu",
     "closeMenu": "Close main menu",
     "githubRepo": "GitHub repository",
     "mastodon": "Follow on Mastodon",
     "language": "Language"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search the guides and the site",
+    "close": "Close search",
+    "empty": "No results for “{query}”.",
+    "error": "Search is not available right now. Try again in a moment.",
+    "select": "to select",
+    "open": "to open",
+    "results": "Results"
   },
   "footer": {
     "tagline": "A modern, fast and productivity driven SQL client, forever 100% free and open source.",

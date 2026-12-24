@@ -9,13 +9,22 @@
     "about": "概要",
     "docs": "ドキュメント",
     "community": "コミュニティ",
-    "news": "ニュース",
     "downloads": "ダウンロード",
     "openMenu": "メインメニューを開く",
     "closeMenu": "メインメニューを閉じる",
     "githubRepo": "GitHubリポジトリ",
     "mastodon": "Mastodonでフォロー",
     "language": "言語"
+  },
+  "search": {
+    "title": "検索",
+    "placeholder": "ドキュメントとサイトを検索",
+    "close": "検索を閉じる",
+    "empty": "「{query}」に一致する結果はありません。",
+    "error": "現在、検索を利用できません。しばらくしてからもう一度お試しください。",
+    "select": "選択",
+    "open": "開く",
+    "results": "検索結果"
   },
   "footer": {
     "tagline": "モダンで高速、生産性を重視したSQLクライアント。永久に100%無料でオープンソースです。",

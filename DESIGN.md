@@ -94,6 +94,7 @@ a forced break there leaves single words on a line.
 | `BaseStepper` | Supported databases timeline, a winding path on desktop (rows of `perRow`, every other row reversed, U-turns between rows) and vertical on phones: `complete` steps are filled orange with orange segments, coming ones dashed outlines |
 | `DownloadPlatform` | Download column of an OS: groups (Stable with its version, Pre-release with beta/nightly badges), rows with a download icon button, a slot for store badges; `current` highlights the visitor's OS (first on phones) |
 | `DocsSidebar` | Menu of the guides beside every page under `/docs/`: sticky column on desktop, collapsed "Docs menu" on phones; one group label per section, the current page in accent with an accent left border |
+| `SiteSearch` | Search of the header: icon button and native `<dialog>` with the results (path, title, excerpt with the matches in accent), the selected one on the raised surface; usable with the keyboard only |
 | `AiAgentsBlock` | AI agents section of the home: intro and links to the guides, list of the agents of the guides (brand icons) plus a dashed "Your agent" row; Ollama highlighted as local |
 | `NotFound` | 404 content |
 

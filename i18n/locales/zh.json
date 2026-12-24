@@ -9,13 +9,22 @@
     "about": "关于",
     "docs": "文档",
     "community": "社区",
-    "news": "新闻",
     "downloads": "下载",
     "openMenu": "打开主菜单",
     "closeMenu": "关闭主菜单",
     "githubRepo": "GitHub 仓库",
     "mastodon": "在 Mastodon 上关注",
     "language": "语言"
+  },
+  "search": {
+    "title": "搜索",
+    "placeholder": "搜索文档和网站",
+    "close": "关闭搜索",
+    "empty": "没有找到与“{query}”相关的结果。",
+    "error": "搜索暂时不可用，请稍后再试。",
+    "select": "选择",
+    "open": "打开",
+    "results": "搜索结果"
   },
   "footer": {
     "tagline": "一款现代、快速且注重生产力的 SQL 客户端，永久 100% 免费且开源。",

@@ -43,6 +43,7 @@ components/
   AppFrame.vue           Framed app video/screenshot (poster, plays while visible)
   DownloadPlatform.vue   Download column of one OS
   DocsSidebar.vue        Menu of the guides (sticky column on desktop, collapsed on phones)
+  SiteSearch.vue         Site search: button of the header and its dialog (see "Search" below)
   LanguageSwitcher.vue   Links to the current page in every language (dropdown in the header and in the footer)
   The*.vue               Header (sticky) and footer
   theme-editor/          Theme editor parts; AntaresIcon.vue draws the app icon set
@@ -53,7 +54,9 @@ i18n/locales/            UI texts, one JSON per language (en.json is the referen
 composables/             useDocsNavigation: the guide sections and their pages, for the menu and the docs index
 libs/
   getOS.ts               Visitor OS, to highlight the right download column
+  siteSearch.ts          Matching, ranking and highlighting of the site search
   themeEditor/           Theme editor state, labels, samples; icons.json is GENERATED from the app (see below)
+server/routes/search/     Search index of each language (/search/<code>.json), prerendered as static files
 modules/sitemap.ts       Writes sitemap.xml after prerender (excludes the theme editor)
 public/                  Static files: videos/ (home media), images/ (posters/, themes/, og.png), favicon, CNAME
 scripts/videos/          Recorder of the home videos (see below)
@@ -99,6 +102,13 @@ guides are built from these folders: a new section or page needs no code change.
 - Every guide has a translation in `content/<locale>/docs/`, same file name; links inside it point to the same language
   (`/it/docs/ai-agents/ollama/`). A page not translated yet shows the English text at its localized URL, with `noindex`
   (and out of the sitemap): translate it before the deploy.
+
+## Search
+
+The header search (button, `Ctrl/⌘ K` or `/`) runs in the browser, with no external service: when it opens, it downloads the index of the
+current language, `/search/<code>.json`, built from the Markdown pages with one entry per heading. New guides and pages are indexed by themselves,
+the ones not translated yet with their English text. Pages that are not Markdown (downloads, docs index, theme editor) are listed in
+`appPages` of [SiteSearch.vue](components/SiteSearch.vue): add new ones there. The home is left out on purpose.
 
 ## Languages
 

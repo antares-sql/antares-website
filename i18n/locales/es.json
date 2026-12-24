@@ -9,13 +9,22 @@
     "about": "Acerca de",
     "docs": "Guías",
     "community": "Comunidad",
-    "news": "Novedades",
     "downloads": "Descargas",
     "openMenu": "Abrir el menú principal",
     "closeMenu": "Cerrar el menú principal",
     "githubRepo": "Repositorio de GitHub",
     "mastodon": "Síguenos en Mastodon",
     "language": "Idioma"
+  },
+  "search": {
+    "title": "Buscar",
+    "placeholder": "Buscar en las guías y en el sitio",
+    "close": "Cerrar la búsqueda",
+    "empty": "No hay resultados para «{query}».",
+    "error": "La búsqueda no está disponible en este momento. Inténtalo de nuevo en unos instantes.",
+    "select": "para elegir",
+    "open": "para abrir",
+    "results": "Resultados"
   },
   "footer": {
     "tagline": "Un cliente SQL moderno, rápido y orientado a la productividad, 100 % gratuito y de código abierto para siempre.",

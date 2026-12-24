@@ -11,7 +11,8 @@
       @click="isOpen = !isOpen"
     >
       <img :src="currentLanguage?.flag" alt="" width="20" height="15" class="h-[15px] w-5 shrink-0 rounded-sm">
-      {{ isFooter ? currentLanguage?.name : locale }}
+      <!-- The narrowest phones only have room for the flag in the header -->
+      <span :class="{ 'max-[359px]:hidden': !isFooter }">{{ isFooter ? currentLanguage?.name : locale }}</span>
       <span class="sr-only">{{ t('nav.language') }}</span>
       <ChevronDownIcon size="16" class="transition" :class="isFooter ? (isOpen ? 'rotate-180 sm:rotate-0' : 'sm:rotate-180') : { 'rotate-180': isOpen }" aria-hidden="true" />
     </button>

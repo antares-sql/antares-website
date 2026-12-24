@@ -9,13 +9,22 @@
     "about": "Über uns",
     "docs": "Doku",
     "community": "Community",
-    "news": "Neuigkeiten",
     "downloads": "Downloads",
     "openMenu": "Hauptmenü öffnen",
     "closeMenu": "Hauptmenü schließen",
     "githubRepo": "GitHub-Repository",
     "mastodon": "Auf Mastodon folgen",
     "language": "Sprache"
+  },
+  "search": {
+    "title": "Suchen",
+    "placeholder": "Anleitungen und Website durchsuchen",
+    "close": "Suche schließen",
+    "empty": "Keine Ergebnisse für „{query}“.",
+    "error": "Die Suche ist gerade nicht verfügbar. Versuche es gleich noch einmal.",
+    "select": "zum Auswählen",
+    "open": "zum Öffnen",
+    "results": "Ergebnisse"
   },
   "footer": {
     "tagline": "Ein moderner, schneller und auf Produktivität ausgerichteter SQL-Client, für immer 100 % kostenlos und Open Source.",
