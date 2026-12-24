@@ -20,7 +20,7 @@ Utilisez le plan pour :
 Dans un onglet de requête, placez le curseur dans la requête, ou sélectionnez-la, et :
 
 - appuyez sur <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>E</kbd> (<kbd>⌘</kbd>+<kbd>Maj</kbd>+<kbd>E</kbd> sur macOS) ;
-- ou ouvrez la flèche à côté de **Éxécuter** et choisissez **Explain query**. La même entrée se trouve dans le menu du clic droit de l'éditeur et dans la palette de commandes.
+- ou ouvrez la flèche à côté de **Exécuter** et choisissez **Explain query**. La même entrée se trouve dans le menu du clic droit de l'éditeur et dans la palette de commandes.
 
 Antares explique une requête à la fois : si plusieurs sont sélectionnées, il vous demande d'en sélectionner une seule. La requête **n'est pas exécutée** : la base la planifie seulement, expliquer un `DELETE` ne supprime donc rien.
 
