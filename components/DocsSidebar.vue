@@ -1,5 +1,5 @@
 <template>
-  <nav :aria-label="t('docs.title')" class="rounded-2xl bg-surface ring-1 ring-white/5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:rounded-none lg:bg-transparent lg:ring-0">
+  <nav ref="menu" :aria-label="t('docs.title')" class="rounded-2xl bg-surface ring-1 ring-white/5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-10rem)] lg:self-start lg:overflow-y-auto lg:rounded-none lg:bg-transparent lg:ring-0" @scroll.passive="saveScroll">
     <!-- Phones: a collapsed menu above the page; desktop: always open -->
     <button
       type="button"
@@ -44,6 +44,9 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const { sections } = await useDocsNavigation()
 const isOpen = ref(false)
+const menu = ref<HTMLElement>()
+// The page, and this menu with it, is mounted again at every navigation: the scroll position lives outside the component
+const savedScroll = useState('docs-menu-scroll', () => 0)
 
 // GitHub Pages serves the pages at /docs/x/: compare without the trailing slash
 const withoutSlash = (path: string) => path.replace(/(.)\/$/, '$1')
@@ -51,5 +54,28 @@ const isCurrent = (path: string) => withoutSlash(route.path) === withoutSlash(pa
 
 watch(() => route.path, () => {
   isOpen.value = false
+})
+
+const saveScroll = () => {
+  savedScroll.value = menu.value?.scrollTop ?? 0
+}
+
+// Restore the scroll of the previous page, then center the current page if it is out of sight.
+// Only the menu scrolls: scrollIntoView() would move the page too.
+onMounted(() => {
+  const nav = menu.value
+  if (!nav) {
+    return
+  }
+  nav.scrollTop = savedScroll.value
+  const link = nav.querySelector('[aria-current="page"]')
+  if (!link) {
+    return
+  }
+  const navRect = nav.getBoundingClientRect()
+  const linkRect = link.getBoundingClientRect()
+  if (linkRect.top < navRect.top || linkRect.bottom > navRect.bottom) {
+    nav.scrollTop += linkRect.top - navRect.top - (nav.clientHeight - linkRect.height) / 2
+  }
 })
 </script>
