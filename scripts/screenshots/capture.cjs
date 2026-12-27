@@ -260,6 +260,19 @@ ORDER BY r.return_date;`
         await shot(name, '.modal-container')
         await closeModal()
       },
+      'copy-new-file': async (name) => {
+        await withStores((stores, folder) => stores.get('settings').changeExportDirectory(folder), DEMO_DIR)
+        await connect('Sakila')
+        await u.db('sakila').click({ button: 'right' })
+        await text('.context-element', /^\s*Export/).click()
+        await text('.modal .form-radio', /Connection/).click()
+        await first('.copy-target .select').click()
+        await text('.select__item', /New DuckDB file/).click()
+        await text('.copy-target', /File path/).waitFor()
+        await sleep(800)
+        await shot(name, '.modal-container')
+        await closeModal()
+      },
       'export-convert': async (name) => {
         await connect('Sakila')
         await u.db('sakila').click({ button: 'right' })
