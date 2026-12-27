@@ -260,6 +260,16 @@ ORDER BY r.return_date;`
         await shot(name, '.modal-container')
         await closeModal()
       },
+      'export-convert': async (name) => {
+        await connect('Sakila')
+        await u.db('sakila').click({ button: 'right' })
+        await text('.context-element', /^\s*Export/).click()
+        await first('.export-file .select').click()
+        await text('.select__item', /SQL Server/).click()
+        await sleep(800)
+        await shot(name, '.modal-container')
+        await closeModal()
+      },
       'import-schema': async (name) => {
         mariadb('DROP DATABASE IF EXISTS sakila_copy; CREATE DATABASE sakila_copy;')
         try {
