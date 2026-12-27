@@ -31,6 +31,7 @@ Certains libellés des fenêtres d'export et d'import ne sont pas encore traduit
 - [Exporter un schéma ou une table](/fr/docs/import-export/export/) : choisir les tables, la structure et les données, le format du fichier.
 - [Importer un script SQL](/fr/docs/import-export/import/) : exécuter un dump sur un schéma, ce qui se passe en cas d'erreur.
 - [Importer des fichiers CSV, JSON et Parquet](/fr/docs/import-export/files/) : ajouter à une table les lignes d'un fichier de données, ou créer une table à partir du fichier (prochaine version).
+- [Copier un schéma vers une autre connexion](/fr/docs/import-export/copy/) : sans fichier, même vers un moteur différent (prochaine version).
 
 ## Autres types d'export
 

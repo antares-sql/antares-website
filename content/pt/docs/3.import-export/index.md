@@ -31,6 +31,7 @@ Alguns rótulos das janelas de exportação e importação ainda não estão tra
 - [Exportar um esquema ou uma tabela](/pt/docs/import-export/export/): escolha tabelas, estrutura e dados, formato do arquivo.
 - [Importar um script SQL](/pt/docs/import-export/import/): execute um dump num esquema, o que acontece quando há erros.
 - [Importar arquivos CSV, JSON e Parquet](/pt/docs/import-export/files/): adicione a uma tabela as linhas de um arquivo de dados, ou crie uma tabela a partir dele (próxima versão).
+- [Copiar um esquema para outra conexão](/pt/docs/import-export/copy/): sem arquivo, também para uma engine diferente (próxima versão).
 
 ## Outros tipos de exportação
 

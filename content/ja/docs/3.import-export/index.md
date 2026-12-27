@@ -29,6 +29,7 @@ Antares 0.7.36では、`mysqldump`、`mariadb-dump`、`pg_dump`（プレーン�
 - [スキーマまたはテーブルのエクスポート](/ja/docs/import-export/export/)：テーブル、構造とデータ、ファイル形式の選択。
 - [SQLスクリプトのインポート](/ja/docs/import-export/import/)：スキーマに対するダンプの実行と、エラー発生時の動作。
 - [CSV、JSON、Parquetファイルのインポート](/ja/docs/import-export/files/)：データファイルの行をテーブルに追加する、またはファイルからテーブルを作成する（次のバージョン）。
+- [スキーマを別の接続にコピーする](/ja/docs/import-export/copy/)：ファイルを使わず、異なるエンジンにもコピーできます（次のバージョン）。
 
 ## その他のエクスポート
 

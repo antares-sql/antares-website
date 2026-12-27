@@ -29,6 +29,7 @@ Antares 0.7.36 también importa los volcados hechos con `mysqldump`, `mariadb-du
 - [Exportar un esquema o una tabla](/es/docs/import-export/export/): elige tablas, estructura y datos, formato del archivo.
 - [Importar un script SQL](/es/docs/import-export/import/): ejecuta un volcado sobre un esquema, qué pasa si hay errores.
 - [Importar archivos CSV, JSON y Parquet](/es/docs/import-export/files/): añade a una tabla las filas de un archivo de datos, o crea una tabla a partir de él (próxima versión).
+- [Copiar un esquema a otra conexión](/es/docs/import-export/copy/): sin archivos, también a un motor distinto (próxima versión).
 
 ## Otros tipos de exportación
 

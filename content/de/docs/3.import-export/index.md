@@ -31,6 +31,7 @@ Einige Bezeichnungen der Export- und Importfenster sind in der App noch nicht in
 - [Ein Schema oder eine Tabelle exportieren](/de/docs/import-export/export/): Tabellen, Struktur und Daten, Dateiformat wählen.
 - [Ein SQL-Skript importieren](/de/docs/import-export/import/): einen Dump auf einem Schema ausführen, was bei Fehlern passiert.
 - [CSV-, JSON- und Parquet-Dateien importieren](/de/docs/import-export/files/): die Zeilen einer Datendatei zu einer Tabelle hinzufügen oder eine Tabelle daraus erstellen (nächste Version).
+- [Ein Schema in eine andere Verbindung kopieren](/de/docs/import-export/copy/): ohne Datei, auch zu einer anderen Engine (nächste Version).
 
 ## Andere Arten von Export
 

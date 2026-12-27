@@ -179,6 +179,18 @@ JOIN film f USING (film_id)
 WHERE r.return_date >= '2022-08-20' AND r.return_date < '2022-08-21'
 ORDER BY r.return_date;`
 
+  /** The copy of a MySQL schema to a new one of PostgreSQL: nothing is written until "Copy" is pressed */
+  const openCopy = async () => {
+    await connect('Sakila')
+    await u.db('sakila').click({ button: 'right' })
+    await text('.context-element', /^\s*Export/).click()
+    await text('.modal .form-radio', /Connection/).click()
+    await first('.copy-target .select').click()
+    await text('.select__item', /Analytics/).click()
+    await text('.copy-target', /Destination schema/).waitFor()
+    await sleep(800)
+  }
+
   /** One entry per screenshot, in this order: first the connection settings, then the connected app */
   const shots = {
     form: {
@@ -234,6 +246,19 @@ ORDER BY r.return_date;`
         await sleep(1500)
         await shot(name, '.modal-container')
         await text('.modal-footer button', /Close/).click()
+      },
+      'copy-target': async (name) => {
+        await openCopy()
+        await shot(name, '.modal-container')
+        await closeModal()
+      },
+      'copy-differences': async (name) => {
+        await openCopy()
+        await text('.modal-footer button', /Continue/).click()
+        await first('.differences').waitFor()
+        await text('.differences-group summary', /ENUM/).click()
+        await shot(name, '.modal-container')
+        await closeModal()
       },
       'import-schema': async (name) => {
         mariadb('DROP DATABASE IF EXISTS sakila_copy; CREATE DATABASE sakila_copy;')

@@ -29,6 +29,7 @@ Antares 0.7.36 importa anche i dump creati da `mysqldump`, `mariadb-dump`, `pg_d
 - [Esportare uno schema o una tabella](/it/docs/import-export/export/): scegli tabelle, struttura e dati, formato del file.
 - [Importare uno script SQL](/it/docs/import-export/import/): esegui un dump su uno schema, cosa succede in caso di errori.
 - [Importare file CSV, JSON e Parquet](/it/docs/import-export/files/): aggiungi a una tabella le righe di un file di dati, o crea una tabella dal file (prossima versione).
+- [Copiare uno schema in un'altra connessione](/it/docs/import-export/copy/): senza passare da un file, anche verso un motore diverso (prossima versione).
 
 ## Altri tipi di export
 

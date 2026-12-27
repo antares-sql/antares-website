@@ -29,6 +29,7 @@ Antares 0.7.36 及更高版本还可导入由 `mysqldump`、`mariadb-dump`、纯
 - [导出模式或表](/zh/docs/import-export/export/)：选择表、结构和数据以及文件格式。
 - [导入 SQL 脚本](/zh/docs/import-export/import/)：对模式运行转储，以及发生错误时的处理方式。
 - [导入 CSV、JSON 和 Parquet 文件](/zh/docs/import-export/files/)：将数据文件的行添加到表中，或根据文件创建表（下一版本）。
+- [将模式复制到另一个连接](/zh/docs/import-export/copy/)：无需文件，也可复制到不同的引擎（下一版本）。
 
 ## 其他导出类型
 

@@ -29,6 +29,7 @@ Antares 0.7.36 importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dum
 - [Eksport schematu lub tabeli](/pl/docs/import-export/export/): wybór tabel, struktury i danych, format pliku.
 - [Import skryptu SQL](/pl/docs/import-export/import/): uruchamianie zrzutu w schemacie i obsługa błędów.
 - [Import plików CSV, JSON i Parquet](/pl/docs/import-export/files/): dodawanie do tabeli wierszy pliku danych lub tworzenie z niego tabeli (następna wersja).
+- [Kopiowanie schematu do innego połączenia](/pl/docs/import-export/copy/): bez pliku, także do innego silnika (następna wersja).
 
 ## Inne rodzaje eksportu
 
