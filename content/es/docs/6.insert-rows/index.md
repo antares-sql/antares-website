@@ -14,6 +14,8 @@ Antares inserta filas en una tabla desde un único diálogo: una fila escrita a 
 - Abre una tabla y pulsa **Añadir filas** en la barra sobre los datos.
 - O haz clic derecho en una fila y elige **Duplicar**: el diálogo se abre con los valores de esa fila, listos para cambiar e insertar.
 
+![El diálogo para insertar filas en una tabla](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## El origen de cada columna
 
 Cada columna de la tabla es una fila del diálogo, con su tipo, las etiquetas **PK**, **AI** (auto increment) y **FK**, y un origen (**Origin**):

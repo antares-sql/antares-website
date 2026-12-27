@@ -16,6 +16,8 @@ Una conexión guarda todo lo que Antares necesita para llegar a una base de dato
 3. Rellena la dirección y las credenciales. Cada motor tiene su página más abajo.
 4. Pulsa **Comprobar** para verificar que Antares puede conectarse y luego **Guardar**.
 
+![Una conexión nueva: la lista de los motores de base de datos](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 La conexión aparece en la barra de la izquierda. Selecciónala y pulsa **Conectar**.
 
 | Motor | Puerto por defecto | Guía |

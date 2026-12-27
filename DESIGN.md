@@ -95,6 +95,7 @@ a forced break there leaves single words on a line.
 | `DownloadPlatform` | Download column of an OS: groups (Stable with its version, Pre-release with beta/nightly badges), rows with a download icon button, a slot for store badges; `current` highlights the visitor's OS (first on phones) |
 | `DocsSidebar` | Menu of the guides beside every page under `/docs/`: sticky column on desktop, collapsed "Docs menu" on phones; one group label per section, the current page in accent with an accent left border |
 | `SiteSearch` | Search of the header: icon button and native `<dialog>` with the results (path, title, excerpt with the matches in accent), the selected one on the raised surface; usable with the keyboard only |
+| `ProseImg` | Images of the guides: framed screenshot with a zoom icon on hover, enlarged in a native `<dialog>` with its alt text as caption; closes with a click or Esc, scrolls sideways on phones |
 | `AiAgentsBlock` | AI agents section of the home: intro and links to the guides, list of the agents of the guides (brand icons) plus a dashed "Your agent" row; Ollama highlighted as local |
 | `NotFound` | 404 content |
 
@@ -109,6 +110,8 @@ Store badges (Microsoft Store, Flathub, Snap, AUR) use the official badge images
 - Data on screen: the sample databases (sakila, pagila, chinook...), neutral connection names, no personal paths or hosts.
 - Every video has a **poster** in `public/images/posters/` (WebP, a meaningful frame: results on screen, a finished dialog).
   It shows before the video loads (`preload="none"`, `metadata` for the hero) and with reduced motion.
+- **Screenshots of the guides** in `public/images/docs/`: taken with `scripts/screenshots/` (see AGENTS.md) at 1.5× the pixels, WebP;
+  the whole window, or only the dialog or panel the text is about.
 - Theme previews in `public/images/themes/` are the `preview.png` of the gallery (antares-sql/themes), converted to WebP.
 - `public/images/og.png` (1200×630) is the link preview image: logo, tagline and the hero poster over the gradient.
 - Images get a meaningful `alt`; decorative ones `alt=""`.

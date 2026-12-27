@@ -9,6 +9,8 @@ head:
 
 Antares SQL è gratuito e open source, senza versioni a pagamento né account da creare. Funziona su Windows, macOS e Linux, e ogni pacchetto contiene la stessa app con le stesse funzioni.
 
+![Antares SQL con una tabella MySQL aperta: a sinistra le connessioni, poi l’explorer e i dati](/images/docs/main-window.webp){width="1920" height="1200"}
+
 Scaricalo dalla [pagina dei download](/it/downloads/): evidenzia i file giusti per il tuo sistema.
 
 ## Scegli un pacchetto

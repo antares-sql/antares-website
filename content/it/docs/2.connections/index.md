@@ -16,6 +16,8 @@ Una connessione contiene tutto ciò che serve ad Antares per raggiungere un data
 3. Compila l'indirizzo e le credenziali. Ogni motore ha la sua pagina qui sotto.
 4. Premi **Testa** per controllare che Antares riesca a connettersi, poi **Salva**.
 
+![Una nuova connessione: l’elenco dei motori di database](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 La connessione compare nella barra a sinistra. Selezionala e premi **Connetti**.
 
 | Motore | Porta predefinita | Guida |

@@ -18,6 +18,8 @@ Certains libellés du formulaire de connexion ne sont pas encore traduits en fra
 3. Remplissez l'adresse et les identifiants. Chaque moteur a sa page ci-dessous.
 4. Cliquez sur **Tester** pour vérifier qu'Antares peut se connecter, puis sur **Sauvegarder**.
 
+![Une nouvelle connexion : la liste des moteurs de base de données](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 La connexion apparaît dans la barre de gauche. Sélectionnez-la et cliquez sur **Connexion**.
 
 | Moteur | Port par défaut | Guide |

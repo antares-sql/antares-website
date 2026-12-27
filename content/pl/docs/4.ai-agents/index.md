@@ -33,6 +33,8 @@ Jeśli dane nie mogą opuszczać twojego komputera, użyj Ollama: model działa 
 4. Zezwól agentowi na połączenie: otwórz ustawienia połączenia (gdy jest rozłączone), przejdź na kartę **AI** i włącz **Allow AI agent**.
 5. Połącz się, a potem otwórz czat przyciskiem na pasku tytułu lub skrótem <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>.
 
+![Ustawienia agentów AI, z Ollamą i Claude](/images/docs/ai-settings.webp){width="1320" height="900"}
+
 W każdym połączeniu agent jest początkowo wyłączony: to ty wybierasz, gdzie może zaglądać.
 
 ## Flatpak i Snap
@@ -72,6 +74,8 @@ Niektóre tabele lepiej pominąć, na przykład użytkowników, tokeny czy skró
 - Na karcie **AI** połączenia wybierz tabele w **Hidden tables**: lista jest odczytywana z bazy danych przy pierwszym otwarciu. Usuń tabelę z listy, aby znów ją pokazać.
 - Przy otwartym połączeniu kliknij tabelę w eksploratorze prawym przyciskiem myszy i wybierz **Hide from the AI agent** (lub **Show to the AI agent**).
 
+![Karta AI połączenia, z dozwolonym agentem](/images/docs/ai-connection.webp){width="1290" height="539"}
+
 ## Korzystanie z czatu
 
 - Zapytaj o bazę danych albo poproś o zapytanie: agent napisze je w karcie zapytania oznaczonej jako karta AI.
@@ -79,6 +83,8 @@ Niektóre tabele lepiej pominąć, na przykład użytkowników, tokeny czy skró
 - Znaczniki nad wiadomością pokazują wysyłany kontekst: bieżący schemat i aktywną kartę zapytania. Usuń znacznik, aby pominąć dany element.
 - Wybierz model pod polem wiadomości, jeśli agent oferuje więcej niż jeden.
 - Poprzednie czaty znajdziesz w historii czatów, osobnej dla każdego połączenia; ich zapisywanie można wyłączyć w ustawieniach.
+
+![Czat z agentem obok napisanego przez niego zapytania i jego wyników](/images/docs/ai-chat.webp){width="1920" height="1080"}
 
 ### Kto uruchamia SQL
 

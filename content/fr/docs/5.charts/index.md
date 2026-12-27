@@ -31,6 +31,8 @@ Utilisez les graphiques pour :
 
 **Grid** ramène le tableau. L'onglet se souvient de la vue où vous étiez.
 
+![Les résultats d’une requête sous forme de graphique à barres](/images/docs/chart-bar.webp){width="1920" height="1200"}
+
 ## Guides
 
 - [Créer un graphique](/fr/docs/charts/create/) : types de graphique, axes, séries d'après une colonne, barres empilées et horizontales, zoom.

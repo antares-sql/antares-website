@@ -10,6 +10,7 @@
     "docs": "ドキュメント",
     "community": "コミュニティ",
     "downloads": "ダウンロード",
+    "donate": "寄付",
     "openMenu": "メインメニューを開く",
     "closeMenu": "メインメニューを閉じる",
     "githubRepo": "GitHubリポジトリ",
@@ -25,6 +26,10 @@
     "select": "選択",
     "open": "開く",
     "results": "検索結果"
+  },
+  "lightbox": {
+    "open": "画像を拡大",
+    "close": "画像を閉じる"
   },
   "footer": {
     "tagline": "モダンで高速、生産性を重視したSQLクライアント。永久に100%無料でオープンソースです。",

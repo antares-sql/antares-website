@@ -14,6 +14,8 @@ Antares insère des lignes dans une table depuis une seule boîte de dialogue : 
 - Ouvrez une table, puis appuyez sur **Insérer des lignes** dans la barre au-dessus des données.
 - Ou faites un clic droit sur une ligne et choisissez **Dupliquer** : la boîte de dialogue s'ouvre avec les valeurs de cette ligne, prêtes à être modifiées et insérées.
 
+![La fenêtre d’insertion de lignes dans une table](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## L'origine de chaque colonne
 
 Chaque colonne de la table est une ligne de la boîte de dialogue, avec son type, les badges **PK**, **AI** (auto-incrément) et **FK**, et une origine (**Origin**) :

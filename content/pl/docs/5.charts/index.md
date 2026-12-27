@@ -31,6 +31,8 @@ Wykresy pomagają:
 
 **Grid** przywraca tabelę. Karta pamięta ostatnio używany widok.
 
+![Wyniki zapytania jako wykres słupkowy](/images/docs/chart-bar.webp){width="1920" height="1200"}
+
 ## Przewodniki
 
 - [Tworzenie wykresu](/pl/docs/charts/create/): typy wykresów, osie, serie z kolumny, słupki skumulowane i poziome, powiększanie.

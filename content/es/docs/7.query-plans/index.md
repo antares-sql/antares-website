@@ -26,6 +26,8 @@ Antares explica una consulta cada vez: con varias seleccionadas, te pide que sel
 
 El resultado se abre en la vista **Plan**, junto a **Cuadrícula**. Un `EXPLAIN` escrito por ti también se abre ahí, cuando Antares sabe leer su formato: por ejemplo `EXPLAIN (FORMAT JSON)` en PostgreSQL o `EXPLAIN FORMAT=JSON` en MySQL.
 
+![El plan de una consulta: el paso más costoso es la lectura completa de una tabla](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## Leer el plan
 
 Cada fila del árbol es un paso: qué hace (**Seq Scan**, **Index lookup**, **Hash join**…), la tabla o el índice que usa y cuántas filas espera. Los pasos dentro de un paso le pasan sus filas: lee el árbol desde los pasos más internos hacia arriba.

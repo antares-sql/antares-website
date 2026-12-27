@@ -33,6 +33,8 @@ Wenn deine Daten deinen Computer nicht verlassen dürfen, nutze Ollama: Das Mode
 4. Erlaube den Agenten für eine Verbindung: Öffne die Verbindung (getrennt), wechsle in den Tab **AI** und aktiviere **Allow AI agent**.
 5. Verbinde dich und öffne dann den Chat mit der Schaltfläche in der Titelleiste oder mit <kbd>Strg</kbd>+<kbd>Umschalt</kbd>+<kbd>A</kbd>.
 
+![Die Einstellungen der KI-Agenten, mit Ollama und Claude](/images/docs/ai-settings.webp){width="1320" height="900"}
+
 Jede Verbindung startet mit ausgeschaltetem Agenten: Du entscheidest, wo er hinschauen darf.
 
 ## Flatpak und Snap
@@ -72,6 +74,8 @@ Manche Tabellen lässt man besser außen vor, zum Beispiel Benutzer, Tokens oder
 - Wähle im Tab **AI** der Verbindung Tabellen unter **Hidden tables**: Die Liste wird beim ersten Öffnen aus der Datenbank gelesen. Entferne eine Tabelle aus der Liste, um sie wieder anzuzeigen.
 - Klicke bei geöffneter Verbindung mit der rechten Maustaste auf eine Tabelle im Explorer und wähle **Hide from the AI agent** (oder **Show to the AI agent**).
 
+![Der KI-Tab einer Verbindung, mit erlaubtem Agenten](/images/docs/ai-connection.webp){width="1290" height="539"}
+
 ## Den Chat nutzen
 
 - Stelle Fragen zur Datenbank oder bitte um eine Abfrage: Der Agent schreibt sie in einen Abfrage-Tab, der als KI-Tab markiert ist.
@@ -79,6 +83,8 @@ Manche Tabellen lässt man besser außen vor, zum Beispiel Benutzer, Tokens oder
 - Die Chips über der Nachricht zeigen den Kontext, der gesendet wird: das aktuelle Schema und den aktiven Abfrage-Tab. Entferne einen Chip, um ihn auszulassen.
 - Wähle das Modell unter dem Nachrichtenfeld, wenn der Agent mehrere anbietet.
 - Frühere Chats findest du im Chatverlauf, eine Liste pro Verbindung; das Speichern lässt sich in den Einstellungen abschalten.
+
+![Der Chat mit dem Agenten, neben der von ihm geschriebenen Abfrage und ihren Ergebnissen](/images/docs/ai-chat.webp){width="1920" height="1080"}
 
 ### Wer das SQL ausführt
 

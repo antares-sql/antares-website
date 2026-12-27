@@ -9,6 +9,8 @@ head:
 
 Antares SQLは無料のオープンソースソフトウェアで、有料版もアカウント作成も不要です。Windows、macOS、Linuxで動作し、すべてのパッケージに同じアプリと同じ機能が含まれています。
 
+![MySQLのテーブルを開いたAntares SQL：左に接続、その隣にエクスプローラーとデータ](/images/docs/main-window.webp){width="1920" height="1200"}
+
 [ダウンロードページ](/ja/downloads/)からダウンロードでき、利用中のシステムに適したファイルがハイライト表示されます。
 
 ## パッケージの選択

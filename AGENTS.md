@@ -46,6 +46,7 @@ components/
   SiteSearch.vue         Site search: button of the header and its dialog (see "Search" below)
   LanguageSwitcher.vue   Links to the current page in every language (dropdown in the header and in the footer)
   The*.vue               Header (sticky) and footer
+  content/ProseImg.vue   Images of the Markdown pages: the ones in /images/docs/ open enlarged on click (lightbox)
   theme-editor/          Theme editor parts; AntaresIcon.vue draws the app icon set
 content/                 Markdown pages (about.md, _privacy.md); _doc/ is excluded from the collection
   docs/                  Guides, one folder per section (see "Guides" below)
@@ -53,13 +54,15 @@ content/                 Markdown pages (about.md, _privacy.md); _doc/ is exclud
 i18n/locales/            UI texts, one JSON per language (en.json is the reference)
 composables/             useDocsNavigation: the guide sections and their pages, for the menu and the docs index
 libs/
+  links.ts               External links used in more than one place (donations, GitHub)
   getOS.ts               Visitor OS, to highlight the right download column
   siteSearch.ts          Matching, ranking and highlighting of the site search
   themeEditor/           Theme editor state, labels, samples; icons.json is GENERATED from the app (see below)
 server/routes/search/     Search index of each language (/search/<code>.json), prerendered as static files
 modules/sitemap.ts       Writes sitemap.xml after prerender (excludes the theme editor)
-public/                  Static files: videos/ (home media), images/ (posters/, themes/, og.png), favicon, CNAME
+public/                  Static files: videos/ (home media), images/ (posters/, themes/, docs/, og.png), favicon, CNAME
 scripts/videos/          Recorder of the home videos (see below)
+scripts/screenshots/     Screenshots of the guides (see below)
 ```
 
 ## Commands
@@ -102,6 +105,22 @@ guides are built from these folders: a new section or page needs no code change.
 - Every guide has a translation in `content/<locale>/docs/`, same file name; links inside it point to the same language
   (`/it/docs/ai-agents/ollama/`). A page not translated yet shows the English text at its localized URL, with `noindex`
   (and out of the sitemap): translate it before the deploy.
+
+### Screenshots of the guides
+
+The images in `public/images/docs/` are taken from the real app by [scripts/screenshots/capture.cjs](scripts/screenshots/capture.cjs),
+one entry per image: run it again when the app changes, with the app started as in the "Flow" of the home videos on a fresh profile
+(it sets the window size and **replaces the connections** of that profile by itself). `ai-chat.webp` is the exception:
+it is `public/images/screenshots/11-ai-agent-chat.png` converted to WebP, as it needs a real agent.
+
+```bash
+node scripts/screenshots/capture.cjs              # all
+node scripts/screenshots/capture.cjs chart plan   # only the names containing these words
+```
+
+- In a guide: `![Translated alt text](/images/docs/chart-bar.webp){width="1920" height="1200"}` on its own line, with the size of the file.
+  The alt text is also the caption of the enlarged image. The screenshots show the app in English in every language.
+- One or two images per page, to show what the reader will see, not one per step. No personal data on screen, as for the videos.
 
 ## Search
 

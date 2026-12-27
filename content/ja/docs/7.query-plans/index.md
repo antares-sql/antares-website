@@ -26,6 +26,8 @@ Antaresは一度に1つのクエリを説明します。複数のクエリを選
 
 結果は **Grid** の隣の **Plan** ビューで開きます。自分で書いた `EXPLAIN` も、Antaresがその形式を読める場合はここで開きます。たとえばPostgreSQLの `EXPLAIN (FORMAT JSON)` やMySQLの `EXPLAIN FORMAT=JSON` です。
 
+![クエリの実行計画：最もコストの高いステップはテーブルの全件読み取り](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## プランを読む
 
 ツリーの各行は1つのステップです。何をするか（**Seq Scan**、**Index lookup**、**Hash join**など）、使うテーブルまたはインデックス、予想される行数が表示されます。ステップの内側にあるステップが、そのステップに行を渡します。ツリーは最も内側のステップから上へ読みます。

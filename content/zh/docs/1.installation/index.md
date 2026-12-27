@@ -9,6 +9,8 @@ head:
 
 Antares SQL 免费且开源，没有付费版本，也无需创建账户。它可运行于 Windows、macOS 和 Linux，每个安装包都包含具有相同功能的应用。
 
+![打开了一张 MySQL 表的 Antares SQL：左侧是连接，旁边是资源管理器和数据](/images/docs/main-window.webp){width="1920" height="1200"}
+
 请从[下载页面](/zh/downloads/)下载，页面会突出显示适合你系统的文件。
 
 ## 选择安装包

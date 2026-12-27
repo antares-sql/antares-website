@@ -33,6 +33,8 @@ Si vos données ne doivent pas quitter votre ordinateur, utilisez Ollama : le mo
 4. Autorisez l'agent sur une connexion : ouvrez la connexion (déconnectée), allez dans l'onglet **AI** et activez **Allow AI agent**.
 5. Connectez-vous, puis ouvrez la conversation avec le bouton de la barre de titre ou avec <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>A</kbd>.
 
+![Les paramètres des agents IA, avec Ollama et Claude](/images/docs/ai-settings.webp){width="1320" height="900"}
+
 Chaque connexion démarre avec l'agent désactivé : c'est vous qui choisissez où il peut regarder.
 
 ## Flatpak et Snap
@@ -72,6 +74,8 @@ Certaines tables gagnent à rester à l'écart, par exemple les utilisateurs, le
 - Dans l'onglet **AI** de la connexion, choisissez des tables dans **Hidden tables** : la liste est lue depuis la base de données la première fois que vous l'ouvrez. Retirez une table de la liste pour l'afficher à nouveau.
 - Connexion ouverte, faites un clic droit sur une table dans l'explorateur et choisissez **Hide from the AI agent** (ou **Show to the AI agent**).
 
+![L’onglet IA d’une connexion, avec l’agent autorisé](/images/docs/ai-connection.webp){width="1290" height="539"}
+
 ## Utiliser la conversation
 
 - Posez des questions sur la base de données ou demandez une requête : l'agent l'écrit dans un onglet de requête marqué comme onglet IA.
@@ -79,6 +83,8 @@ Certaines tables gagnent à rester à l'écart, par exemple les utilisateurs, le
 - Les pastilles au-dessus du message montrent le contexte envoyé : le schéma courant et l'onglet de requête actif. Retirez une pastille pour l'exclure.
 - Choisissez le modèle sous la zone de saisie, quand l'agent en propose plusieurs.
 - Les conversations précédentes sont dans l'historique, une liste par connexion ; leur enregistrement peut être désactivé dans les paramètres.
+
+![Le chat avec l’agent, à côté de la requête qu’il a écrite et de ses résultats](/images/docs/ai-chat.webp){width="1920" height="1080"}
 
 ### Qui exécute le SQL
 

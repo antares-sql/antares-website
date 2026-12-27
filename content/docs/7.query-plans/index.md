@@ -26,6 +26,8 @@ Antares explains one query at a time: with several queries selected, it asks you
 
 The result opens in the **Plan** view, next to **Grid**. An `EXPLAIN` you write yourself opens there too, when Antares can read its format: for example `EXPLAIN (FORMAT JSON)` on PostgreSQL or `EXPLAIN FORMAT=JSON` on MySQL.
 
+![The plan of a query: the costliest step is a full scan of a table](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## Read the plan
 
 Each row of the tree is a step: what it does (**Seq Scan**, **Index lookup**, **Hash join**…), the table or index it uses, and how many rows it expects. The steps inside a step feed it their rows: read the tree from the innermost steps up.

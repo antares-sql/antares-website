@@ -14,6 +14,8 @@ Antares inserts rows into a table from a single dialog: one row typed by hand, a
 - Open a table, then press **Insert rows** in the bar above the data.
 - Or right-click a row and choose **Duplicate**: the dialog opens with the values of that row, ready to change and insert.
 
+![The dialog to insert rows into a table](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## The origin of each column
 
 Every column of the table is a row of the dialog, with its type, the **PK**, **AI** (auto increment) and **FK** badges, and an **Origin**:

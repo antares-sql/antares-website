@@ -33,6 +33,8 @@ Si tus datos no deben salir de tu ordenador, usa Ollama: el modelo se ejecuta en
 4. Permite el agente en una conexión: abre la conexión (desconectada), ve a la pestaña **AI** y activa **Allow AI agent**.
 5. Conéctate y abre el chat con el botón de la barra de título o con <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>A</kbd>.
 
+![Los ajustes de los agentes de IA, con Ollama y Claude](/images/docs/ai-settings.webp){width="1320" height="900"}
+
 Cada conexión empieza con el agente desactivado: tú eliges dónde puede mirar.
 
 ## Flatpak y Snap
@@ -72,6 +74,8 @@ Algunas tablas es mejor dejarlas fuera, por ejemplo usuarios, tokens o hashes de
 - En la pestaña **AI** de la conexión, elige tablas en **Hidden tables**: la lista se lee de la base de datos la primera vez que la abres. Quita una tabla de la lista para volver a mostrarla.
 - Con la conexión abierta, haz clic derecho en una tabla del explorador y elige **Hide from the AI agent** (o **Show to the AI agent**).
 
+![La pestaña de IA de una conexión, con el agente permitido](/images/docs/ai-connection.webp){width="1290" height="539"}
+
 ## Usar el chat
 
 - Pregunta sobre la base de datos o pide una consulta: el agente la escribe en una pestaña de consulta marcada como pestaña de IA.
@@ -79,6 +83,8 @@ Algunas tablas es mejor dejarlas fuera, por ejemplo usuarios, tokens o hashes de
 - Las etiquetas sobre el mensaje muestran el contexto que se envía: el esquema actual y la pestaña de consulta activa. Quita una para dejarla fuera.
 - Elige el modelo bajo el cuadro del mensaje, cuando el agente ofrece más de uno.
 - Los chats anteriores están en el historial, una lista por conexión; guardarlos se puede desactivar en la configuración.
+
+![El chat con el agente, junto a la consulta que escribió y sus resultados](/images/docs/ai-chat.webp){width="1920" height="1080"}
 
 ### Quién ejecuta el SQL
 

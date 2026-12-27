@@ -31,6 +31,8 @@ Nutze Diagramme, um:
 
 **Grid** bringt die Tabelle zurück. Der Tab merkt sich die Ansicht, in der du warst.
 
+![Die Ergebnisse einer Abfrage als Balkendiagramm](/images/docs/chart-bar.webp){width="1920" height="1200"}
+
 ## Anleitungen
 
 - [Ein Diagramm erstellen](/de/docs/charts/create/): Diagrammtypen, Achsen, Serien aus einer Spalte, gestapelte und horizontale Balken, Zoom.

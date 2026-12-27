@@ -18,6 +18,8 @@ Alguns rótulos do formulário de conexão ainda não estão traduzidos no app: 
 3. Preencha o endereço e as credenciais. Cada engine tem a sua página abaixo.
 4. Clique em **Testar** para verificar se o Antares consegue se conectar, depois em **Salvar**.
 
+![Uma nova conexão: a lista dos bancos de dados disponíveis](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 A conexão aparece na barra à esquerda. Selecione-a e clique em **Conectar**.
 
 | Engine | Porta padrão | Guia |

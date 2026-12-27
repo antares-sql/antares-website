@@ -14,6 +14,8 @@ Antares inserisce righe in una tabella da un'unica finestra: una riga scritta a 
 - Apri una tabella, poi premi **Inserisci righe** nella barra sopra i dati.
 - Oppure fai clic destro su una riga e scegli **Duplica**: la finestra si apre con i valori di quella riga, pronti da cambiare e inserire.
 
+![La finestra per inserire righe in una tabella](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## L'origine di ogni colonna
 
 Ogni colonna della tabella è una riga della finestra, con il suo tipo, i badge **PK**, **AI** (auto increment) e **FK**, e un'**Origine**:

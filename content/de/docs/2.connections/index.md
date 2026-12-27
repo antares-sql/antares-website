@@ -18,6 +18,8 @@ Einige Bezeichnungen der Verbindungsmaske sind in der App noch nicht ins Deutsch
 3. Fülle Adresse und Zugangsdaten aus. Jede Engine hat unten ihre eigene Seite.
 4. Drücke **Testen**, um zu prüfen, ob Antares sich verbinden kann, dann **Speichern**.
 
+![Eine neue Verbindung: die Liste der Datenbanksysteme](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 Die Verbindung erscheint in der Leiste links. Wähle sie aus und drücke **Verbinden**.
 
 | Engine | Standardport | Anleitung |

@@ -14,6 +14,8 @@ Antares wstawia wiersze do tabeli z jednego okna: pojedynczy wiersz wpisany ręc
 - Otwórz tabelę i naciśnij **Wstaw wiersze** na pasku nad danymi.
 - Albo kliknij wiersz prawym przyciskiem myszy i wybierz **Duplikat**: okno otworzy się z wartościami tego wiersza, gotowymi do zmiany i wstawienia.
 
+![Okno wstawiania wierszy do tabeli](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## Źródło wartości każdej kolumny
 
 Każda kolumna tabeli to wiersz w oknie, z typem, oznaczeniami **PK**, **AI** (auto increment) i **FK** oraz źródłem wartości (**Origin**):

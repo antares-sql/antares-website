@@ -10,6 +10,7 @@
     "docs": "Guías",
     "community": "Comunidad",
     "downloads": "Descargas",
+    "donate": "Donar",
     "openMenu": "Abrir el menú principal",
     "closeMenu": "Cerrar el menú principal",
     "githubRepo": "Repositorio de GitHub",
@@ -25,6 +26,10 @@
     "select": "para elegir",
     "open": "para abrir",
     "results": "Resultados"
+  },
+  "lightbox": {
+    "open": "Ampliar la imagen",
+    "close": "Cerrar la imagen"
   },
   "footer": {
     "tagline": "Un cliente SQL moderno, rápido y orientado a la productividad, 100 % gratuito y de código abierto para siempre.",

@@ -16,6 +16,8 @@ Połączenie zawiera wszystko, czego Antares potrzebuje, aby dotrzeć do bazy da
 3. Podaj adres i dane uwierzytelniające. Każdy silnik ma poniżej osobną stronę.
 4. Naciśnij **Testuj**, aby sprawdzić, czy Antares może się połączyć, a potem **Zapisz**.
 
+![Nowe połączenie: lista silników baz danych](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 Połączenie pojawi się na lewym pasku. Wybierz je i naciśnij **Połącz**.
 
 | Silnik | Domyślny port | Przewodnik |

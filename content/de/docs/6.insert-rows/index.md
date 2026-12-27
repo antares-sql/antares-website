@@ -14,6 +14,8 @@ Antares fügt Zeilen über einen einzigen Dialog in eine Tabelle ein: eine von H
 - Öffne eine Tabelle und drücke **Insert rows** in der Leiste über den Daten.
 - Oder klicke mit der rechten Maustaste auf eine Zeile und wähle **Duplicate**: Der Dialog öffnet sich mit den Werten dieser Zeile, bereit zum Ändern und Einfügen.
 
+![Der Dialog zum Einfügen von Zeilen in eine Tabelle](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## Die Herkunft jeder Spalte
 
 Jede Spalte der Tabelle ist eine Zeile des Dialogs, mit ihrem Typ, den Badges **PK**, **AI** (Auto-Increment) und **FK** und einer Herkunft (**Origin**):

@@ -31,6 +31,8 @@ If your data must not leave your computer, use Ollama: the model runs locally an
 4. Allow the agent on a connection: open the connection (while disconnected), go to the **AI** tab and switch on **Allow AI agent**.
 5. Connect, then open the chat with the button in the title bar or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>.
 
+![The AI agents settings, with Ollama and Claude](/images/docs/ai-settings.webp){width="1320" height="900"}
+
 Every connection starts with the agent off: you choose where it can look.
 
 ## Flatpak and Snap
@@ -70,6 +72,8 @@ Some tables are better left out, for example users, tokens or password hashes. A
 - In the connection's **AI** tab, pick tables from **Hidden tables**: the list is read from the database the first time you open it. Remove a table from the list to show it again.
 - With the connection open, right-click a table in the explorer and choose **Hide from the AI agent** (or **Show to the AI agent**).
 
+![The AI tab of a connection, with the agent allowed](/images/docs/ai-connection.webp){width="1290" height="539"}
+
 ## Using the chat
 
 - Ask about the database, or ask for a query: the agent writes it in a query tab marked as an AI tab.
@@ -77,6 +81,8 @@ Some tables are better left out, for example users, tokens or password hashes. A
 - The chips above the message show the context that is sent: the current schema and the active query tab. Remove a chip to leave it out.
 - Choose the model under the message box, when the agent offers more than one.
 - Previous chats are in the chat history, one list per connection; saving them can be turned off in the settings.
+
+![The chat with the agent, next to the query it wrote and its results](/images/docs/ai-chat.webp){width="1920" height="1080"}
 
 ### Who runs the SQL
 

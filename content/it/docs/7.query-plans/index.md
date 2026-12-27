@@ -26,6 +26,8 @@ Antares spiega una query alla volta: con più query selezionate ti chiede di sel
 
 Il risultato si apre nella vista **Piano**, accanto a **Griglia**. Anche un `EXPLAIN` scritto da te si apre lì, quando Antares ne sa leggere il formato: per esempio `EXPLAIN (FORMAT JSON)` su PostgreSQL o `EXPLAIN FORMAT=JSON` su MySQL.
 
+![Il piano di una query: il passo più costoso è la lettura completa di una tabella](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## Leggere il piano
 
 Ogni riga dell'albero è un passo: cosa fa (**Seq Scan**, **Index lookup**, **Hash join**…), la tabella o l'indice che usa e quante righe si aspetta. I passi dentro un passo gli forniscono le loro righe: leggi l'albero dai passi più interni verso l'alto.

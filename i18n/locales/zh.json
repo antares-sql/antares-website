@@ -10,6 +10,7 @@
     "docs": "文档",
     "community": "社区",
     "downloads": "下载",
+    "donate": "捐赠",
     "openMenu": "打开主菜单",
     "closeMenu": "关闭主菜单",
     "githubRepo": "GitHub 仓库",
@@ -25,6 +26,10 @@
     "select": "选择",
     "open": "打开",
     "results": "搜索结果"
+  },
+  "lightbox": {
+    "open": "放大图片",
+    "close": "关闭图片"
   },
   "footer": {
     "tagline": "一款现代、快速且注重生产力的 SQL 客户端，永久 100% 免费且开源。",

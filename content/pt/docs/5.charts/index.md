@@ -31,6 +31,8 @@ Use os gráficos para:
 
 **Grid** traz a tabela de volta. A aba lembra a visão em que você estava.
 
+![Os resultados de uma consulta como gráfico de barras](/images/docs/chart-bar.webp){width="1920" height="1200"}
+
 ## Guias
 
 - [Criar um gráfico](/pt/docs/charts/create/): tipos de gráfico, eixos, séries a partir de uma coluna, barras empilhadas e horizontais, zoom.

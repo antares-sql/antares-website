@@ -16,6 +16,8 @@ A connection holds everything Antares needs to reach a database: engine, address
 3. Fill in the address and the credentials. Each engine has its own page below.
 4. Press **Test** to check that Antares can connect, then **Save**.
 
+![A new connection: the list of the database engines](/images/docs/new-connection.webp){width="1920" height="1200"}
+
 The connection appears in the left bar. Select it and press **Connect**.
 
 | Engine | Default port | Guide |

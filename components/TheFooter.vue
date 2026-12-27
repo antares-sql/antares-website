@@ -12,6 +12,12 @@
         <nav :aria-label="t('nav.language')" class="flex pt-2">
           <LanguageSwitcher variant="footer" />
         </nav>
+        <!-- Fixed height: the button loads in the browser -->
+        <div class="h-9 pt-2 leading-none">
+          <GithubButton :href="GITHUB_URL" data-show-count="true" data-size="large">
+            Star
+          </GithubButton>
+        </div>
       </div>
       <nav v-for="column in columns" :key="column.title" :aria-label="column.title" class="space-y-3">
         <h2 class="text-sm font-bold uppercase tracking-widest text-gray-50">
@@ -48,6 +54,9 @@
 </template>
 
 <script setup lang="ts">
+import GithubButton from 'vue-github-button'
+import { DONATE_URL, GITHUB_URL } from '~/libs/links'
+
 const { t } = useI18n()
 const localePath = useLocalePath()
 
@@ -66,7 +75,7 @@ const columns = computed(() => [
   {
     title: t('footer.community'),
     links: [
-      { title: 'GitHub', to: 'https://github.com/antares-sql/antares' },
+      { title: 'GitHub', to: GITHUB_URL },
       { title: t('footer.discussions'), to: 'https://github.com/antares-sql/antares/discussions' },
       { title: t('footer.reportBug'), to: 'https://github.com/antares-sql/antares/issues' },
       { title: 'Mastodon', to: 'https://fosstodon.org/@AntaresSQL' }
@@ -76,7 +85,7 @@ const columns = computed(() => [
     title: t('footer.project'),
     links: [
       { title: t('footer.about'), to: localePath('/about') },
-      { title: t('footer.donate'), to: 'https://www.paypal.com/paypalme/fabiodistasio' },
+      { title: t('footer.donate'), to: DONATE_URL },
       { title: t('footer.privacy'), to: localePath('/_privacy') },
       // Same English wording in every language: SignPath requires it on the home and on the downloads page
       { title: 'Code signing policy', to: localePath('/code-signing-policy') }

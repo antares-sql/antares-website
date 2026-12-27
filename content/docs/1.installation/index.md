@@ -9,6 +9,8 @@ head:
 
 Antares SQL is free and open source, with no paid version and no account to create. It runs on Windows, macOS and Linux, and every package contains the same app with the same features.
 
+![Antares SQL with a MySQL table open: connections on the left, then the explorer and the data](/images/docs/main-window.webp){width="1920" height="1200"}
+
 Download it from the [downloads page](/downloads/): it highlights the right files for your system.
 
 ## Choose a package

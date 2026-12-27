@@ -14,6 +14,8 @@ O Antares insere linhas em uma tabela a partir de uma única janela: uma linha d
 - Abra uma tabela e clique em **Inserir linhas** na barra acima dos dados.
 - Ou clique com o botão direito em uma linha e escolha **Duplicado**: a janela abre com os valores dessa linha, prontos para alterar e inserir.
 
+![A janela para inserir linhas em uma tabela](/images/docs/insert-rows.webp){width="1920" height="1200"}
+
 ## A origem de cada coluna
 
 Cada coluna da tabela é uma linha da janela, com seu tipo, os selos **PK**, **AI** (auto increment) e **FK**, e uma origem (**Origin**):

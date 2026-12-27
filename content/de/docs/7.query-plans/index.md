@@ -26,6 +26,8 @@ Antares erklärt eine Abfrage auf einmal: Sind mehrere markiert, bittet es dich,
 
 Das Ergebnis öffnet sich in der Ansicht **Plan**, neben **Grid**. Auch ein `EXPLAIN`, das du selbst schreibst, öffnet sich dort, wenn Antares sein Format lesen kann: zum Beispiel `EXPLAIN (FORMAT JSON)` auf PostgreSQL oder `EXPLAIN FORMAT=JSON` auf MySQL.
 
+![Der Plan einer Abfrage: Der teuerste Schritt ist das vollständige Lesen einer Tabelle](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## Den Plan lesen
 
 Jede Zeile des Baums ist ein Schritt: was er tut (**Seq Scan**, **Index lookup**, **Hash join**…), welche Tabelle oder welchen Index er nutzt und wie viele Zeilen er erwartet. Die Schritte innerhalb eines Schritts liefern ihm ihre Zeilen: Lies den Baum von den innersten Schritten nach oben.

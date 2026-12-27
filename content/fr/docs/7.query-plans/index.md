@@ -26,6 +26,8 @@ Antares explique une requête à la fois : si plusieurs sont sélectionnées, il
 
 Le résultat s'ouvre dans la vue **Plan**, à côté de **Grid**. Un `EXPLAIN` que vous écrivez vous-même s'y ouvre aussi, quand Antares sait lire son format : par exemple `EXPLAIN (FORMAT JSON)` sur PostgreSQL ou `EXPLAIN FORMAT=JSON` sur MySQL.
 
+![Le plan d’une requête : l’étape la plus coûteuse est la lecture complète d’une table](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## Lire le plan
 
 Chaque ligne de l'arbre est une étape : ce qu'elle fait (**Seq Scan**, **Index lookup**, **Hash join**…), la table ou l'index qu'elle utilise et le nombre de lignes qu'elle prévoit. Les étapes à l'intérieur d'une étape lui fournissent leurs lignes : lisez l'arbre des étapes les plus internes vers le haut.

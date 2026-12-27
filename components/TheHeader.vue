@@ -8,11 +8,6 @@
       <div class="flex items-center sm:gap-2 lg:order-2 xl:gap-4">
         <SiteSearch />
         <LanguageSwitcher />
-        <div class="hidden leading-none lg:block">
-          <GithubButton href="https://github.com/antares-sql/antares" data-show-count="true" data-size="large">
-            Star
-          </GithubButton>
-        </div>
         <a rel="nofollow me" :title="t('nav.githubRepo')" target="_blank" class="hidden text-gray-300 transition hover:text-gray-50 xl:block" href="https://github.com/antares-sql/antares">
           <BrandGithubIcon />
         </a>
@@ -47,9 +42,10 @@
               v-else
               :href="link.to"
               target="_blank"
+              rel="noopener"
               class="nav-link"
             >
-              {{ link.title }}
+              <AntaresIcon v-if="link.icon" :name="link.icon" size="20" class="mr-1.5 inline-block align-[-0.25em] text-accent-500" />{{ link.title }}
             </a>
           </li>
         </ul>
@@ -59,8 +55,9 @@
 </template>
 
 <script setup lang="ts">
-import GithubButton from 'vue-github-button'
 import { BrandMastodonIcon, BrandGithubIcon, MenuIcon, XIcon } from 'vue-tabler-icons'
+import AntaresIcon from '~/components/theme-editor/AntaresIcon.vue'
+import { DONATE_URL } from '~/libs/links'
 
 const route = useRoute()
 const { t } = useI18n()
@@ -73,7 +70,9 @@ const links = computed(() => [
   // Highlighted on every guide under /docs
   { title: t('nav.docs'), to: localePath('/docs'), section: true },
   { title: t('nav.community'), to: 'https://github.com/antares-sql/antares/discussions', external: true },
-  { title: t('nav.downloads'), to: localePath('/downloads') }
+  { title: t('nav.downloads'), to: localePath('/downloads') },
+  // Same icon as the Donate link of the app
+  { title: t('nav.donate'), to: DONATE_URL, external: true, icon: 'coffee' }
 ])
 </script>
 

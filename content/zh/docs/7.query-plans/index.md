@@ -26,6 +26,8 @@ Antares 一次只解释一个查询：选中多个查询时，会提示你只选
 
 结果会在 **Plan** 视图中打开，旁边是 **Grid**。你自己编写的 `EXPLAIN`，只要 Antares 能读懂它的格式，也会在这里打开：例如 PostgreSQL 的 `EXPLAIN (FORMAT JSON)` 或 MySQL 的 `EXPLAIN FORMAT=JSON`。
 
+![查询的执行计划：开销最大的步骤是全表扫描](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## 阅读计划
 
 树中的每一行是一个步骤：它做什么（**Seq Scan**、**Index lookup**、**Hash join**……）、使用哪张表或哪个索引、预计有多少行。一个步骤内部的步骤向它提供行：从最内层的步骤开始向上阅读。

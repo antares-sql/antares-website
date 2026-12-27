@@ -31,6 +31,8 @@ Usa i grafici per:
 
 **Griglia** riporta la tabella. La tab ricorda la vista in cui eri.
 
+![I risultati di una query come grafico a barre](/images/docs/chart-bar.webp){width="1920" height="1200"}
+
 ## Guide
 
 - [Creare un grafico](/it/docs/charts/create/): tipi di grafico, assi, serie da una colonna, barre impilate e orizzontali, zoom.

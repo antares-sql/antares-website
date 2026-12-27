@@ -26,6 +26,8 @@ Antares wyjaśnia jedno zapytanie naraz: gdy zaznaczonych jest kilka, prosi o za
 
 Wynik otwiera się w widoku **Plan**, obok **Grid**. `EXPLAIN` napisany przez ciebie też się tam otwiera, gdy Antares umie odczytać jego format: na przykład `EXPLAIN (FORMAT JSON)` w PostgreSQL lub `EXPLAIN FORMAT=JSON` w MySQL.
 
+![Plan zapytania: najkosztowniejszym krokiem jest pełny odczyt tabeli](/images/docs/query-plan.webp){width="1920" height="1200"}
+
 ## Czytanie planu
 
 Każdy wiersz drzewa to krok: co robi (**Seq Scan**, **Index lookup**, **Hash join**…), jakiej tabeli lub indeksu używa i ilu wierszy się spodziewa. Kroki wewnątrz kroku przekazują mu swoje wiersze: czytaj drzewo od najgłębszych kroków w górę.

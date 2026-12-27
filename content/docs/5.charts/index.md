@@ -31,6 +31,8 @@ Use charts to:
 
 **Grid** brings the table back. The tab remembers the view you were on.
 
+![The results of a query as a bar chart](/images/docs/chart-bar.webp){width="1920" height="1200"}
+
 ## Guides
 
 - [Create a chart](/docs/charts/create/): chart types, axes, series from a column, stacked and horizontal bars, zoom.
