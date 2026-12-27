@@ -98,9 +98,9 @@ export const over = (top: Rgba, bottom: Rgba): Rgba => ({
 export const LIGHT_TEXT = '#fdfdfd'
 export const DARK_TEXT = '#303742'
 
-/** Text on the accent, as computed by the app: white while it keeps 3:1, dark text otherwise */
+/** Text on the accent, as computed by the app: white while it keeps 2.3:1, dark text otherwise */
 export const readableTextOn = (background: string): string => {
   const bg = parseColor(background)
   if (!bg) { return LIGHT_TEXT }
-  return contrastRatio(bg, parseColor(LIGHT_TEXT) as Rgba) >= 3 ? LIGHT_TEXT : DARK_TEXT
+  return contrastRatio(bg, parseColor(LIGHT_TEXT) as Rgba) >= 2.3 ? LIGHT_TEXT : DARK_TEXT
 }
