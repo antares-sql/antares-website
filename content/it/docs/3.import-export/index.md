@@ -19,10 +19,10 @@ Usali per:
 |---|---|---|
 | MySQL e MariaDB | Sì | Sì |
 | PostgreSQL | Sì | Sì |
-| SQLite, Firebird SQL, SQL Server | Da Antares 0.7.36 | Da Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Sì | Sì |
 | DuckDB | Prossima versione | Prossima versione |
 
-Antares 0.7.36 importa anche i dump creati da `mysqldump`, `mariadb-dump`, `pg_dump` (formato plain) e pgAdmin. Al momento è in beta: vedi [Installazione](/it/docs/installation/#stabile-beta-e-nightly).
+Antares importa anche i dump creati da `mysqldump`, `mariadb-dump`, `pg_dump` (formato plain) e pgAdmin.
 
 ## Guide
 
@@ -33,7 +33,7 @@ Antares 0.7.36 importa anche i dump creati da `mysqldump`, `mariadb-dump`, `pg_d
 
 ## Altri tipi di export
 
-- **Risultati delle query**: il pulsante **Esporta** sopra i risultati di una scheda di query li salva come JSON, CSV, array PHP o istruzioni SQL `INSERT`. Dalla prossima versione, quando la griglia non contiene tutte le righe della tabella o della query, una finestra chiede se esportare solo le righe mostrate o tutte.
-- **Connessioni salvate**: **Impostazioni → Dati** esporta le tue connessioni, non i database, in un file cifrato con una password.
+- **Risultati delle query**: il pulsante **Esporta** sopra i risultati di una scheda di query li salva come JSON, CSV, array PHP o istruzioni SQL `INSERT`. Dalla prossima versione, quando la griglia non contiene tutte le righe della tabella o della query, una finestra chiede se esportare solo le righe mostrate o tutte. Sempre dalla prossima versione, l'esportazione in `INSERT` può escludere le colonne auto increment.
+- **Connessioni salvate**: **Impostazioni → Dati** esporta le tue connessioni, non i database, in un file cifrato con una password. Dalla prossima versione può includere anche note, query salvate, schede aperte, impostazioni e tema.
 
 Export e import girano in background, in un processo separato: nel frattempo puoi continuare a lavorare in Antares. Dalla prossima versione, l'icona **Attività** nella barra a sinistra elenca quelli in corso e quelli conclusi, con il loro avanzamento.

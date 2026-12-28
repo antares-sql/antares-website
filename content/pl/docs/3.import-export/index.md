@@ -19,10 +19,10 @@ Przydaje się to, aby:
 |---|---|---|
 | MySQL i MariaDB | Tak | Tak |
 | PostgreSQL | Tak | Tak |
-| SQLite, Firebird SQL, SQL Server | Od Antares 0.7.36 | Od Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Tak | Tak |
 | DuckDB | Następna wersja | Następna wersja |
 
-Antares 0.7.36 importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dump`, `pg_dump` (format tekstowy) i pgAdmin. Obecnie jest w fazie beta: patrz [Instalacja](/pl/docs/installation/#wersje-stabilna-beta-i-nightly).
+Antares importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dump`, `pg_dump` (format tekstowy) i pgAdmin.
 
 ## Przewodniki
 
@@ -33,7 +33,7 @@ Antares 0.7.36 importuje także zrzuty utworzone przez `mysqldump`, `mariadb-dum
 
 ## Inne rodzaje eksportu
 
-- **Wyniki zapytań**: przycisk **Eksportuj** nad wynikami w karcie zapytania zapisuje je jako JSON, CSV, tablicę PHP lub instrukcje SQL `INSERT`. Od następnej wersji, gdy siatka nie zawiera wszystkich wierszy tabeli lub zapytania, okno pyta, czy wyeksportować tylko pokazane wiersze, czy wszystkie.
-- **Zapisane połączenia**: **Ustawienia → Dane** eksportuje twoje połączenia, a nie bazy danych, do pliku zaszyfrowanego hasłem.
+- **Wyniki zapytań**: przycisk **Eksportuj** nad wynikami w karcie zapytania zapisuje je jako JSON, CSV, tablicę PHP lub instrukcje SQL `INSERT`. Od następnej wersji, gdy siatka nie zawiera wszystkich wierszy tabeli lub zapytania, okno pyta, czy wyeksportować tylko pokazane wiersze, czy wszystkie. Również od następnej wersji eksport do `INSERT` może pominąć kolumny auto increment.
+- **Zapisane połączenia**: **Ustawienia → Dane** eksportuje twoje połączenia, a nie bazy danych, do pliku zaszyfrowanego hasłem. Od następnej wersji może obejmować także notatki, zapisane zapytania, otwarte karty, ustawienia i motyw.
 
 Eksport i import działają w tle, w osobnym procesie: w tym czasie możesz dalej pracować w Antares. Od następnej wersji ikona **Tasks** na pasku po lewej pokazuje trwające i zakończone zadania wraz z postępem.

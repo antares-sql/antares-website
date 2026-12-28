@@ -9,7 +9,7 @@ head:
 
 Antares puede trabajar con el agente de IA que elijas: lee la estructura de tu base de datos y escribe SQL en pestañas de consulta. **El agente nunca ejecuta una consulta**: tú lees lo que ha escrito y decides si ejecutarlo.
 
-La función es opcional y experimental. Está disponible en las versiones beta y nightly, y no se envía nada a un agente hasta que escribes un mensaje.
+La función es opcional y experimental. No se envía nada a un agente hasta que escribes un mensaje.
 
 Las etiquetas de esta función en la app todavía están en inglés: esta guía las cita tal como las ves.
 

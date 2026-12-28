@@ -19,10 +19,10 @@ Utilisez-les pour :
 |---|---|---|
 | MySQL et MariaDB | Oui | Oui |
 | PostgreSQL | Oui | Oui |
-| SQLite, Firebird SQL, SQL Server | Depuis Antares 0.7.36 | Depuis Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Oui | Oui |
 | DuckDB | Prochaine version | Prochaine version |
 
-Antares 0.7.36 importe aussi les dumps créés par `mysqldump`, `mariadb-dump`, `pg_dump` (format texte) et pgAdmin. Cette version est actuellement en bêta : voir [Installation](/fr/docs/installation/#stable-bêta-et-nightly).
+Antares importe aussi les dumps créés par `mysqldump`, `mariadb-dump`, `pg_dump` (format texte) et pgAdmin.
 
 Certains libellés des fenêtres d'export et d'import ne sont pas encore traduits en français dans l'application : ces guides les citent tels que vous les voyez.
 
@@ -35,7 +35,7 @@ Certains libellés des fenêtres d'export et d'import ne sont pas encore traduit
 
 ## Autres types d'export
 
-- **Résultats de requête** : le bouton **Export** au-dessus des résultats d'un onglet de requête les enregistre en JSON, CSV, tableau PHP ou instructions SQL `INSERT`. À partir de la prochaine version, quand la grille ne contient pas toutes les lignes de la table ou de la requête, une fenêtre demande s'il faut exporter seulement les lignes affichées ou toutes.
-- **Connexions enregistrées** : **Paramètres → Data** exporte vos connexions, pas les bases, dans un fichier chiffré par un mot de passe.
+- **Résultats de requête** : le bouton **Export** au-dessus des résultats d'un onglet de requête les enregistre en JSON, CSV, tableau PHP ou instructions SQL `INSERT`. À partir de la prochaine version, quand la grille ne contient pas toutes les lignes de la table ou de la requête, une fenêtre demande s'il faut exporter seulement les lignes affichées ou toutes. Dès la prochaine version également, l'export en `INSERT` peut laisser de côté les colonnes auto-incrémentées.
+- **Connexions enregistrées** : **Paramètres → Data** exporte vos connexions, pas les bases, dans un fichier chiffré par un mot de passe. Dès la prochaine version, il peut aussi inclure les notes, les requêtes enregistrées, les onglets ouverts, les paramètres et le thème.
 
 L'export et l'import s'exécutent en arrière-plan, dans un processus séparé : vous pouvez continuer à travailler dans Antares pendant ce temps. À partir de la prochaine version, l'icône **Tasks** de la barre de gauche liste ceux en cours et ceux terminés, avec leur progression.

@@ -19,10 +19,10 @@ Antares puede guardar un esquema, o algunas de sus tablas, en un **volcado SQL**
 |---|---|---|
 | MySQL y MariaDB | Sí | Sí |
 | PostgreSQL | Sí | Sí |
-| SQLite, Firebird SQL, SQL Server | Desde Antares 0.7.36 | Desde Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Sí | Sí |
 | DuckDB | Próxima versión | Próxima versión |
 
-Antares 0.7.36 también importa los volcados hechos con `mysqldump`, `mariadb-dump`, `pg_dump` (formato plano) y pgAdmin. Por ahora está en beta: ver [Instalación](/es/docs/installation/#estable-beta-y-nightly).
+Antares también importa los volcados hechos con `mysqldump`, `mariadb-dump`, `pg_dump` (formato plano) y pgAdmin.
 
 ## Guías
 
@@ -33,7 +33,7 @@ Antares 0.7.36 también importa los volcados hechos con `mysqldump`, `mariadb-du
 
 ## Otros tipos de exportación
 
-- **Resultados de consultas**: el botón **Exportar** sobre los resultados de una pestaña de consulta los guarda como JSON, CSV, array de PHP o instrucciones SQL `INSERT`. Desde la próxima versión, cuando la cuadrícula no contiene todas las filas de la tabla o de la consulta, un diálogo pregunta si exportar solo las filas mostradas o todas.
-- **Conexiones guardadas**: **Configuración → Datos** exporta tus conexiones, no las bases de datos, a un archivo cifrado con una contraseña.
+- **Resultados de consultas**: el botón **Exportar** sobre los resultados de una pestaña de consulta los guarda como JSON, CSV, array de PHP o instrucciones SQL `INSERT`. Desde la próxima versión, cuando la cuadrícula no contiene todas las filas de la tabla o de la consulta, un diálogo pregunta si exportar solo las filas mostradas o todas. También desde la próxima versión, la exportación a `INSERT` puede omitir las columnas autoincrementales.
+- **Conexiones guardadas**: **Configuración → Datos** exporta tus conexiones, no las bases de datos, a un archivo cifrado con una contraseña. Desde la próxima versión también puede incluir notas, consultas guardadas, pestañas abiertas, ajustes y tema.
 
 La exportación y la importación se ejecutan en segundo plano, en un proceso aparte: mientras tanto puedes seguir trabajando en Antares. Desde la próxima versión, el icono **Tasks** de la barra de la izquierda muestra las que están en curso y las terminadas, con su progreso.

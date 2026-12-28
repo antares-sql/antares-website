@@ -9,7 +9,7 @@ head:
 
 Antares może współpracować z wybranym przez ciebie agentem AI: agent odczytuje strukturę bazy danych i pisze SQL w kartach zapytań. **Agent nigdy nie uruchamia zapytań**: czytasz to, co napisał, i decydujesz, czy to uruchomić.
 
-Ta funkcja jest opcjonalna i eksperymentalna. Jest dostępna w wersjach beta i nightly, a do agenta nic nie jest wysyłane, dopóki nie napiszesz wiadomości.
+Ta funkcja jest opcjonalna i eksperymentalna. Do agenta nic nie jest wysyłane, dopóki nie napiszesz wiadomości.
 
 Etykiety tej funkcji w aplikacji są jeszcze po angielsku: ten przewodnik podaje je tak, jak je widzisz.
 

@@ -19,10 +19,10 @@ Nutze das, um:
 |---|---|---|
 | MySQL und MariaDB | Ja | Ja |
 | PostgreSQL | Ja | Ja |
-| SQLite, Firebird SQL, SQL Server | Ab Antares 0.7.36 | Ab Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Ja | Ja |
 | DuckDB | Nächste Version | Nächste Version |
 
-Antares 0.7.36 importiert auch Dumps von `mysqldump`, `mariadb-dump`, `pg_dump` (Plain-Format) und pgAdmin. Diese Version ist derzeit in der Beta: siehe [Installation](/de/docs/installation/#stabil-beta-und-nightly).
+Antares importiert auch Dumps von `mysqldump`, `mariadb-dump`, `pg_dump` (Plain-Format) und pgAdmin.
 
 Einige Bezeichnungen der Export- und Importfenster sind in der App noch nicht ins Deutsche übersetzt: Diese Anleitungen geben sie so wieder, wie du sie siehst.
 
@@ -35,7 +35,7 @@ Einige Bezeichnungen der Export- und Importfenster sind in der App noch nicht in
 
 ## Andere Arten von Export
 
-- **Abfrageergebnisse**: Der Button **Export** über den Ergebnissen eines Abfrage-Tabs speichert sie als JSON, CSV, PHP-Array oder SQL-`INSERT`-Anweisungen. Ab der nächsten Version fragt ein Dialog, wenn das Raster nicht alle Zeilen der Tabelle oder der Abfrage enthält, ob nur die angezeigten oder alle Zeilen exportiert werden sollen.
-- **Gespeicherte Verbindungen**: **Einstellungen → Data** exportiert deine Verbindungen, nicht die Datenbanken, in eine mit Passwort verschlüsselte Datei.
+- **Abfrageergebnisse**: Der Button **Export** über den Ergebnissen eines Abfrage-Tabs speichert sie als JSON, CSV, PHP-Array oder SQL-`INSERT`-Anweisungen. Ab der nächsten Version fragt ein Dialog, wenn das Raster nicht alle Zeilen der Tabelle oder der Abfrage enthält, ob nur die angezeigten oder alle Zeilen exportiert werden sollen. Ebenfalls ab der nächsten Version kann der Export als `INSERT` die Auto-Increment-Spalten weglassen.
+- **Gespeicherte Verbindungen**: **Einstellungen → Data** exportiert deine Verbindungen, nicht die Datenbanken, in eine mit Passwort verschlüsselte Datei. Ab der nächsten Version kann sie auch Notizen, gespeicherte Abfragen, offene Tabs, Einstellungen und das Theme enthalten.
 
 Export und Import laufen im Hintergrund in einem eigenen Prozess: Du kannst währenddessen in Antares weiterarbeiten. Ab der nächsten Version listet das Symbol **Tasks** in der Leiste links die laufenden und beendeten mit ihrem Fortschritt auf.

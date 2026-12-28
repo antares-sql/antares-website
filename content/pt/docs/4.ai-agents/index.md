@@ -9,7 +9,7 @@ head:
 
 O Antares pode trabalhar com um agente de IA da sua escolha: ele lê a estrutura do seu banco de dados e escreve SQL em abas de consulta. **O agente nunca executa uma consulta**: você lê o que ele escreveu e decide se executa.
 
-O recurso é opcional e experimental. Está disponível nas builds beta e nightly, e nada é enviado a um agente até você escrever uma mensagem.
+O recurso é opcional e experimental. Nada é enviado a um agente até você escrever uma mensagem.
 
 Os rótulos deste recurso no app ainda estão em inglês: este guia os cita do jeito que você os vê.
 

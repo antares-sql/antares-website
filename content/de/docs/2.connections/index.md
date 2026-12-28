@@ -50,7 +50,7 @@ Wähle in der Leiste links eine geschlossene Verbindung: Statt der Tabs werden i
 - **Ordner**: Ziehe eine Verbindung auf eine andere, um einen Ordner zu erstellen, oder klicke eine Verbindung mit der rechten Maustaste an und wähle **New folder** oder **Move to**. Mit einem Rechtsklick auf einen Ordner änderst du Name und Farbe.
 - **Darstellung**: Klicke eine Verbindung mit der rechten Maustaste an und wähle **Appearance**, um ihr eine Beschriftung und ein Symbol zu geben, auch ein eigenes. Ein eigenes Symbol für Produktivdatenbanken hilft, Fehler zu vermeiden.
 - **Duplizieren**: Rechtsklick auf eine Verbindung → **Duplicate**, um von einer Kopie auszugehen.
-- **Auf einen anderen Rechner übertragen**: **Einstellungen → Data** exportiert deine Verbindungen in eine mit Passwort verschlüsselte Datei und importiert sie auf dem anderen Rechner.
+- **Auf einen anderen Rechner übertragen**: **Einstellungen → Data** exportiert deine Verbindungen in eine mit Passwort verschlüsselte Datei und importiert sie auf dem anderen Rechner. Ab der nächsten Version kann sie auch Notizen, gespeicherte Abfragen, offene Tabs, Einstellungen und das Theme enthalten.
 
 ## Wo Passwörter gespeichert werden
 

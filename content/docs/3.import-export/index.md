@@ -19,10 +19,10 @@ Use them to:
 |---|---|---|
 | MySQL and MariaDB | Yes | Yes |
 | PostgreSQL | Yes | Yes |
-| SQLite, Firebird SQL, SQL Server | From Antares 0.7.36 | From Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Yes | Yes |
 | DuckDB | Next version | Next version |
 
-Antares 0.7.36 also imports the dumps made by `mysqldump`, `mariadb-dump`, `pg_dump` (plain format) and pgAdmin. It is in beta at the moment: see [Installation](/docs/installation/#stable-beta-and-nightly).
+Antares also imports the dumps made by `mysqldump`, `mariadb-dump`, `pg_dump` (plain format) and pgAdmin.
 
 ## Guides
 
@@ -33,7 +33,7 @@ Antares 0.7.36 also imports the dumps made by `mysqldump`, `mariadb-dump`, `pg_d
 
 ## Other kinds of export
 
-- **Query results**: the **Export** button above the results of a query tab saves them as JSON, CSV, PHP array or SQL `INSERT` statements. From the next version, when the grid doesn't hold all the rows of the table or the query, a dialog asks whether to export only the rows shown or all of them.
-- **Saved connections**: **Settings → Data** exports your connections, not the databases, to a file encrypted with a password.
+- **Query results**: the **Export** button above the results of a query tab saves them as JSON, CSV, PHP array or SQL `INSERT` statements. From the next version, when the grid doesn't hold all the rows of the table or the query, a dialog asks whether to export only the rows shown or all of them. From the next version, the SQL `INSERT` export can also leave out the auto increment columns.
+- **Saved connections**: **Settings → Data** exports your connections, not the databases, to a file encrypted with a password. From the next version it can also include notes, saved queries, open tabs, settings and theme.
 
 Export and import run in the background: you can keep working in Antares meanwhile. From the next version, the **Tasks** icon in the bar on the left lists the running and finished ones, with their progress.

@@ -50,7 +50,7 @@ Selecione uma conexão fechada na barra à esquerda: no lugar das abas aparecem 
 - **Pastas**: arraste uma conexão sobre outra para criar uma pasta, ou clique com o botão direito numa conexão e escolha **New folder** ou **Move to**. Clique com o botão direito numa pasta para mudar o nome e a cor.
 - **Aparência**: clique com o botão direito numa conexão e escolha **Aparência** para dar a ela um rótulo e um ícone, inclusive um seu. Um ícone diferente para os bancos de produção ajuda a evitar erros.
 - **Duplicar**: clique com o botão direito numa conexão e escolha **Duplicado** para partir de uma cópia.
-- **Levar para outro computador**: **Opções → Data** exporta as suas conexões para um arquivo criptografado com senha, e as importa no outro computador.
+- **Levar para outro computador**: **Opções → Data** exporta as suas conexões para um arquivo criptografado com senha, e as importa no outro computador. A partir da próxima versão, pode incluir também notas, consultas salvas, abas abertas, configurações e tema.
 
 ## Onde as senhas ficam guardadas
 

@@ -50,7 +50,7 @@ Sélectionnez une connexion fermée dans la barre de gauche : ses paramètres s'
 - **Dossiers** : faites glisser une connexion sur une autre pour créer un dossier, ou faites un clic droit sur une connexion et choisissez **New folder** ou **Move to**. Un clic droit sur un dossier permet de changer son nom et sa couleur.
 - **Apparence** : faites un clic droit sur une connexion et choisissez **Apparence** pour lui donner un libellé et une icône, y compris une icône personnalisée. Une icône distincte pour les bases de production aide à éviter les erreurs.
 - **Dupliquer** : faites un clic droit sur une connexion et choisissez **Dupliquer** pour partir d'une copie.
-- **Passer sur un autre ordinateur** : **Paramètres → Data** exporte vos connexions dans un fichier chiffré par un mot de passe, et les importe sur l'autre ordinateur.
+- **Passer sur un autre ordinateur** : **Paramètres → Data** exporte vos connexions dans un fichier chiffré par un mot de passe, et les importe sur l'autre ordinateur. Dès la prochaine version, il peut aussi inclure les notes, les requêtes enregistrées, les onglets ouverts, les paramètres et le thème.
 
 ## Où sont stockés les mots de passe
 

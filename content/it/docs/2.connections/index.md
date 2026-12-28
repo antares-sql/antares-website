@@ -48,7 +48,7 @@ Seleziona una connessione chiusa nella barra a sinistra: al posto delle schede c
 - **Cartelle**: trascina una connessione su un'altra per creare una cartella, oppure fai clic destro su una connessione e scegli **Nuova cartella** o **Sposta in**. Fai clic destro su una cartella per cambiarne nome e colore.
 - **Aspetto**: fai clic destro su una connessione e scegli **Aspetto** per darle un'etichetta e un'icona, anche personalizzata. Un'icona diversa per i database di produzione aiuta a evitare errori.
 - **Duplica**: fai clic destro su una connessione e scegli **Duplica** per partire da una copia.
-- **Spostare su un altro computer**: **Impostazioni → Dati** esporta le connessioni in un file cifrato con una password, e le importa sull'altro computer.
+- **Spostare su un altro computer**: **Impostazioni → Dati** esporta le connessioni in un file cifrato con una password, e le importa sull'altro computer. Dalla prossima versione può includere anche note, query salvate, schede aperte, impostazioni e tema.
 
 ## Dove sono salvate le password
 

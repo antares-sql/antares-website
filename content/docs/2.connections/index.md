@@ -48,7 +48,7 @@ Select a closed connection in the left bar: its settings are shown instead of th
 - **Folders**: drag a connection onto another one to create a folder, or right-click a connection and choose **New folder** or **Move to**. Right-click a folder to change its name and color.
 - **Appearance**: right-click a connection and choose **Appearance** to give it a label and an icon, also one of your own. A distinct icon for production databases helps avoid mistakes.
 - **Duplicate**: right-click a connection and choose **Duplicate** to start from a copy.
-- **Move to another computer**: **Settings → Data** exports your connections to a file encrypted with a password, and imports them on the other computer.
+- **Move to another computer**: **Settings → Data** exports your connections to a file encrypted with a password, and imports them on the other computer. From the next version it can also include notes, saved queries, open tabs, settings and theme.
 
 ## Where passwords are stored
 

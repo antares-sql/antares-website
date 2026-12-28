@@ -48,7 +48,7 @@ Wybierz zamknięte połączenie na lewym pasku: zamiast kart zobaczysz jego usta
 - **Foldery**: przeciągnij połączenie na inne, aby utworzyć folder, albo kliknij połączenie prawym przyciskiem myszy i wybierz **Nowy folder** lub **Przenieś do**. Kliknij folder prawym przyciskiem, aby zmienić jego nazwę i kolor.
 - **Wygląd**: kliknij połączenie prawym przyciskiem myszy i wybierz **Wygląd**, aby nadać mu etykietę i ikonę, także własną. Wyróżniająca się ikona produkcyjnych baz danych pomaga uniknąć pomyłek.
 - **Duplikat**: kliknij połączenie prawym przyciskiem myszy i wybierz **Duplikat**, aby zacząć od kopii.
-- **Przenoszenie na inny komputer**: **Ustawienia → Dane** eksportuje połączenia do pliku zaszyfrowanego hasłem i importuje je na drugim komputerze.
+- **Przenoszenie na inny komputer**: **Ustawienia → Dane** eksportuje połączenia do pliku zaszyfrowanego hasłem i importuje je na drugim komputerze. Od następnej wersji może obejmować także notatki, zapisane zapytania, otwarte karty, ustawienia i motyw.
 
 ## Gdzie są przechowywane hasła
 

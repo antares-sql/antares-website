@@ -48,7 +48,7 @@ Selecciona una conexión cerrada en la barra de la izquierda: en lugar de las pe
 - **Carpetas**: arrastra una conexión sobre otra para crear una carpeta, o haz clic derecho en una conexión y elige **Crear nueva carpeta** o **Mover a**. Haz clic derecho en una carpeta para cambiar su nombre y color.
 - **Apariencia**: haz clic derecho en una conexión y elige **Apariencia** para darle una etiqueta y un icono, también uno propio. Un icono distinto para las bases de datos de producción ayuda a evitar errores.
 - **Duplicar**: haz clic derecho en una conexión y elige **Duplicar** para partir de una copia.
-- **Pasar a otro equipo**: **Configuración → Datos** exporta tus conexiones a un archivo cifrado con una contraseña y las importa en el otro equipo.
+- **Pasar a otro equipo**: **Configuración → Datos** exporta tus conexiones a un archivo cifrado con una contraseña y las importa en el otro equipo. Desde la próxima versión también puede incluir notas, consultas guardadas, pestañas abiertas, ajustes y tema.
 
 ## Dónde se guardan las contraseñas
 

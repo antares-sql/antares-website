@@ -9,7 +9,7 @@ head:
 
 Antares can work with an AI agent of your choice: it reads the structure of your database and writes SQL in query tabs. **The agent never runs a query**: you read what it wrote and decide whether to run it.
 
-The feature is optional and experimental. It is available in the beta and nightly builds, and nothing is sent to an agent until you write a message.
+The feature is optional and experimental. Nothing is sent to an agent until you write a message.
 
 ## Choose an agent
 

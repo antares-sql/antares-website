@@ -9,7 +9,7 @@ head:
 
 Antares può lavorare con un agente AI a tua scelta: legge la struttura del database e scrive l'SQL nelle schede di query. **L'agente non esegue mai una query**: leggi quello che ha scritto e decidi tu se eseguirlo.
 
-La funzione è facoltativa e sperimentale. È disponibile nelle build beta e nightly, e nulla viene inviato a un agente finché non scrivi un messaggio.
+La funzione è facoltativa e sperimentale. Nulla viene inviato a un agente finché non scrivi un messaggio.
 
 Le etichette della funzione nell'app sono ancora in inglese: questa guida le riporta così come le vedi.
 

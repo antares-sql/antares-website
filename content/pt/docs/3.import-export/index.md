@@ -19,10 +19,10 @@ Use para:
 |---|---|---|
 | MySQL e MariaDB | Sim | Sim |
 | PostgreSQL | Sim | Sim |
-| SQLite, Firebird SQL, SQL Server | A partir do Antares 0.7.36 | A partir do Antares 0.7.36 |
+| SQLite, Firebird SQL, SQL Server | Sim | Sim |
 | DuckDB | Próxima versão | Próxima versão |
 
-O Antares 0.7.36 também importa os dumps feitos pelo `mysqldump`, `mariadb-dump`, `pg_dump` (formato texto) e pgAdmin. Ele está em beta no momento: veja [Instalação](/pt/docs/installation/#estável-beta-e-nightly).
+O Antares também importa os dumps feitos pelo `mysqldump`, `mariadb-dump`, `pg_dump` (formato texto) e pgAdmin.
 
 Alguns rótulos das janelas de exportação e importação ainda não estão traduzidos no app: estes guias os citam como você os vê.
 
@@ -35,7 +35,7 @@ Alguns rótulos das janelas de exportação e importação ainda não estão tra
 
 ## Outros tipos de exportação
 
-- **Resultados de consultas**: o botão **Exportar** acima dos resultados de uma aba de consulta os salva como JSON, CSV, array PHP ou instruções SQL `INSERT`. A partir da próxima versão, quando a grade não tem todas as linhas da tabela ou da consulta, uma janela pergunta se você quer exportar só as linhas mostradas ou todas.
-- **Conexões salvas**: **Opções → Data** exporta as suas conexões, não os bancos, para um arquivo criptografado com senha.
+- **Resultados de consultas**: o botão **Exportar** acima dos resultados de uma aba de consulta os salva como JSON, CSV, array PHP ou instruções SQL `INSERT`. A partir da próxima versão, quando a grade não tem todas as linhas da tabela ou da consulta, uma janela pergunta se você quer exportar só as linhas mostradas ou todas. Também a partir da próxima versão, a exportação em `INSERT` pode deixar de fora as colunas de autoincremento.
+- **Conexões salvas**: **Opções → Data** exporta as suas conexões, não os bancos, para um arquivo criptografado com senha. A partir da próxima versão, pode incluir também notas, consultas salvas, abas abertas, configurações e tema.
 
 A exportação e a importação rodam em segundo plano, num processo separado: enquanto isso, você pode continuar trabalhando no Antares. A partir da próxima versão, o ícone **Tasks** na barra à esquerda lista as que estão rodando e as concluídas, com o progresso.

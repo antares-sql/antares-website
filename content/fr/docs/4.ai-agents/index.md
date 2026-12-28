@@ -9,7 +9,7 @@ head:
 
 Antares peut travailler avec l'agent IA de votre choix : il lit la structure de votre base de données et écrit du SQL dans des onglets de requête. **L'agent n'exécute jamais une requête** : vous lisez ce qu'il a écrit et décidez de l'exécuter ou non.
 
-La fonction est facultative et expérimentale. Elle est disponible dans les versions bêta et nightly, et rien n'est envoyé à un agent tant que vous n'écrivez pas de message.
+La fonction est facultative et expérimentale. Rien n'est envoyé à un agent tant que vous n'écrivez pas de message.
 
 Les libellés de cette fonction sont encore en anglais dans l'application : ce guide les reprend tels que vous les voyez.
 

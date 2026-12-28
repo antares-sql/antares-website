@@ -9,7 +9,7 @@ head:
 
 Antares kann mit einem KI-Agenten deiner Wahl arbeiten: Er liest die Struktur deiner Datenbank und schreibt SQL in Abfrage-Tabs. **Der Agent führt nie eine Abfrage aus**: Du liest, was er geschrieben hat, und entscheidest, ob du es ausführst.
 
-Die Funktion ist optional und experimentell. Sie ist in den Beta- und Nightly-Builds verfügbar, und nichts wird an einen Agenten gesendet, bevor du eine Nachricht schreibst.
+Die Funktion ist optional und experimentell. Nichts wird an einen Agenten gesendet, bevor du eine Nachricht schreibst.
 
 Die Bezeichnungen dieser Funktion sind in der App noch auf Englisch: Diese Anleitung gibt sie so wieder, wie du sie siehst.
 
