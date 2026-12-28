@@ -191,6 +191,47 @@ ORDER BY r.return_date;`
     await sleep(800)
   }
 
+  /** Two versions of the same schema: the rows of the destination have what stops a script or loses something */
+  const comparisonDemo = async (action) => {
+    const drop = 'DROP SCHEMA IF EXISTS shop_staging CASCADE; DROP SCHEMA IF EXISTS shop CASCADE;'
+    postgres(`${drop}
+      CREATE SCHEMA shop_staging; CREATE SCHEMA shop;
+      CREATE TABLE shop.customers (id serial PRIMARY KEY, name varchar(120) NOT NULL, email varchar(255), notes text);
+      CREATE TABLE shop.products (id serial PRIMARY KEY, name varchar(200) NOT NULL, price numeric(10,2) NOT NULL);
+      CREATE TABLE shop.orders (id serial PRIMARY KEY, customer_id int NOT NULL REFERENCES shop.customers (id), status varchar(20) NOT NULL, total numeric(10,2) NOT NULL);
+      CREATE TABLE shop.old_carts (id serial PRIMARY KEY, customer_id int, created timestamp);
+      CREATE VIEW shop.open_orders AS SELECT id, customer_id, total FROM shop.orders WHERE status = 'open';
+      INSERT INTO shop.customers (name, email) SELECT 'Customer ' || n, CASE WHEN n > 3 THEN 'customer' || n || '@example.com' END FROM generate_series(1, 200) n;
+      CREATE TABLE shop_staging.customers (id serial PRIMARY KEY, name varchar(120) NOT NULL, email varchar(255) NOT NULL, notes text, phone varchar(30), CONSTRAINT customers_email UNIQUE (email));
+      CREATE TABLE shop_staging.products (id serial PRIMARY KEY, name varchar(200) NOT NULL, price numeric(10,2) NOT NULL);
+      CREATE TABLE shop_staging.orders (id serial PRIMARY KEY, customer_id int NOT NULL REFERENCES shop_staging.customers (id), status varchar(20) NOT NULL, total numeric(10,2) NOT NULL, coupon_id int);
+      CREATE TABLE shop_staging.coupons (id serial PRIMARY KEY, code varchar(20) NOT NULL UNIQUE, discount numeric(5,2) NOT NULL);
+      CREATE INDEX orders_status ON shop_staging.orders (status);
+      CREATE VIEW shop_staging.open_orders AS SELECT id, customer_id, total, coupon_id FROM shop_staging.orders WHERE status = 'open';`)
+    try {
+      await connect('Analytics')
+      await first('.workspace-explorebar-tools [title="Refresh"]').click()
+      await sleep(1000)
+      await withStores((stores) => {
+        const workspaces = stores.get('workspaces')
+        const uid = workspaces.selectedWorkspace
+        workspaces.newTab({ uid, type: 'schema-diff', schema: 'shop_staging' })
+      })
+      await first('.diff-side-target .select').click()
+      await text('.select__item', /Analytics/).click()
+      await sleep(400)
+      await page.locator('.diff-side-target .select:visible').nth(1).click()
+      await text('.select__item', 'shop').click()
+      await text('.workspace-query-tab .btn', /Compare/).click()
+      await first('.diff-rows').waitFor()
+      await sleep(800)
+      await action()
+    }
+    finally {
+      postgres(drop)
+    }
+  }
+
   /** One entry per screenshot, in this order: first the connection settings, then the connected app */
   const shots = {
     form: {
@@ -338,6 +379,34 @@ ORDER BY r.return_date;`
         await sleep(800)
         await shot(name, '.modal-container')
         await closeModal()
+      },
+      'schema-comparison': name => comparisonDemo(async () => {
+        await text('.diff-row', /open_orders/).click()
+        await sleep(800)
+        await shot(name)
+      }),
+      'schema-check': name => comparisonDemo(async () => {
+        await text('.workspace-query-tab .btn', /Check the data/).click()
+        await sleep(2500)
+        await text('.diff-row', /customers/).click()
+        await sleep(500)
+        await shot(name)
+      }),
+      'table-changes': async (name) => {
+        await connect('Sakila', 'sakila')
+        await u.table('customer').dblclick()
+        await u.grid().waitFor()
+        await sleep(1000)
+        for (const [row, value] of [[0, 'Maria'], [2, 'Lynda']]) {
+          await page.locator('.vscroll:visible .tbody .tr').nth(row).locator('.td').nth(2).dblclick()
+          await page.keyboard.press('Control+A')
+          await page.keyboard.type(value)
+          await page.keyboard.press('Enter')
+          await sleep(400)
+        }
+        await first('.row-changes-bar').waitFor()
+        await shot(name)
+        await text('.row-changes-bar .btn', /Discard/).click()
       },
       'chart-bar': async (name) => {
         await connect('Analytics', 'pagila')
