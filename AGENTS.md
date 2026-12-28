@@ -148,9 +148,9 @@ English is the source; `de`, `es`, `fr`, `it`, `pt` (Brazilian Portuguese, as th
 
 ## Home cards
 
-The feature cards show still images, `public/images/home/`: crops of the guide screenshots `schema-check`, `copy-differences`,
-`chart-series` and `plan-compare`, without the explorer. When those are taken again, crop them again (sizes in `cardMedia` of
-[pages/index.vue](pages/index.vue)).
+The first two feature cards show a video (see below), the others a still image of `public/images/home/`: crops of the guide screenshots
+`chart-series` and `plan-compare`, without the explorer. When those are taken again, crop them again. The sizes of videos and images are in
+`cardMedia` of [pages/index.vue](pages/index.vue).
 
 ## Home videos
 
@@ -159,6 +159,8 @@ The videos in `public/videos/` are recorded from the real app with [scripts/vide
 | Scene | Output | Shown in |
 |---|---|---|
 | `main.cjs` | `main.webm` (whole window) | Hero |
+| `schema-comparison.cjs` | `schema-comparison.webm` | Card "Compare two schemas, get the script" |
+| `copy.cjs` | `copy.webm` | Card "From MySQL to PostgreSQL in a few clicks" |
 | `schema-diagram.cjs` | `schema-diagram.webm` | Not shown now |
 | `query-editor.cjs` | `query-editor.webm` | Not shown now |
 | `import-export.cjs` | `import-export.webm` | Not shown now |
@@ -182,8 +184,8 @@ node scripts/videos/sheet.cjs public/videos/main.webm 2   # contact sheet PNG to
 ```
 
 - **Review every take** with the contact sheet before committing it: timing, cut-off elements, unwanted popups.
-- **Hero**: run first `node scripts/screenshots/capture.cjs main-window chart-bar`, which sets the connections and opens the two of the
-  scene (then restore those two images with git). The compared schemas come from [scripts/comparisonSchemas.cjs](scripts/comparisonSchemas.cjs).
+- **Hero, schema comparison and copy**: run first `node scripts/screenshots/capture.cjs main-window chart-bar`, which sets the connections and opens the two of the
+  scenes (then restore those two images with git). The compared schemas come from [scripts/comparisonSchemas.cjs](scripts/comparisonSchemas.cjs).
 - **Update the poster** of a re-recorded video (`public/images/posters/<name>.webp`): extract a meaningful frame with the Playwright
   ffmpeg (`-ss <seconds> -frames:v 1 frame.png`) and convert it to WebP (quality ~0.8, e.g. through a canvas in Chrome).
   The hero poster also appears in `public/images/og.png`.

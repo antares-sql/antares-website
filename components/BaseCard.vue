@@ -47,7 +47,7 @@ export interface Card {
   /** Still image: video poster, or the image shown when there is no video */
   poster: string
   alt?: string
-  /** Size in pixels of the still image */
+  /** Size in pixels of the video or image */
   width?: number
   height?: number
   /** Guide of the feature */

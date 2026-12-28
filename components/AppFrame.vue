@@ -4,7 +4,9 @@
     <video
       v-if="video"
       ref="player"
-      class="block w-full"
+      class="block h-auto w-full"
+      :width="width"
+      :height="height"
       :poster="poster"
       :preload="preload"
       muted
@@ -36,7 +38,7 @@ defineProps({
   /** Still image: poster of the video, or the image itself */
   poster: { type: String, required: true },
   alt: { type: String, default: '' },
-  /** Size in pixels of the still image: keeps its room while it loads */
+  /** Size in pixels of the video or image: keeps its room while it loads */
   width: { type: Number, default: undefined },
   height: { type: Number, default: undefined },
   preload: { type: String as PropType<'none' | 'metadata' | 'auto'>, default: 'none' },

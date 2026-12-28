@@ -227,20 +227,22 @@ const facts = computed(() => [
   { value: '0', label: t('home.facts.telemetry') }
 ])
 
-// Crops of the guide screenshots (public/images/docs/), on the area where the feature is
-const cardMedia = {
-  compare: { image: 'schema-comparison', width: 1394, height: 800, guide: '/docs/schema-comparison' },
-  copy: { image: 'copy', width: 1200, height: 930, guide: '/docs/import-export/copy' },
-  charts: { image: 'charts', width: 1394, height: 1058, guide: '/docs/charts' },
-  plans: { image: 'query-plan', width: 1394, height: 863, guide: '/docs/query-plans' }
+// A video with its poster, or a crop of a guide screenshot (public/images/docs/) on the area where the feature is
+const cardMedia: Record<string, { video?: string, image: string, width: number, height: number, guide: string }> = {
+  compare: { video: '/videos/schema-comparison.webm', image: '/images/posters/schema-comparison.webp', width: 930, height: 672, guide: '/docs/schema-comparison' },
+  copy: { video: '/videos/copy.webm', image: '/images/posters/copy.webp', width: 798, height: 618, guide: '/docs/import-export/copy' },
+  charts: { image: '/images/home/charts.webp', width: 1394, height: 1058, guide: '/docs/charts' },
+  plans: { image: '/images/home/query-plan.webp', width: 1394, height: 863, guide: '/docs/query-plans' }
 }
-const cards = computed<Card[]>(() => Object.entries(cardMedia).map(([key, { image, width, height, guide }], i) => ({
+const cards = computed<Card[]>(() => Object.entries(cardMedia).map(([key, { video, image, width, height, guide }], i) => ({
   eyebrow: t(`home.cards.${key}.eyebrow`),
   title: t(`home.cards.${key}.title`),
   subtitle: t(`home.cards.${key}.subtitle`),
   content: t(`home.cards.${key}.content`),
   alt: t(`home.cards.${key}.alt`),
-  poster: `/images/home/${image}.webp`,
+  mediaPath: video,
+  isVideo: !!video,
+  poster: image,
   width,
   height,
   mediaPosition: i % 2 ? 'left' : 'right',

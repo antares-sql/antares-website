@@ -24,4 +24,4 @@ const create = () => postgres(`${DROP}
   CREATE VIEW shop_staging.open_orders AS SELECT id, customer_id, total, coupon_id FROM shop_staging.orders WHERE status = 'open';`)
 const drop = () => postgres(DROP)
 
-module.exports = { create, drop }
+module.exports = { create, drop, postgres }
