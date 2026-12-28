@@ -227,12 +227,12 @@ const facts = computed(() => [
   { value: '0', label: t('home.facts.telemetry') }
 ])
 
-// A video with its poster, or a crop of a guide screenshot (public/images/docs/) on the area where the feature is
-const cardMedia: Record<string, { video?: string, image: string, width: number, height: number, guide: string }> = {
+// A video with its poster, and their size
+const cardMedia: Record<string, { video: string, image: string, width: number, height: number, guide: string }> = {
   compare: { video: '/videos/schema-comparison.webm', image: '/images/posters/schema-comparison.webp', width: 930, height: 672, guide: '/docs/schema-comparison' },
   copy: { video: '/videos/copy.webm', image: '/images/posters/copy.webp', width: 798, height: 618, guide: '/docs/import-export/copy' },
-  charts: { image: '/images/home/charts.webp', width: 1394, height: 1058, guide: '/docs/charts' },
-  plans: { image: '/images/home/query-plan.webp', width: 1394, height: 863, guide: '/docs/query-plans' }
+  charts: { video: '/videos/charts.webm', image: '/images/posters/charts.webp', width: 930, height: 740, guide: '/docs/charts' },
+  plans: { video: '/videos/query-plan.webm', image: '/images/posters/query-plan.webp', width: 1010, height: 740, guide: '/docs/query-plans' }
 }
 const cards = computed<Card[]>(() => Object.entries(cardMedia).map(([key, { video, image, width, height, guide }], i) => ({
   eyebrow: t(`home.cards.${key}.eyebrow`),
