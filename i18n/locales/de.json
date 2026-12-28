@@ -71,24 +71,68 @@
       "os": "Betriebssysteme, ARM inklusive",
       "telemetry": "Telemetrie oder Werbung"
     },
+    "features": {
+      "eyebrow": "Funktionen",
+      "title": "Anderswo oft kostenpflichtig. Hier nicht.",
+      "lead": "Schemavergleich, Kopien zwischen verschiedenen Engines, Diagramme, KI-Agenten: Viele SQL-Clients behalten sie ihren kostenpflichtigen Editionen vor. Antares hat keine.",
+      "guide": "Zur Anleitung"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "Schemadiagramm",
-        "title": "Einfach, aber vollständig",
-        "subtitle": "Funktionen an der richtigen Stelle,<br> nicht Hunderte winzige Buttons oder Untermenüs.",
-        "content": "<p>Antares SQL folgt der Idee eines <b>vollständigen</b>, <b>schnellen</b> Werkzeugs mit einer <b>modernen und intuitiven Oberfläche</b>: Jede Funktion ist nur wenige Klicks entfernt, Produktivität steht an erster Stelle.</p><p>Klicke mit der rechten Maustaste auf ein Schema, um sein <b>Diagramm</b> zu öffnen: Tabellen und Fremdschlüssel auf einen Blick, zum Verschieben und Zoomen, mit hervorgehobenen Beziehungen der ausgewählten Tabelle.</p>"
+      "compare": {
+        "eyebrow": "Schemavergleich",
+        "title": "Zwei Schemas vergleichen, das Skript erhalten",
+        "subtitle": "Finde heraus, was Staging hat und der Produktion fehlt.",
+        "content": "<p>Sieh Tabellen, Spalten, Indizes, Views und Routinen <b>nebeneinander</b>, wähle die Unterschiede und lass Antares das <b>Migrationsskript</b> schreiben.</p><p>Bevor du es ausführst, zählt <b>Check the data</b> die Zeilen, an denen es scheitern oder bei denen etwas verloren gehen würde. Antares führt das Skript nie von selbst aus.</p>",
+        "alt": "Zwei Schemas im Vergleich in Antares: Eine Warnung sagt, dass eine Änderung scheitern wird, weil drei Zeilen einen leeren Wert haben"
       },
-      "query": {
-        "eyebrow": "Query-Editor",
-        "title": "Abfragen vervollständigen oder formatieren",
-        "subtitle": "Integrierte Autovervollständigung und Vorschläge aus der Datenbank<br> beschleunigen das Schreiben deiner Abfragen.",
-        "content": "<p>Der Query-Editor spricht den SQL-Dialekt jeder Datenbank und schlägt beim Tippen Tabellen, Spalten und Schlüsselwörter vor.</p><p>Mit dem Formatierer (<b>Strg + B</b>) werden deine Abfragen noch lesbarer.</p>"
+      "copy": {
+        "eyebrow": "Kopieren zwischen Datenbanken",
+        "title": "Von MySQL zu PostgreSQL mit wenigen Klicks",
+        "subtitle": "Kopiere Tabellen direkt in eine andere Verbindung,<br class=\"hidden lg:inline\"> auch mit einer anderen Engine.",
+        "content": "<p>Zeilen, Schlüssel und Indizes kommen mit, zwischen <b>zwei beliebigen unterstützten Engines</b>. Oder erzeuge eine SQL-Datei für eine andere Engine oder eine neue SQLite- oder DuckDB-Datei.</p><p>Du siehst, was sich ändert, was verloren geht und was außen vor bleibt, <b>bevor etwas geschrieben wird</b>.</p>",
+        "alt": "Vorschau einer Kopie von MySQL zu PostgreSQL: was etwas verliert, was nicht enthalten ist und was angepasst wird"
       },
-      "importExport": {
-        "eyebrow": "Import und Export",
-        "title": "Bewege deine Daten",
-        "subtitle": "Einfache SQL-Dumps,<br> zwischen all deinen Verbindungen.",
-        "content": "<p>Exportiere ein ganzes Schema oder nur die Tabellen, die du brauchst, in eine <b>.sql</b>-Datei und importiere sie mit wenigen Klicks in eine andere Verbindung, mit MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server und DuckDB.</p><p>Antares importiert auch Dumps von <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> und <b>pgAdmin</b>, so fällt der Umstieg von einem anderen Werkzeug leicht.</p>"
+      "charts": {
+        "eyebrow": "Query-Editor und Diagramme",
+        "title": "Von der Abfrage zum Diagramm",
+        "subtitle": "Schreibe mit einer Autovervollständigung, die deine Tabellen kennt,<br class=\"hidden lg:inline\"> und sieh dir das Ergebnis als Diagramm an.",
+        "content": "<p>Klicke über den Ergebnissen auf <b>Chart</b>: Antares schlägt anhand der Spalten ein Diagramm vor, ganz ohne Export und Tabellenkalkulation. Linien, Balken, Streu- und Kreisdiagramme oder eine einzelne große Zahl.</p><p>Kopiere es, speichere es als Bild oder bewahre es zusammen mit der Abfrage auf.</p>",
+        "alt": "Eine Abfrage und ihre Ergebnisse als Liniendiagramm, mit einer Reihe für jede Filiale"
+      },
+      "plans": {
+        "eyebrow": "Abfragepläne",
+        "title": "Finde heraus, warum eine Abfrage langsam ist",
+        "subtitle": "Der Plan als Baum, die teuersten Schritte markiert.",
+        "content": "<p>Spring direkt zum teuersten Schritt und, wenn er eine ganze Tabelle durchsucht, zu ihren Indizes.</p><p>Ändere etwas und lass dir die Abfrage erneut erklären: Antares <b>vergleicht den neuen Plan mit dem vorherigen</b> und sagt dir, wie viel du gewonnen hast.</p>",
+        "alt": "Der Plan einer Abfrage nach dem Hinzufügen eines Index: Die Kosten sind 58 % niedriger als vorher"
+      }
+    },
+    "more": {
+      "title": "Und alles, was du jeden Tag brauchst",
+      "lead": "Alles dort, wo du es erwartest, nicht hinter Hunderten winziger Buttons.",
+      "diagram": {
+        "title": "Schemadiagramm",
+        "content": "Tabellen und Fremdschlüssel auf einen Blick, zum Verschieben und Zoomen."
+      },
+      "fakeData": {
+        "title": "Realistische Fake-Daten",
+        "content": "Fülle eine Testtabelle mit Namen, E-Mails, Preisen und gültigen Fremdschlüsseln."
+      },
+      "files": {
+        "title": "CSV, JSON und Parquet",
+        "content": "Importiere eine Datei in eine Tabelle oder erstelle daraus eine neue."
+      },
+      "review": {
+        "title": "Änderungen unter Kontrolle",
+        "content": "Prüfe die geänderten Zellen und ihr SQL, bevor du sie speicherst."
+      },
+      "splitTabs": {
+        "title": "Tabs nebeneinander",
+        "content": "Teile den Arbeitsbereich, um eine Abfrage neben den Daten oder der Struktur zu sehen."
+      },
+      "palette": {
+        "title": "Befehlspalette",
+        "content": "Erreiche Verbindungen, Tabellen und Befehle, ohne die Tastatur zu verlassen."
       }
     },
     "themes": {

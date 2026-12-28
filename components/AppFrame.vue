@@ -18,7 +18,9 @@
       v-else
       :src="poster"
       :alt="alt"
-      class="block w-full"
+      :width="width"
+      :height="height"
+      class="block h-auto w-full"
       loading="lazy"
     >
   </div>
@@ -34,6 +36,9 @@ defineProps({
   /** Still image: poster of the video, or the image itself */
   poster: { type: String, required: true },
   alt: { type: String, default: '' },
+  /** Size in pixels of the still image: keeps its room while it loads */
+  width: { type: Number, default: undefined },
+  height: { type: Number, default: undefined },
   preload: { type: String as PropType<'none' | 'metadata' | 'auto'>, default: 'none' },
   /** Rounded corners (Tailwind classes): the frame can bleed off an edge of its container */
   rounded: { type: String, default: 'rounded-xl' }

@@ -89,8 +89,8 @@ a forced break there leaves single words on a line.
 | `BaseButton` | Every button and button-like link (`to`: internal path or external URL). Variants `primary` (orange gradient), `light` (white, on the hero gradient), `secondary` (raised surface), `ghost` (outlined, on gradients); sizes `sm`/`md`/`lg` |
 | `AppFrame` | Frame of app media: a video with poster (plays while visible) or a still image, with window shadow and ring; `rounded` takes the corner classes so it can bleed off an edge |
 | `SectionHeader` | Intro of every section: eyebrow, title, lead (trusted markup) and a slot for text and buttons; `align` left (default, centered on phones) or center |
-| `BaseCard` | Feature: `SectionHeader` with the content on one side, the `AppFrame` over a rotated gradient slab on the other (`mediaPosition` alternates right/left) |
-| `BaseGrid` | Value blocks without boxes: icon in an accent-tinted tile, title, text |
+| `BaseCard` | Feature: `SectionHeader` with the content on one side, the `AppFrame` (video or still image) over a rotated gradient slab on the other (`mediaPosition` alternates right/left); `link` adds a button to the guide |
+| `BaseGrid` | Blocks without boxes: icon in an accent-tinted tile (`icon` Tabler, `appIcon` Antares), title, text, optional link; 4 or 3 `columns` |
 | `BaseStepper` | Supported databases timeline, a winding path on desktop (rows of `perRow`, every other row reversed, U-turns between rows) and vertical on phones: `complete` steps are filled orange with orange segments, coming ones dashed outlines |
 | `DownloadPlatform` | Download column of an OS: groups (Stable with its version, Pre-release with beta/nightly badges), rows with a download icon button, a slot for store badges; `current` highlights the visitor's OS (first on phones) |
 | `DocsSidebar` | Menu of the guides beside every page under `/docs/`: sticky column on desktop, collapsed "Docs menu" on phones; one group label per section, the current page in accent with an accent left border |

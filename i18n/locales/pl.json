@@ -71,24 +71,68 @@
       "os": "Systemy operacyjne, w tym ARM",
       "telemetry": "Telemetria lub reklamy"
     },
+    "features": {
+      "eyebrow": "Funkcje",
+      "title": "Gdzie indziej często płatne. Tutaj nie.",
+      "lead": "Porównywanie schematów, kopiowanie między różnymi silnikami, wykresy, agenci AI: wiele klientów SQL rezerwuje je dla płatnych edycji. Antares takiej nie ma.",
+      "guide": "Przeczytaj przewodnik"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "Diagram schematu",
-        "title": "Prosty, ale kompletny",
-        "subtitle": "Funkcje we właściwych miejscach,<br> a nie setki drobnych przycisków i podmenu.",
-        "content": "<p>Antares SQL opiera się na idei <b>pełnowartościowego</b> narzędzia, <b>szybkiego</b> i wyposażonego w <b>nowoczesny, intuicyjny interfejs</b>: każda funkcja jest tylko kilka kliknięć dalej, a produktywność ma pierwszeństwo.</p><p>Kliknij schemat prawym przyciskiem myszy, aby otworzyć jego <b>diagram</b>: zobacz tabele i klucze obce na jednym ekranie, przeciągaj elementy i zmieniaj powiększenie; relacje wybranej tabeli zostaną wyróżnione.</p>"
+      "compare": {
+        "eyebrow": "Porównywanie schematów",
+        "title": "Porównaj dwa schematy i otrzymaj skrypt",
+        "subtitle": "Sprawdź, co jest na stagingu, a czego brakuje na produkcji.",
+        "content": "<p>Zobacz tabele, kolumny, indeksy, widoki i procedury <b>obok siebie</b>, wybierz różnice i pozwól Antares napisać <b>skrypt migracji</b>.</p><p>Zanim go uruchomisz, <b>Check the data</b> policzy wiersze, przez które skrypt by się nie powiódł lub które by coś straciły. Antares nigdy nie uruchamia skryptu samodzielnie.</p>",
+        "alt": "Dwa schematy porównane w Antares: ostrzeżenie mówi, że zmiana się nie powiedzie, bo trzy wiersze mają pustą wartość"
       },
-      "query": {
-        "eyebrow": "Edytor zapytań",
-        "title": "Autouzupełniaj lub formatuj zapytania",
-        "subtitle": "Wbudowane autouzupełnianie i propozycje obiektów baz danych<br> przyspieszają pisanie zapytań.",
-        "content": "<p>Edytor zapytań obsługuje dialekt SQL każdej bazy danych i podczas pisania sugeruje tabele, kolumny oraz słowa kluczowe.</p><p>Za pomocą formatera (<b>Ctrl + B</b>) tworzone zapytania stają się jeszcze bardziej czytelne.</p>"
+      "copy": {
+        "eyebrow": "Kopiowanie między bazami danych",
+        "title": "Z MySQL do PostgreSQL w kilku kliknięciach",
+        "subtitle": "Kopiuj tabele bezpośrednio do innego połączenia,<br class=\"hidden lg:inline\"> nawet z innym silnikiem.",
+        "content": "<p>Razem z wierszami, kluczami i indeksami, między <b>dowolnymi dwoma obsługiwanymi silnikami</b>. Możesz też utworzyć plik SQL dla innego silnika albo nowy plik SQLite lub DuckDB.</p><p>Widzisz, co się zmieni, co zostanie utracone i co zostanie pominięte, <b>zanim cokolwiek zostanie zapisane</b>.</p>",
+        "alt": "Podgląd kopiowania z MySQL do PostgreSQL: co traci część informacji, co nie jest uwzględnione, a co zostaje dostosowane"
       },
-      "importExport": {
-        "eyebrow": "Import i eksport",
-        "title": "Przenoś swoje dane",
-        "subtitle": "Zwykłe zrzuty SQL,<br> między dowolnymi połączeniami.",
-        "content": "<p>Wyeksportuj cały schemat lub tylko potrzebne tabele do pliku <b>.sql</b>, a następnie zaimportuj go do innego połączenia w kilku kliknięciach — MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server i DuckDB są obsługiwane.</p><p>Antares importuje również zrzuty utworzone przez <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> i <b>pgAdmin</b>, więc przejście z innego narzędzia jest łatwe.</p>"
+      "charts": {
+        "eyebrow": "Edytor zapytań i wykresy",
+        "title": "Od zapytania do wykresu",
+        "subtitle": "Pisz z autouzupełnianiem, które zna Twoje tabele,<br class=\"hidden lg:inline\"> a potem zobacz wynik jako wykres.",
+        "content": "<p>Naciśnij <b>Chart</b> nad wynikami: Antares zaproponuje wykres na podstawie kolumn, bez eksportu i arkusza kalkulacyjnego. Linie, słupki, wykres punktowy, kołowy lub jedna duża liczba.</p><p>Skopiuj go, zapisz jako obraz albo zachowaj razem z zapytaniem.</p>",
+        "alt": "Zapytanie i jego wyniki jako wykres liniowy, z osobną serią dla każdego sklepu"
+      },
+      "plans": {
+        "eyebrow": "Plany zapytań",
+        "title": "Sprawdź, dlaczego zapytanie jest wolne",
+        "subtitle": "Plan w postaci drzewa, z oznaczonymi najkosztowniejszymi krokami.",
+        "content": "<p>Przejdź od razu do najkosztowniejszego kroku, a jeśli jest nim pełne skanowanie tabeli, także do jej indeksów.</p><p>Zmień coś i ponownie wyświetl plan zapytania: Antares <b>porówna nowy plan z poprzednim</b> i pokaże, ile udało się zyskać.</p>",
+        "alt": "Plan zapytania po dodaniu indeksu: koszt jest o 58% niższy niż wcześniej"
+      }
+    },
+    "more": {
+      "title": "I wszystko, czego potrzebujesz na co dzień",
+      "lead": "Wszystko tam, gdzie tego oczekujesz, a nie za setkami drobnych przycisków.",
+      "diagram": {
+        "title": "Diagram schematu",
+        "content": "Tabele i klucze obce na jednym ekranie, z przeciąganiem i powiększaniem."
+      },
+      "fakeData": {
+        "title": "Realistyczne fałszywe dane",
+        "content": "Wypełnij tabelę testową nazwiskami, adresami e-mail, cenami i poprawnymi kluczami obcymi."
+      },
+      "files": {
+        "title": "CSV, JSON i Parquet",
+        "content": "Zaimportuj plik do tabeli lub utwórz z niego nową."
+      },
+      "review": {
+        "title": "Zmiany pod kontrolą",
+        "content": "Przejrzyj zmienione komórki i ich SQL przed zapisaniem."
+      },
+      "splitTabs": {
+        "title": "Karty obok siebie",
+        "content": "Podziel obszar roboczy, aby mieć zapytanie obok danych lub struktury."
+      },
+      "palette": {
+        "title": "Paleta poleceń",
+        "content": "Docieraj do połączeń, tabel i poleceń bez odrywania rąk od klawiatury."
       }
     },
     "themes": {

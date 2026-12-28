@@ -71,24 +71,68 @@
       "os": "Sistemas operativos, ARM incluido",
       "telemetry": "Telemetría o anuncios"
     },
+    "features": {
+      "eyebrow": "Funciones",
+      "title": "En otros suelen ser de pago. Aquí no.",
+      "lead": "Comparación de esquemas, copias entre motores distintos, gráficos, agentes de IA: muchos clientes SQL los reservan para sus ediciones de pago. Antares no tiene ninguna.",
+      "guide": "Leer la guía"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "Diagrama del esquema",
-        "title": "Sencillo, pero completo",
-        "subtitle": "Las funciones en su sitio,<br> no cientos de botoncitos o submenús.",
-        "content": "<p>Antares SQL nace de la idea de una herramienta <b>completa</b>, <b>rápida</b> y con una <b>interfaz moderna e intuitiva</b>: cada función está a pocos clics, la productividad es lo primero.</p><p>Haz clic derecho en un esquema para abrir su <b>diagrama</b>: tablas y claves foráneas de un vistazo, para arrastrar y ampliar, con las relaciones de la tabla seleccionada resaltadas.</p>"
+      "compare": {
+        "eyebrow": "Comparación de esquemas",
+        "title": "Compara dos esquemas y obtén el script",
+        "subtitle": "Descubre qué hay en staging y falta en producción.",
+        "content": "<p>Ve tablas, columnas, índices, vistas y rutinas <b>lado a lado</b>, elige las diferencias y deja que Antares escriba el <b>script de migración</b>.</p><p>Antes de ejecutarlo, <b>Check the data</b> cuenta las filas que lo harían fallar o que perderían algo. Antares nunca ejecuta el script por su cuenta.</p>",
+        "alt": "Dos esquemas comparados en Antares: un aviso dice que un cambio fallará porque tres filas tienen un valor vacío"
       },
-      "query": {
-        "eyebrow": "Editor de consultas",
-        "title": "Autocompleta o formatea tus consultas",
-        "subtitle": "El autocompletado integrado y las sugerencias de la base de datos<br> agilizan la escritura de tus consultas.",
-        "content": "<p>El editor de consultas habla el dialecto SQL de cada base de datos y sugiere tablas, columnas y palabras clave mientras escribes.</p><p>Con el formateador (<b>Ctrl + B</b>) tus consultas son aún más legibles.</p>"
+      "copy": {
+        "eyebrow": "Copia entre bases de datos",
+        "title": "De MySQL a PostgreSQL en pocos clics",
+        "subtitle": "Copia tablas directamente a otra conexión,<br class=\"hidden lg:inline\"> incluso de un motor distinto.",
+        "content": "<p>Con sus filas, claves e índices, entre <b>dos motores compatibles cualesquiera</b>. O crea un archivo SQL para otro motor, o un nuevo archivo SQLite o DuckDB.</p><p>Ves qué cambia, qué se pierde y qué queda fuera <b>antes de que se escriba nada</b>.</p>",
+        "alt": "Vista previa de una copia de MySQL a PostgreSQL: qué pierde algo, qué no se incluye y qué se adapta"
       },
-      "importExport": {
-        "eyebrow": "Importar y exportar",
-        "title": "Mueve tus datos",
-        "subtitle": "Volcados SQL sencillos,<br> entre cualquiera de tus conexiones.",
-        "content": "<p>Exporta un esquema entero, o solo las tablas que necesitas, a un archivo <b>.sql</b> e impórtalo en otra conexión en pocos clics, con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server y DuckDB.</p><p>Antares también importa los volcados de <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> y <b>pgAdmin</b>, así que cambiar desde otra herramienta es fácil.</p>"
+      "charts": {
+        "eyebrow": "Editor de consultas y gráficos",
+        "title": "De la consulta al gráfico",
+        "subtitle": "Escribe con un autocompletado que conoce tus tablas<br class=\"hidden lg:inline\"> y mira el resultado como gráfico.",
+        "content": "<p>Pulsa <b>Chart</b> sobre los resultados: Antares propone un gráfico según las columnas, sin exportar nada ni abrir una hoja de cálculo. Líneas, barras, dispersión, circular o un único número grande.</p><p>Cópialo o guárdalo como imagen, o consérvalo junto con la consulta.</p>",
+        "alt": "Una consulta y sus resultados como gráfico de líneas, con una serie por tienda"
+      },
+      "plans": {
+        "eyebrow": "Planes de consulta",
+        "title": "Descubre por qué una consulta es lenta",
+        "subtitle": "El plan en forma de árbol, con los pasos más costosos marcados.",
+        "content": "<p>Ve directo al paso que más cuesta y, si es el recorrido completo de una tabla, a sus índices.</p><p>Cambia algo y vuelve a explicar la consulta: Antares <b>compara el nuevo plan con el anterior</b> y te dice cuánto has ganado.</p>",
+        "alt": "El plan de una consulta tras añadir un índice: el coste es un 58 % menor que antes"
+      }
+    },
+    "more": {
+      "title": "Y todo lo que necesitas cada día",
+      "lead": "Cada cosa donde la esperas, no detrás de cientos de botoncitos.",
+      "diagram": {
+        "title": "Diagrama del esquema",
+        "content": "Tablas y claves foráneas de un vistazo, para arrastrar y ampliar."
+      },
+      "fakeData": {
+        "title": "Datos ficticios realistas",
+        "content": "Llena una tabla de prueba con nombres, correos, precios y claves foráneas válidas."
+      },
+      "files": {
+        "title": "CSV, JSON y Parquet",
+        "content": "Importa un archivo a una tabla, o crea una nueva a partir de él."
+      },
+      "review": {
+        "title": "Cambios bajo control",
+        "content": "Revisa las celdas modificadas y su SQL antes de guardarlas."
+      },
+      "splitTabs": {
+        "title": "Pestañas lado a lado",
+        "content": "Divide el área de trabajo para tener una consulta junto a los datos o la estructura."
+      },
+      "palette": {
+        "title": "Paleta de comandos",
+        "content": "Llega a conexiones, tablas y comandos sin soltar el teclado."
       }
     },
     "themes": {

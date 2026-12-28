@@ -14,6 +14,7 @@ const os = require('os')
 const path = require('path')
 const { execFileSync } = require('child_process')
 const { ui } = require('../videos/ui.cjs')
+const comparisonSchemas = require('../comparisonSchemas.cjs')
 
 const ANTARES = process.env.ANTARES_DIR || path.resolve(__dirname, '../../../antares')
 const { chromium } = require(path.join(ANTARES, 'node_modules/playwright-core'))
@@ -193,21 +194,7 @@ ORDER BY r.return_date;`
 
   /** Two versions of the same schema: the rows of the destination have what stops a script or loses something */
   const comparisonDemo = async (action) => {
-    const drop = 'DROP SCHEMA IF EXISTS shop_staging CASCADE; DROP SCHEMA IF EXISTS shop CASCADE;'
-    postgres(`${drop}
-      CREATE SCHEMA shop_staging; CREATE SCHEMA shop;
-      CREATE TABLE shop.customers (id serial PRIMARY KEY, name varchar(120) NOT NULL, email varchar(255), notes text);
-      CREATE TABLE shop.products (id serial PRIMARY KEY, name varchar(200) NOT NULL, price numeric(10,2) NOT NULL);
-      CREATE TABLE shop.orders (id serial PRIMARY KEY, customer_id int NOT NULL REFERENCES shop.customers (id), status varchar(20) NOT NULL, total numeric(10,2) NOT NULL);
-      CREATE TABLE shop.old_carts (id serial PRIMARY KEY, customer_id int, created timestamp);
-      CREATE VIEW shop.open_orders AS SELECT id, customer_id, total FROM shop.orders WHERE status = 'open';
-      INSERT INTO shop.customers (name, email) SELECT 'Customer ' || n, CASE WHEN n > 3 THEN 'customer' || n || '@example.com' END FROM generate_series(1, 200) n;
-      CREATE TABLE shop_staging.customers (id serial PRIMARY KEY, name varchar(120) NOT NULL, email varchar(255) NOT NULL, notes text, phone varchar(30), CONSTRAINT customers_email UNIQUE (email));
-      CREATE TABLE shop_staging.products (id serial PRIMARY KEY, name varchar(200) NOT NULL, price numeric(10,2) NOT NULL);
-      CREATE TABLE shop_staging.orders (id serial PRIMARY KEY, customer_id int NOT NULL REFERENCES shop_staging.customers (id), status varchar(20) NOT NULL, total numeric(10,2) NOT NULL, coupon_id int);
-      CREATE TABLE shop_staging.coupons (id serial PRIMARY KEY, code varchar(20) NOT NULL UNIQUE, discount numeric(5,2) NOT NULL);
-      CREATE INDEX orders_status ON shop_staging.orders (status);
-      CREATE VIEW shop_staging.open_orders AS SELECT id, customer_id, total, coupon_id FROM shop_staging.orders WHERE status = 'open';`)
+    comparisonSchemas.create()
     try {
       await connect('Analytics')
       await first('.workspace-explorebar-tools [title="Refresh"]').click()
@@ -228,7 +215,7 @@ ORDER BY r.return_date;`
       await action()
     }
     finally {
-      postgres(drop)
+      comparisonSchemas.drop()
     }
   }
 

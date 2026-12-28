@@ -71,24 +71,68 @@
       "os": "Sistemi operativi, ARM compreso",
       "telemetry": "Telemetria o pubblicità"
     },
+    "features": {
+      "eyebrow": "Funzioni",
+      "title": "Altrove spesso si pagano. Qui no.",
+      "lead": "Confronto degli schemi, copie tra motori diversi, grafici, agenti AI: molti client SQL li riservano alle edizioni a pagamento. Antares non ne ha.",
+      "guide": "Leggi la guida"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "Diagramma dello schema",
-        "title": "Semplice, ma completo",
-        "subtitle": "Le funzioni al posto giusto,<br> non centinaia di pulsantini o sottomenu.",
-        "content": "<p>Antares SQL nasce dall'idea di uno strumento <b>completo</b>, <b>veloce</b> e con un'<b>interfaccia moderna e intuitiva</b>: ogni funzione è a pochi clic di distanza, la produttività viene prima di tutto.</p><p>Fai clic destro su uno schema per aprirne il <b>diagramma</b>: tabelle e chiavi esterne a colpo d'occhio, da trascinare e ingrandire, con le relazioni della tabella selezionata in evidenza.</p>"
+      "compare": {
+        "eyebrow": "Confronto degli schemi",
+        "title": "Confronta due schemi, ottieni lo script",
+        "subtitle": "Scopri cosa c'è in staging e manca in produzione.",
+        "content": "<p>Vedi tabelle, colonne, indici, viste e routine <b>fianco a fianco</b>, scegli le differenze e lascia che Antares scriva lo <b>script di migrazione</b>.</p><p>Prima di eseguirlo, <b>Controlla i dati</b> conta le righe che lo farebbero fallire o che perderebbero qualcosa. Antares non esegue mai lo script da solo.</p>",
+        "alt": "Due schemi confrontati in Antares: un avviso dice che una modifica fallirà perché tre righe hanno un valore vuoto"
       },
-      "query": {
-        "eyebrow": "Editor delle query",
-        "title": "Completa o formatta le tue query",
-        "subtitle": "Il completamento automatico e i suggerimenti dal database<br> velocizzano la scrittura delle query.",
-        "content": "<p>L'editor delle query parla il dialetto SQL di ogni database e suggerisce tabelle, colonne e parole chiave mentre scrivi.</p><p>Con il formattatore (<b>Ctrl + B</b>) le query che scrivi diventano ancora più leggibili.</p>"
+      "copy": {
+        "eyebrow": "Copia tra database",
+        "title": "Da MySQL a PostgreSQL in pochi clic",
+        "subtitle": "Copia le tabelle direttamente su un'altra connessione,<br class=\"hidden lg:inline\"> anche di un motore diverso.",
+        "content": "<p>Righe, chiavi e indici compresi, tra <b>due qualsiasi dei motori supportati</b>. Oppure crea un file SQL per un altro motore, o un nuovo file SQLite o DuckDB.</p><p>Vedi cosa cambia, cosa si perde e cosa resta fuori <b>prima che venga scritto qualcosa</b>.</p>",
+        "alt": "Anteprima di una copia da MySQL a PostgreSQL: cosa perde qualcosa, cosa non è incluso e cosa viene adattato"
       },
-      "importExport": {
-        "eyebrow": "Importa ed esporta",
-        "title": "Sposta i tuoi dati",
-        "subtitle": "Dump SQL semplici,<br> tra tutte le tue connessioni.",
-        "content": "<p>Esporta uno schema intero, o solo le tabelle che ti servono, in un file <b>.sql</b> e importalo su un'altra connessione in pochi clic, con MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server e DuckDB.</p><p>Antares importa anche i dump creati da <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> e <b>pgAdmin</b>, così passare da un altro strumento è facile.</p>"
+      "charts": {
+        "eyebrow": "Editor delle query e grafici",
+        "title": "Dalla query al grafico",
+        "subtitle": "Scrivi con un completamento che conosce le tue tabelle,<br class=\"hidden lg:inline\"> poi guarda il risultato come grafico.",
+        "content": "<p>Premi <b>Grafico</b> sopra i risultati: Antares ne propone uno in base alle colonne, senza esportazioni né fogli di calcolo. Linee, barre, dispersione, torta o un singolo numero in grande.</p><p>Copialo o salvalo come immagine, oppure conservalo insieme alla query.</p>",
+        "alt": "Una query e i suoi risultati come grafico a linee, con una serie per ogni negozio"
+      },
+      "plans": {
+        "eyebrow": "Piani delle query",
+        "title": "Scopri perché una query è lenta",
+        "subtitle": "Il piano come albero, con i passaggi più costosi in evidenza.",
+        "content": "<p>Vai dritto al passaggio che costa di più e, se è la scansione completa di una tabella, ai suoi indici.</p><p>Cambia qualcosa e spiega di nuovo la query: Antares <b>confronta il nuovo piano con il precedente</b> e ti dice quanto hai guadagnato.</p>",
+        "alt": "Il piano di una query dopo l'aggiunta di un indice: il costo è più basso del 58%"
+      }
+    },
+    "more": {
+      "title": "E tutto quello che serve ogni giorno",
+      "lead": "Ogni cosa dove te l'aspetti, non dietro centinaia di pulsantini.",
+      "diagram": {
+        "title": "Diagramma dello schema",
+        "content": "Tabelle e chiavi esterne a colpo d'occhio, da trascinare e ingrandire."
+      },
+      "fakeData": {
+        "title": "Dati fittizi realistici",
+        "content": "Riempi una tabella di prova con nomi, email, prezzi e chiavi esterne valide."
+      },
+      "files": {
+        "title": "CSV, JSON e Parquet",
+        "content": "Importa un file in una tabella, o creane una nuova dal file."
+      },
+      "review": {
+        "title": "Modifiche sotto controllo",
+        "content": "Rivedi le celle modificate e il loro SQL prima di salvarle."
+      },
+      "splitTabs": {
+        "title": "Schede affiancate",
+        "content": "Dividi l'area di lavoro per tenere una query accanto ai dati o alla struttura."
+      },
+      "palette": {
+        "title": "Palette dei comandi",
+        "content": "Raggiungi connessioni, tabelle e comandi senza staccare le mani dalla tastiera."
       }
     },
     "themes": {

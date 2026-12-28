@@ -71,6 +71,14 @@
 
       <!-- Features -->
       <div class="space-y-24 lg:space-y-36">
+        <SectionHeader
+          :eyebrow="t('home.features.eyebrow')"
+          :title="t('home.features.title')"
+          :lead="t('home.features.lead')"
+          align="center"
+          data-aos="fade-in"
+          data-aos-duration="1500"
+        />
         <BaseCard
           v-for="card in cards"
           :key="card.title"
@@ -79,6 +87,18 @@
           data-aos-duration="1500"
         />
       </div>
+
+      <!-- More features -->
+      <section class="space-y-14 pt-24 lg:pt-36">
+        <SectionHeader
+          :title="t('home.more.title')"
+          :lead="t('home.more.lead')"
+          align="center"
+          data-aos="fade-in"
+          data-aos-duration="1500"
+        />
+        <BaseGrid :blocks="moreFeatures" :columns="3" />
+      </section>
 
       <!-- AI agents -->
       <section class="pt-24 lg:pt-36" data-aos="fade-in" data-aos-duration="1500">
@@ -207,17 +227,38 @@ const facts = computed(() => [
   { value: '0', label: t('home.facts.telemetry') }
 ])
 
-const cardMedia: Record<string, Omit<Card, 'eyebrow' | 'title' | 'subtitle' | 'content'>> = {
-  schema: { mediaPath: '/videos/schema-diagram.webm', poster: '/images/posters/schema-diagram.webp', mediaPosition: 'right', isVideo: true },
-  query: { mediaPath: '/videos/query-editor.webm', poster: '/images/posters/query-editor.webp', mediaPosition: 'left', isVideo: true },
-  importExport: { mediaPath: '/videos/import-export.webm', poster: '/images/posters/import-export.webp', mediaPosition: 'right', isVideo: true }
+// Crops of the guide screenshots (public/images/docs/), on the area where the feature is
+const cardMedia = {
+  compare: { image: 'schema-comparison', width: 1394, height: 800, guide: '/docs/schema-comparison' },
+  copy: { image: 'copy', width: 1200, height: 930, guide: '/docs/import-export/copy' },
+  charts: { image: 'charts', width: 1394, height: 1058, guide: '/docs/charts' },
+  plans: { image: 'query-plan', width: 1394, height: 863, guide: '/docs/query-plans' }
 }
-const cards = computed<Card[]>(() => Object.entries(cardMedia).map(([key, media]) => ({
+const cards = computed<Card[]>(() => Object.entries(cardMedia).map(([key, { image, width, height, guide }], i) => ({
   eyebrow: t(`home.cards.${key}.eyebrow`),
   title: t(`home.cards.${key}.title`),
   subtitle: t(`home.cards.${key}.subtitle`),
   content: t(`home.cards.${key}.content`),
-  ...media
+  alt: t(`home.cards.${key}.alt`),
+  poster: `/images/home/${image}.webp`,
+  width,
+  height,
+  mediaPosition: i % 2 ? 'left' : 'right',
+  link: { to: localePath(guide), label: t('home.features.guide') }
+})))
+
+const moreFeatures = computed(() => [
+  { key: 'diagram', appIcon: 'diagram' },
+  { key: 'fakeData', appIcon: 'wand', guide: '/docs/insert-rows/fake-data' },
+  { key: 'files', appIcon: 'table+arrow', guide: '/docs/import-export/files' },
+  { key: 'review', appIcon: 'table+pencil', guide: '/docs/table-data' },
+  { key: 'splitTabs', appIcon: 'tab' },
+  { key: 'palette', appIcon: 'keyboard' }
+].map(({ key, appIcon, guide }) => ({
+  title: t(`home.more.${key}.title`),
+  content: t(`home.more.${key}.content`),
+  appIcon,
+  link: guide ? { to: localePath(guide), label: t('home.features.guide') } : undefined
 })))
 
 // Previews of gallery themes (antares-sql/themes), fanned out

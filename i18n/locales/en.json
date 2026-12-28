@@ -71,24 +71,68 @@
       "os": "Operating systems, ARM included",
       "telemetry": "Telemetry or ads"
     },
+    "features": {
+      "eyebrow": "Features",
+      "title": "Often a paid extra. Here, free.",
+      "lead": "Schema comparison, copies between engines, charts, AI agents: many SQL clients keep them for their paid editions. Antares has no paid edition.",
+      "guide": "Read the guide"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "Schema diagram",
-        "title": "Simple, but complete",
-        "subtitle": "Features in the right places,<br> not hundreds of tiny buttons or submenus.",
-        "content": "<p>Antares SQL is driven by the idea of a <b>full featured</b> tool, <b>fast</b> and with a <b>modern and intuitive UI</b>: every feature is a few clicks away, productivity comes first.</p><p>Right-click a schema to open its <b>diagram</b>: tables and foreign keys at a glance, to drag around and zoom, with the relations of the selected table highlighted.</p>"
+      "compare": {
+        "eyebrow": "Schema comparison",
+        "title": "Compare two schemas, get the script",
+        "subtitle": "Find out what staging has and production doesn't.",
+        "content": "<p>See tables, columns, indexes, views and routines <b>side by side</b>, choose the differences and let Antares write the <b>migration script</b>.</p><p>Before you run it, <b>Check the data</b> counts the rows that would make it fail or lose something. Antares never runs the script by itself.</p>",
+        "alt": "Two schemas compared in Antares: a warning says that a change will fail because three rows have an empty value"
       },
-      "query": {
-        "eyebrow": "Query editor",
-        "title": "Autocomplete or format your queries",
-        "subtitle": "Built-in autocomplete and database suggestions<br> speed up the writing of your queries.",
-        "content": "<p>The query editor speaks the SQL dialect of each database and suggests tables, columns and keywords while you type.</p><p>With the formatter (<b>Ctrl + B</b>) the queries you write become even more readable.</p>"
+      "copy": {
+        "eyebrow": "Copy between databases",
+        "title": "From MySQL to PostgreSQL in a few clicks",
+        "subtitle": "Copy tables straight to another connection,<br class=\"hidden lg:inline\"> even on a different engine.",
+        "content": "<p>Rows, keys and indexes come along, between <b>any two of the supported engines</b>. Or write an SQL file for another engine, or a new SQLite or DuckDB file.</p><p>You see what changes, what is lost and what stays out <b>before anything is written</b>.</p>",
+        "alt": "Preview of a copy from MySQL to PostgreSQL: what loses something, what is not included and what is adapted"
       },
-      "importExport": {
-        "eyebrow": "Import and export",
-        "title": "Move your data around",
-        "subtitle": "Plain SQL dumps,<br> between any of your connections.",
-        "content": "<p>Export a whole schema, or only the tables you need, to a <b>.sql</b> file and import it on another connection in a few clicks, with MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server and DuckDB.</p><p>Antares also imports the dumps made by <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> and <b>pgAdmin</b>, so moving from another tool is easy.</p>"
+      "charts": {
+        "eyebrow": "Query editor and charts",
+        "title": "From query to chart",
+        "subtitle": "Write with an autocomplete that knows your tables,<br class=\"hidden lg:inline\"> then see the result as a chart.",
+        "content": "<p>Press <b>Chart</b> above the results: Antares proposes one from the columns, with no export and no spreadsheet. Lines, bars, scatter plots, pies or a single big number.</p><p>Copy it or save it as an image, or keep it together with the query.</p>",
+        "alt": "A query and its results as a line chart, with a series for each store"
+      },
+      "plans": {
+        "eyebrow": "Query plans",
+        "title": "Find out why a query is slow",
+        "subtitle": "The plan as a tree, with the costliest steps marked.",
+        "content": "<p>Go straight to the step that costs the most and, for a full table scan, to the indexes of its table.</p><p>Change something and explain the query again: Antares <b>compares the new plan with the previous one</b> and tells you how much you gained.</p>",
+        "alt": "The plan of a query after adding an index: the cost is 58% lower than before"
+      }
+    },
+    "more": {
+      "title": "And everything you need every day",
+      "lead": "Each thing where you expect it, not behind hundreds of tiny buttons.",
+      "diagram": {
+        "title": "Schema diagram",
+        "content": "Tables and foreign keys at a glance, to drag around and zoom."
+      },
+      "fakeData": {
+        "title": "Realistic fake data",
+        "content": "Fill a test table with names, emails, prices and valid foreign keys."
+      },
+      "files": {
+        "title": "CSV, JSON and Parquet",
+        "content": "Import a file into a table, or create a new table from it."
+      },
+      "review": {
+        "title": "Changes under control",
+        "content": "Review the changed cells and their SQL before saving them."
+      },
+      "splitTabs": {
+        "title": "Side by side tabs",
+        "content": "Split the workspace to keep a query next to the data or the structure."
+      },
+      "palette": {
+        "title": "Command palette",
+        "content": "Reach connections, tables and commands without leaving the keyboard."
       }
     },
     "themes": {

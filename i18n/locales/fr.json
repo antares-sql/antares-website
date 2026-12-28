@@ -71,24 +71,68 @@
       "os": "Systèmes d'exploitation, ARM compris",
       "telemetry": "Télémétrie ou publicité"
     },
+    "features": {
+      "eyebrow": "Fonctions",
+      "title": "Souvent payant ailleurs. Pas ici.",
+      "lead": "Comparaison de schémas, copies entre moteurs différents, graphiques, agents IA : de nombreux clients SQL les réservent à leurs éditions payantes. Antares n'en a pas.",
+      "guide": "Lire le guide"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "Diagramme du schéma",
-        "title": "Simple, mais complet",
-        "subtitle": "Les fonctions au bon endroit,<br> pas des centaines de petits boutons ou de sous-menus.",
-        "content": "<p>Antares SQL repose sur l'idée d'un outil <b>complet</b>, <b>rapide</b> et doté d'une <b>interface moderne et intuitive</b> : chaque fonction est à quelques clics, la productivité passe avant tout.</p><p>Faites un clic droit sur un schéma pour ouvrir son <b>diagramme</b> : tables et clés étrangères en un coup d'œil, à déplacer et à zoomer, avec les relations de la table sélectionnée mises en évidence.</p>"
+      "compare": {
+        "eyebrow": "Comparaison de schémas",
+        "title": "Comparez deux schémas, obtenez le script",
+        "subtitle": "Découvrez ce que la préproduction a et qui manque en production.",
+        "content": "<p>Voyez les tables, colonnes, index, vues et routines <b>côte à côte</b>, choisissez les différences et laissez Antares écrire le <b>script de migration</b>.</p><p>Avant de l'exécuter, <b>Check the data</b> compte les lignes qui le feraient échouer ou qui perdraient quelque chose. Antares n'exécute jamais le script de lui-même.</p>",
+        "alt": "Deux schémas comparés dans Antares : un avertissement indique qu'une modification échouera car trois lignes ont une valeur vide"
       },
-      "query": {
-        "eyebrow": "Éditeur de requêtes",
-        "title": "Complétez ou formatez vos requêtes",
-        "subtitle": "L'autocomplétion intégrée et les suggestions de la base de données<br> accélèrent l'écriture de vos requêtes.",
-        "content": "<p>L'éditeur de requêtes parle le dialecte SQL de chaque base de données et suggère tables, colonnes et mots-clés pendant la saisie.</p><p>Avec le formateur (<b>Ctrl + B</b>), vos requêtes deviennent encore plus lisibles.</p>"
+      "copy": {
+        "eyebrow": "Copie entre bases de données",
+        "title": "De MySQL à PostgreSQL en quelques clics",
+        "subtitle": "Copiez des tables directement vers une autre connexion,<br class=\"hidden lg:inline\"> même sur un moteur différent.",
+        "content": "<p>Lignes, clés et index compris, entre <b>deux moteurs pris en charge, quels qu'ils soient</b>. Ou créez un fichier SQL pour un autre moteur, ou un nouveau fichier SQLite ou DuckDB.</p><p>Vous voyez ce qui change, ce qui est perdu et ce qui est laissé de côté <b>avant toute écriture</b>.</p>",
+        "alt": "Aperçu d'une copie de MySQL vers PostgreSQL : ce qui perd quelque chose, ce qui n'est pas inclus et ce qui est adapté"
       },
-      "importExport": {
-        "eyebrow": "Import et export",
-        "title": "Déplacez vos données",
-        "subtitle": "De simples dumps SQL,<br> entre toutes vos connexions.",
-        "content": "<p>Exportez un schéma entier, ou seulement les tables utiles, dans un fichier <b>.sql</b> et importez-le sur une autre connexion en quelques clics, avec MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL, SQL Server et DuckDB.</p><p>Antares importe aussi les dumps créés par <b>mysqldump</b>, <b>mariadb-dump</b>, <b>pg_dump</b> et <b>pgAdmin</b> : passer d'un autre outil est facile.</p>"
+      "charts": {
+        "eyebrow": "Éditeur de requêtes et graphiques",
+        "title": "De la requête au graphique",
+        "subtitle": "Écrivez avec une autocomplétion qui connaît vos tables,<br class=\"hidden lg:inline\"> puis voyez le résultat sous forme de graphique.",
+        "content": "<p>Cliquez sur <b>Chart</b> au-dessus des résultats : Antares propose un graphique d'après les colonnes, sans export ni tableur. Courbes, barres, nuages de points, secteurs ou un seul grand nombre.</p><p>Copiez-le ou enregistrez-le en image, ou gardez-le avec la requête.</p>",
+        "alt": "Une requête et ses résultats sous forme de courbes, avec une série par magasin"
+      },
+      "plans": {
+        "eyebrow": "Plans de requête",
+        "title": "Découvrez pourquoi une requête est lente",
+        "subtitle": "Le plan sous forme d'arbre, avec les étapes les plus coûteuses signalées.",
+        "content": "<p>Allez droit à l'étape la plus coûteuse et, si c'est le parcours complet d'une table, à ses index.</p><p>Changez quelque chose et expliquez à nouveau la requête : Antares <b>compare le nouveau plan au précédent</b> et vous dit ce que vous avez gagné.</p>",
+        "alt": "Le plan d'une requête après l'ajout d'un index : le coût est inférieur de 58 %"
+      }
+    },
+    "more": {
+      "title": "Et tout ce qu'il faut au quotidien",
+      "lead": "Chaque chose là où vous l'attendez, pas derrière des centaines de petits boutons.",
+      "diagram": {
+        "title": "Diagramme du schéma",
+        "content": "Tables et clés étrangères en un coup d'œil, à déplacer et à zoomer."
+      },
+      "fakeData": {
+        "title": "Données fictives réalistes",
+        "content": "Remplissez une table de test avec des noms, des e-mails, des prix et des clés étrangères valides."
+      },
+      "files": {
+        "title": "CSV, JSON et Parquet",
+        "content": "Importez un fichier dans une table, ou créez-en une nouvelle à partir du fichier."
+      },
+      "review": {
+        "title": "Modifications maîtrisées",
+        "content": "Relisez les cellules modifiées et leur SQL avant de les enregistrer."
+      },
+      "splitTabs": {
+        "title": "Onglets côte à côte",
+        "content": "Divisez l'espace de travail pour garder une requête à côté des données ou de la structure."
+      },
+      "palette": {
+        "title": "Palette de commandes",
+        "content": "Accédez aux connexions, tables et commandes sans quitter le clavier."
       }
     },
     "themes": {

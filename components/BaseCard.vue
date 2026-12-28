@@ -9,6 +9,9 @@
     >
       <!-- eslint-disable-next-line vue/no-v-html -->
       <div class="space-y-3 text-lg text-gray-300" v-html="card.content" />
+      <BaseButton v-if="card.link" :to="card.link.to" variant="secondary">
+        {{ card.link.label }}
+      </BaseButton>
     </SectionHeader>
     <div class="relative mx-auto w-full max-w-xl lg:w-auto" :class="card.mediaPosition === 'left' ? 'lg:ml-6 lg:mr-0' : 'lg:ml-0 lg:mr-6'">
       <div
@@ -21,6 +24,8 @@
         :video="card.isVideo ? card.mediaPath : undefined"
         :poster="card.poster"
         :alt="card.alt"
+        :width="card.width"
+        :height="card.height"
       />
     </div>
   </article>
@@ -29,6 +34,7 @@
 <script setup lang="ts">
 import type { PropType } from 'vue'
 import AppFrame from './AppFrame.vue'
+import BaseButton from './BaseButton.vue'
 import SectionHeader from './SectionHeader.vue'
 
 export interface Card {
@@ -41,6 +47,11 @@ export interface Card {
   /** Still image: video poster, or the image shown when there is no video */
   poster: string
   alt?: string
+  /** Size in pixels of the still image */
+  width?: number
+  height?: number
+  /** Guide of the feature */
+  link?: { to: string, label: string }
   mediaPosition: 'left' | 'right'
   isVideo?: boolean
 }

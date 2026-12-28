@@ -71,24 +71,68 @@
       "os": "操作系统，包括 ARM",
       "telemetry": "遥测或广告"
     },
+    "features": {
+      "eyebrow": "功能",
+      "title": "别处往往收费，这里免费。",
+      "lead": "模式比较、跨引擎复制、图表、AI 代理：许多 SQL 客户端只在付费版中提供这些功能。Antares 没有付费版。",
+      "guide": "阅读指南"
+    },
     "cards": {
-      "schema": {
-        "eyebrow": "数据库模式图",
-        "title": "简单而完整",
-        "subtitle": "功能布局合理，<br>不会堆砌数百个小按钮或子菜单。",
-        "content": "<p>Antares SQL 的理念是打造一款<b>功能全面</b>、<b>快速</b>且拥有<b>现代直观界面</b>的工具：每项功能只需点击几下，生产力始终优先。</p><p>右键点击模式（schema）即可打开其<b>图表</b>：表和外键一目了然，可拖动和缩放，并高亮所选表的关系。</p>"
+      "compare": {
+        "eyebrow": "模式比较",
+        "title": "比较两个模式，生成脚本",
+        "subtitle": "找出预发布环境有而生产环境缺少的内容。",
+        "content": "<p><b>并排</b>查看表、列、索引、视图和例程，选择差异，让 Antares 编写<b>迁移脚本</b>。</p><p>运行之前，<b>Check the data</b> 会统计可能导致脚本失败或丢失数据的行。Antares 绝不会自行运行脚本。</p>",
+        "alt": "在 Antares 中比较两个模式：警告提示某项更改将失败，因为有三行存在空值"
       },
-      "query": {
-        "eyebrow": "查询编辑器",
-        "title": "自动完成或格式化查询",
-        "subtitle": "内置自动完成功能和数据库建议<br> 可加快查询编写。",
-        "content": "<p>查询编辑器会识别每个数据库的 SQL 方言，并在你输入时建议表、列和关键字。</p><p>使用格式化器（<b>Ctrl + B</b>），你编写的查询将更加易读。</p>"
+      "copy": {
+        "eyebrow": "数据库间复制",
+        "title": "点击几下，从 MySQL 到 PostgreSQL",
+        "subtitle": "将表直接复制到另一个连接，<br class=\"hidden lg:inline\">引擎不同也可以。",
+        "content": "<p>行、键和索引会一并复制，适用于<b>任意两个受支持的引擎</b>。也可以为其他引擎生成 SQL 文件，或新建 SQLite 或 DuckDB 文件。</p><p><b>在写入任何内容之前</b>，你就能看到哪些会改变、哪些会丢失、哪些不包含在内。</p>",
+        "alt": "从 MySQL 复制到 PostgreSQL 的预览：哪些会有损失、哪些不包含、哪些会被调整"
       },
-      "importExport": {
-        "eyebrow": "导入与导出",
-        "title": "轻松移动数据",
-        "subtitle": "纯 SQL 转储，<br> 可在任意连接之间传输。",
-        "content": "<p>只需点击几下，即可将整个模式或仅所需的表导出为 <b>.sql</b> 文件，并导入到其他连接，支持 MySQL/MariaDB、PostgreSQL、SQLite、Firebird SQL、SQL Server 和 DuckDB。</p><p>Antares 还可以导入由 <b>mysqldump</b>、<b>mariadb-dump</b>、<b>pg_dump</b> 和 <b>pgAdmin</b> 创建的转储，因此从其他工具迁移也很轻松。</p>"
+      "charts": {
+        "eyebrow": "查询编辑器与图表",
+        "title": "从查询到图表",
+        "subtitle": "自动完成功能了解你的表，助你编写查询，<br class=\"hidden lg:inline\">然后以图表查看结果。",
+        "content": "<p>点击结果上方的 <b>Chart</b>：Antares 会根据列推荐图表，无需导出，也无需电子表格。支持折线图、柱状图、散点图、饼图或单个大数字。</p><p>可以复制图表、保存为图片，或与查询一起保存。</p>",
+        "alt": "一条查询及其结果的折线图，每家商店一个系列"
+      },
+      "plans": {
+        "eyebrow": "查询计划",
+        "title": "找出查询缓慢的原因",
+        "subtitle": "以树形显示计划，并标出开销最大的步骤。",
+        "content": "<p>直接跳到开销最大的步骤；如果是全表扫描，还可以直接打开该表的索引。</p><p>做出修改后再次解释查询：Antares 会<b>将新计划与上一个计划进行比较</b>，并告诉你提升了多少。</p>",
+        "alt": "添加索引后的查询计划：开销比之前降低了 58%"
+      }
+    },
+    "more": {
+      "title": "还有你每天需要的一切",
+      "lead": "功能就在你预期的位置，而不是藏在数百个小按钮后面。",
+      "diagram": {
+        "title": "数据库模式图",
+        "content": "表和外键一目了然，可拖动和缩放。"
+      },
+      "fakeData": {
+        "title": "逼真的假数据",
+        "content": "用姓名、邮箱、价格和有效的外键填充测试表。"
+      },
+      "files": {
+        "title": "CSV、JSON 和 Parquet",
+        "content": "将文件导入表中，或根据文件创建新表。"
+      },
+      "review": {
+        "title": "更改尽在掌握",
+        "content": "保存前先检查已更改的单元格及其 SQL。"
+      },
+      "splitTabs": {
+        "title": "并排标签页",
+        "content": "拆分工作区，让查询与数据或结构并排显示。"
+      },
+      "palette": {
+        "title": "命令面板",
+        "content": "双手不离键盘，即可访问连接、表和命令。"
       }
     },
     "themes": {

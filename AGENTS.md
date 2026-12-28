@@ -32,7 +32,7 @@ They live next to this one (`../antares`, `../antares-nightly`) and are the sour
 ```text
 app.vue                  Root: forces the dark theme, JSON-LD, AOS init, lang/canonical/hreflang (useLocaleHead); pages with definePageMeta({ bare: true }) skip header/footer
 pages/
-  index.vue              Home: hero video, About, feature cards (BaseCard), value blocks (BaseGrid), supported databases (BaseStepper)
+  index.vue              Home: hero video, About, feature cards (BaseCard), more features and value blocks (BaseGrid), supported databases (BaseStepper)
   downloads.vue          Download tables per OS: GitHub releases API, fetched client-side
   theme-editor.vue       Web theme editor (bare page, its own look: it mirrors the app)
   docs/index.vue         Docs index: one card per guide section, built from content/docs/
@@ -146,6 +146,12 @@ English is the source; `de`, `es`, `fr`, `it`, `pt` (Brazilian Portuguese, as th
   and the privacy policy promises none): the visitor picks the language with the switcher.
 - The theme editor and the stats page are English only (`definePageMeta({ i18n: false })`): link them without `localePath`.
 
+## Home cards
+
+The feature cards show still images, `public/images/home/`: crops of the guide screenshots `schema-check`, `copy-differences`,
+`chart-series` and `plan-compare`, without the explorer. When those are taken again, crop them again (sizes in `cardMedia` of
+[pages/index.vue](pages/index.vue)).
+
 ## Home videos
 
 The videos in `public/videos/` are recorded from the real app with [scripts/videos/](scripts/videos/), one scene file each:
@@ -153,9 +159,9 @@ The videos in `public/videos/` are recorded from the real app with [scripts/vide
 | Scene | Output | Shown in |
 |---|---|---|
 | `main.cjs` | `main.webm` (whole window) | Hero |
-| `schema-diagram.cjs` | `schema-diagram.webm` | Card "Simple, but complete" |
-| `query-editor.cjs` | `query-editor.webm` | Card "Autocomplete or format your queries" |
-| `import-export.cjs` | `import-export.webm` | Card "Import and export" |
+| `schema-diagram.cjs` | `schema-diagram.webm` | Not shown now |
+| `query-editor.cjs` | `query-editor.webm` | Not shown now |
+| `import-export.cjs` | `import-export.webm` | Not shown now |
 
 Flow (from the antares repo, see its `run-app` skill for `appDriver.js`):
 
@@ -176,6 +182,8 @@ node scripts/videos/sheet.cjs public/videos/main.webm 2   # contact sheet PNG to
 ```
 
 - **Review every take** with the contact sheet before committing it: timing, cut-off elements, unwanted popups.
+- **Hero**: run first `node scripts/screenshots/capture.cjs main-window chart-bar`, which sets the connections and opens the two of the
+  scene (then restore those two images with git). The compared schemas come from [scripts/comparisonSchemas.cjs](scripts/comparisonSchemas.cjs).
 - **Update the poster** of a re-recorded video (`public/images/posters/<name>.webp`): extract a meaningful frame with the Playwright
   ffmpeg (`-ss <seconds> -frames:v 1 frame.png`) and convert it to WebP (quality ~0.8, e.g. through a canvas in Chrome).
   The hero poster also appears in `public/images/og.png`.
