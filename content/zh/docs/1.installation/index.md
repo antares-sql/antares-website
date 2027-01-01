@@ -17,7 +17,7 @@ Antares SQL 免费且开源，没有付费版本，也无需创建账户。它�
 
 | 系统 | 安装包 | 指南 |
 |---|---|---|
-| **Windows** 10 和 11（x64） | 安装程序（`.exe`）、便携版 `.exe`、Microsoft Store | [Windows](/zh/docs/installation/windows/) |
+| **Windows** 10 和 11（x64；从下一版本起支持 ARM64） | 安装程序（`.exe`）、便携版 `.exe`、Microsoft Store | [Windows](/zh/docs/installation/windows/) |
 | **macOS**（Apple Silicon 和 Intel） | `.dmg` | [macOS](/zh/docs/installation/macos/) |
 | **Linux**（x64 和 ARM64） | Flatpak、Snap、AUR、APT 软件源、`.deb`、AppImage | [Linux](/zh/docs/installation/linux/) |
 
@@ -44,7 +44,7 @@ Antares 无法负担代码签名证书的费用，因此在 Microsoft Store 之�
 
 ## 系统要求
 
-- 64 位系统。在 ARM 平台上，Antares 可运行于 macOS（Apple Silicon）和 Linux（ARM64），但暂不支持 Windows。
+- 64 位系统。在 ARM 平台上，Antares 可运行于 macOS（Apple Silicon）和 Linux（ARM64），从下一版本起也可运行于 Windows（ARM64）。
 - 无需其他安装：SQLite 已内置，其他数据库的驱动也包含在应用中。你只需要能够访问数据库服务器。
 
 下一步：[创建第一个连接](/zh/docs/connections/)。

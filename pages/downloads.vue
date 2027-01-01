@@ -135,6 +135,7 @@ const latestBeta = computed(() => {
 const files: Record<Platform, { arch: string, format: string, pattern: RegExp, nightly?: false }[]> = {
   windows: [
     { arch: '64-bit', format: 'installer', pattern: /(win|win_x64)\.exe$/ },
+    { arch: 'ARMv8', format: 'installer', pattern: /win_arm64\.exe$/, nightly: false },
     { arch: '64-bit', format: 'portable', pattern: /portable\.exe$/, nightly: false }
   ],
   linux: [

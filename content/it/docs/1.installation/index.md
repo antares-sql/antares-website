@@ -17,7 +17,7 @@ Scaricalo dalla [pagina dei download](/it/downloads/): evidenzia i file giusti p
 
 | Sistema | Pacchetti | Guida |
 |---|---|---|
-| **Windows** 10 e 11 (x64) | Installer (`.exe`), `.exe` portabile, Microsoft Store | [Windows](/it/docs/installation/windows/) |
+| **Windows** 10 e 11 (x64; ARM64 dalla prossima versione) | Installer (`.exe`), `.exe` portabile, Microsoft Store | [Windows](/it/docs/installation/windows/) |
 | **macOS** (Apple Silicon e Intel) | `.dmg` | [macOS](/it/docs/installation/macos/) |
 | **Linux** (x64 e ARM64) | Flatpak, Snap, AUR, repository APT, `.deb`, AppImage | [Linux](/it/docs/installation/linux/) |
 
@@ -44,7 +44,7 @@ Per ricevere le beta tramite l'aggiornamento automatico, attiva **Includi aggior
 
 ## Requisiti
 
-- Un sistema a 64 bit. Su ARM Antares funziona su macOS (Apple Silicon) e Linux (ARM64), non su Windows.
+- Un sistema a 64 bit. Su ARM Antares funziona su macOS (Apple Silicon) e Linux (ARM64), e dalla prossima versione anche su Windows (ARM64).
 - Nient'altro: SQLite è integrato e i driver degli altri database fanno parte dell'app. Ti serve solo l'accesso a un server di database.
 
 Prossimo passo: [crea la tua prima connessione](/it/docs/connections/).

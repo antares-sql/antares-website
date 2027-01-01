@@ -17,7 +17,7 @@ Antares SQLは無料のオープンソースソフトウェアで、有料版も
 
 | システム | パッケージ | ガイド |
 |---|---|---|
-| **Windows** 10および11（x64） | インストーラー（`.exe`）、ポータブル版`.exe`、Microsoft Store | [Windows](/ja/docs/installation/windows/) |
+| **Windows** 10および11（x64、次のバージョンからはARM64も対応） | インストーラー（`.exe`）、ポータブル版`.exe`、Microsoft Store | [Windows](/ja/docs/installation/windows/) |
 | **macOS**（Apple SiliconおよびIntel） | `.dmg` | [macOS](/ja/docs/installation/macos/) |
 | **Linux**（x64およびARM64） | Flatpak、Snap、AUR、APTリポジトリ、`.deb`、AppImage | [Linux](/ja/docs/installation/linux/) |
 
@@ -44,7 +44,7 @@ Antaresはコード署名証明書の予算を確保していないため、Micr
 
 ## 動作要件
 
-- 64ビットシステム。ARMでは、AntaresはmacOS（Apple Silicon）とLinux（ARM64）で動作し、Windowsでは動作しません。
+- 64ビットシステム。ARMでは、AntaresはmacOS（Apple Silicon）とLinux（ARM64）で動作し、次のバージョンからはWindows（ARM64）でも動作します。
 - その他の要件はありません。SQLiteは組み込まれており、他のデータベース用ドライバーもアプリに含まれています。データベースサーバーへのアクセスだけが必要です。
 
 次のステップ：[最初の接続を作成](/ja/docs/connections/)します。
